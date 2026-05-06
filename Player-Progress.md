@@ -53,10 +53,10 @@ If the object already has a rarity, a higher rarity core must be used to improve
 
 This would be the correct way to create and improve an article.
 
-### Item Tier 
+# Item Tier 
 Common(vanilla) → Uncommon → Rare → Epic → Legendary → MasterCraft
 
-### Core tier for upgrade
+## Core tier for upgrade
 Uncommon → Rare → Epic → Legendary → Mastercraft
 
 In short, an item's level needs a higher Core level to be upgraded.
@@ -69,7 +69,7 @@ Cores are valuable items used to upgrade your weapons, armor and tools, each cor
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Cores.PNG?raw=true)
 
-## 💎Runes
+# 💎Runes
 
 You can create Runes that will help you on your adventure, each Rune has unique abilities.
 
