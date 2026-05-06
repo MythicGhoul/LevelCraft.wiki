@@ -47,7 +47,7 @@ logging, killing mobs, etc.
 - More powerful runes grant more experience.
 
 # Experience values
-## **Ores:**
+## **Ores**
    - Coal: 3-7 _xp_
    - Stone: 1-2 _xp_
    - Copper: 7-13 _xp_
@@ -59,7 +59,7 @@ logging, killing mobs, etc.
    - Emerald: 50-70 _xp_
    - Debris: 100-125 _xp_
 
-## **Blocks:**
+## **Blocks**
    - DIRT: 3-6 _xp_
    - GRASS_BLOCK: 3-6 _xp_
    - COARSE_DIRT: 4-7 _xp_
@@ -73,7 +73,39 @@ logging, killing mobs, etc.
    - SUSPICIOUS_SAND: 15-25 _xp_
    - SUSPICIOUS_GRAVEL: 15-25 _xp_
 
-## **Passive-Mobs:**
+## **Hostile-Mobs**
+   - ZOMBIE: 10-15 _xp_
+   - HUSK: 12-17 _xp_
+   - DROWNED: 12-18 _xp_
+   - SLIME: 8-14 _xp_
+   - SKELETON: 14-20 _xp_
+   - STRAY: 14-22 _xp_
+   - SPIDER: 10-16 _xp_
+   - CAVE_SPIDER: 14-20 _xp_
+   - CREEPER: 16-24 _xp_
+   - ENDERMAN: 25-35 _xp_
+   - WITCH: 28-40 _xp_
+   - PHANTOM: 22-32 _xp_
+   - BLAZE: 30-40 _xp_
+   - MAGMA_CUBE: 20-35 _xp_
+   - GHAST: 30-45 _xp_
+   - HOGLIN: 28-40 _xp_
+   - ZOGLIN: 35-50 _xp_
+   - PIGLIN: 18-30 _xp_
+   - PIGLIN_BRUTE: 35-55 _xp_
+   - WITHER_SKELETON: 40-60 _xp_
+   - EVOKER: 45-65 _xp_
+   - PILLAGER: 45-65 _xp_
+   - VINDICATOR: 40-60 _xp_
+   - RAVAGER: 50-70 _xp_
+   - GUARDIAN: 30-45 _xp_
+   - ELDER_GUARDIAN: 80-120 _xp_
+   - SHULKER: 35-50 _xp_
+   - WARDEN: 500-750 _xp_
+   - ENDER_DRAGON: 300-500 _xp_
+   - WITHER: 250-400 _xp_
+
+## **Passive-Mobs**
    - CHICKEN: 3-6 _xp_
    - RABBIT: 4-8 _xp_
    - SHEEP: 5-10 _xp_
