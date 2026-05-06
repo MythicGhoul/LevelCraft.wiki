@@ -60,15 +60,15 @@ logging, killing mobs, etc.
    - Debris: 100-125 _xp_
 
 **Blocks:**
-    * DIRT: 3-6 _xp_
-*     GRASS_BLOCK: 3-6 _xp_
-*     COARSE_DIRT: 4-7 _xp_
-*     PODZOL: 4-7 _xp_
-*     SAND: 5-9 _xp_
-*     RED_SAND: 5-9 _xp_
-*     GRAVEL: 6-10 _xp_
-*     CLAY: 7-12
-*     SOUL_SAND: 8-14 _xp_
-*     SOUL_SOIL: 8-14 _xp_
-*     SUSPICIOUS_SAND: 15-25 _xp_
-*     SUSPICIOUS_GRAVEL: 15-25 _xp_
+   - DIRT: 3-6 _xp_
+   - GRASS_BLOCK: 3-6 _xp_
+   - COARSE_DIRT: 4-7 _xp_
+   - PODZOL: 4-7 _xp_
+   - SAND: 5-9 _xp_
+   - RED_SAND: 5-9 _xp_
+   - GRAVEL: 6-10 _xp_
+   - CLAY: 7-12
+   - SOUL_SAND: 8-14 _xp_
+   - SOUL_SOIL: 8-14 _xp_
+   - SUSPICIOUS_SAND: 15-25 _xp_
+   - SUSPICIOUS_GRAVEL: 15-25 _xp_
