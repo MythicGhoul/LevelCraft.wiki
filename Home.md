@@ -7,20 +7,5 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 
 ***
 
-# Plugin Content
 ## Installation
-
-
-
-- Commands & Permissions
-- Skills Overview
-- Fishing
-- Smithing
-- Crafting
-- Rarity System
-- Power Score
-- Upgrade Forge
-- Configuration
-- Developer API
-- FAQ
-- Roadmap
+1- Download the plugin at [Spigot](https://www.spigotmc.org/resources/levelcraft-1-20-x-%E2%9A%92%EF%B8%8F-leveling-skills-mob-scaling-dev-api-%E2%9A%92%EF%B8%8F.110629/).
