@@ -9,12 +9,15 @@ It will be explained in more detail below.
 The requirements for mineral tiers are as follows:
 
 ## Crafting-LVL Requirements:
-  - Leather: 10
-  - Wood: 15
-  - Stone: 25
-  - Iron: 50
-  - Diamond: 75
-  - Netherite: 150
+  - Wood: 1
+  - Stone: 3
+  - Leather: 5
+  - Copper: 10
+  - Iron: 20
+  - Gold: 30
+  - Diamond: 40
+  - Netherite: 50
+
 ## Crop-LVL Requirements:
   - WHEAT: 1
   - CARROTS: 2
