@@ -69,7 +69,7 @@ In short, an item's level needs a higher Core level to be upgraded.
 Note: Every time you improve an item, its probability of being able to be improved will decrease. A common item has a 100% probability of improvement. This probability decreases depending on the rarity of the item.
 
 
-# Cores and Rarities
+# ⚙ Cores and Rarities
 Cores are valuable items used to upgrade your weapons, armor and tools, each core has its own level, from a Common core with low stats to a Master core that grants even higher stats.
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Cores.PNG?raw=true)
