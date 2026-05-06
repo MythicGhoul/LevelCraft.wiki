@@ -1,4 +1,4 @@
-# 🎮 Gameplay progress.
+## 🎮 Gameplay progress.
 ## ⚒ Player Requirements
 **LevelCraft has a custom progression system.**
 
