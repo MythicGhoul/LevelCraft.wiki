@@ -1,5 +1,5 @@
 # Player Skills
-LevelCraft features 10 fully integrated skills.
+**LevelCraft features 11 fully integrated skills.**
 Each skill levels up depending on the action you take, such as mining,
 logging, killing mobs, etc.
 
@@ -12,7 +12,18 @@ logging, killing mobs, etc.
 ## ⛏ Mining
 - You gain experience by mining minerals.
 - Rare minerals grant better experience.
-### Experience values
+
+## 🪓 Woodcutting
+- Gain experience by cutting logs.
+- Don't leave trees floating!.
+
+## 🌱 Farming
+- Gain experience growing crops.
+- The rarer the crop, the more experience it will give you.
+
+## 🎣 Fishing
+
+## Experience values
 **Ores:**
    - Coal: 3 to 7
    - Stone: 1 to 2
