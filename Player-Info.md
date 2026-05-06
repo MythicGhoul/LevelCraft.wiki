@@ -73,7 +73,7 @@ logging, killing mobs, etc.
    - SUSPICIOUS_SAND: 15-25 _xp_
    - SUSPICIOUS_GRAVEL: 15-25 _xp_
 
-## **Hostile-Mobs**
+## **Hostile Mobs**
    - ZOMBIE: 10-15 _xp_
    - HUSK: 12-17 _xp_
    - DROWNED: 12-18 _xp_
@@ -105,7 +105,7 @@ logging, killing mobs, etc.
    - ENDER_DRAGON: 300-500 _xp_
    - WITHER: 250-400 _xp_
 
-## **Passive-Mobs**
+## **Passive Mobs**
    - CHICKEN: 3-6 _xp_
    - RABBIT: 4-8 _xp_
    - SHEEP: 5-10 _xp_
@@ -129,3 +129,18 @@ logging, killing mobs, etc.
    - PUFFERFISH: 5-9 _xp_
    - TROPICAL_FISH: 4-8 _xp_
    - SQUID: 5-9 _xp_
+
+## **Crops**
+   - WHEAT: 5-10 _xp_
+   - CARROTS: 6-12 _xp_
+   - POTATOES: 6-12 _xp_
+   - BEETROOTS: 7-13 _xp_
+   - PUMPKIN: 10-16 _xp_
+   - MELON: 10-16 _xp_
+   - SWEET_BERRIES: 8-14 _xp_
+   - COCOA: 10-18 _xp_
+   - NETHER_WART: 12-20 _xp_
+   - BAMBOO: 8-14 _xp_
+   - SUGAR_CANE: 6-12 _xp_
+   - CACTUS: 6-12 _xp_
+   - GLOW_BERRIES: 12-20 _xp_
