@@ -72,3 +72,28 @@ logging, killing mobs, etc.
    - SOUL_SOIL: 8-14 _xp_
    - SUSPICIOUS_SAND: 15-25 _xp_
    - SUSPICIOUS_GRAVEL: 15-25 _xp_
+
+**Passive-Mobs:**
+   - CHICKEN: 3-6 _xp_
+   - RABBIT: 4-8 _xp_
+   - SHEEP: 5-10 _xp_
+   - PIG: 5-10 _xp_
+   - COW: 6-12 _xp_
+   - HORSE: 8-14 _xp_
+   - DONKEY: 8-14 _xp_
+   - LLAMA: 9-15 _xp_
+   - MUSHROOM_COW: 10-16 _xp_
+   - VILLAGER: 12-18 _xp_
+   - CAMEL: 10-16 _xp_
+   - STRIDER: 8-14 _xp_
+   - PARROT: 12-20 _xp_
+   - FOX: 10-18 _xp_
+   - PANDA: 14-22 _xp_
+   - TURTLE: 6-12 _xp_
+   - AXOLOTL: 8-14 _xp_
+   - GLOW_SQUID: 6-10 _xp_
+   - SALMON: 4-8 _xp_
+   - COD: 3-6 _xp_
+   - PUFFERFISH: 5-9 _xp_
+   - TROPICAL_FISH: 4-8 _xp_
+   - SQUID: 5-9 _xp_
