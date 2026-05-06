@@ -38,6 +38,13 @@ logging, killing mobs, etc.
 - Gives you experience when exploring.
 - Get out and explore the world, it's beautiful.
 
+## 🪕 Excavation
+- Gain experience by digging blocks like dirt, sand, etc.
+- Flattening a mountain has never been as good as it is now.
+
+## 💎Runesmith
+- Gives you experience when crafting runes.
+- More powerful runes grant more experience.
 
 ## Experience values
 **Ores:**
