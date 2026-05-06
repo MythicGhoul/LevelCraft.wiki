@@ -7,13 +7,13 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 
 ***
 
-## Installation
+## 🛠 Installation 
 1. Download the plugin at [Spigot](https://www.spigotmc.org/resources/levelcraft-1-20-x-%E2%9A%92%EF%B8%8F-leveling-skills-mob-scaling-dev-api-%E2%9A%92%EF%B8%8F.110629/).
 2. Put the [LevelCraft](https://github.com/MythicGhoul/LevelCraft/wiki) Plugin in your _Server/Plugins_ folder.
 3. Start or Restart your server to correctly load the plugin.
 4. Check your console, if the plugin loads correctly it will output **LevelCraft: Was Enabled!**.
 
-## Features
+## 🗒 Features 
 
 * ■ Skill Progression System.
 *  ■ Milestone System.
