@@ -1,5 +1,5 @@
 # 🎮 Gameplay progress.
-## Player Requirements
+## ⚒ Player Requirements
 **LevelCraft has a custom progression system.**
 
 The mineral item sets used for weapons, armor, and tools are limited to the player's skill level.
@@ -8,14 +8,14 @@ It will be explained in more detail below.
 
 The requirements for mineral tiers are as follows:
 
-### ⚒ Crafting-LVL Requirements:
+### Crafting-LVL Requirements:
   - Leather: 10
   - Wood: 15
   - Stone: 25
   - Iron: 50
   - Diamond: 75
   - Netherite: 150
-### 🌱 Crop-LVL Requirements:
+### Crop-LVL Requirements:
   - WHEAT: 1
   - CARROTS: 2
   - POTATOES: 2
