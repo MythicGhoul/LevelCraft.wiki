@@ -53,9 +53,11 @@ If the object already has a rarity, a higher rarity core must be used to improve
 
 This would be the correct way to create and improve an article.
 
-Item Tier: Common(vanilla) → Uncommon → Rare → Epic → Legendary → MasterCraft
+### Item Tier 
+Common(vanilla) → Uncommon → Rare → Epic → Legendary → MasterCraft
 
-Core tier for update: Uncommon → Rare → Epic → Legendary → Mastercraft
+### Core tier for update
+Uncommon → Rare → Epic → Legendary → Mastercraft
 
 In short, an item's level needs a higher Core level to be upgraded.
 
