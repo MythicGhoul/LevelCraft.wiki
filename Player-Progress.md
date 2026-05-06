@@ -38,3 +38,15 @@ In this menu you can track the progress of each skill.
 You will be able to see the scope of the skill.
 You will be able to see how much experience you have accumulated for each skill.
 The levels needed to unlock a perk.
+
+# 🗡 Player Gui Foge
+This menu allows you to form new items to make them more powerful. You need a core and a permitted item to be able to forge it.
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/ForgeGui.png?raw=true)
+Mobs will rarely drop items with rarity, quality and power.
+These can be improved with cores.
+The rarity of the item can be leveled up.
+If you want to improve an object that does not have a tier (vanilla), you must use a common core to be able to give it statistics and make it a little more powerful.
+If the object already has a rarity, a higher rarity core must be used to improve it.
+
+## Cores and Rarities
+Cores are valuable items used to upgrade your weapons, armor and tools, each core has its own level, from a Common core with low stats to a Master core that grants even higher stats.
