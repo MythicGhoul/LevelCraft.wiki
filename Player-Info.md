@@ -48,16 +48,16 @@ logging, killing mobs, etc.
 
 # Experience values
 ## **Ores**
-   - Coal: 3-7 _xp_
-   - Stone: 1-2 _xp_
-   - Copper: 7-13 _xp_
-   - Iron: 15-25 _xp_
-   - Redstone: 10-20 _xp_
-   - Gold: 15-25
-   - Lapis: 10-15 _xp_
-   - Diamond: 30-45 _xp_
-   - Emerald: 50-70 _xp_
-   - Debris: 100-125 _xp_
+   - COAL: 3-7 _xp_
+   - STONE: 1-2 _xp_
+   - COPPER: 7-13 _xp_
+   - IRON: 15-25 _xp_
+   - REDSTONE: 10-20 _xp_
+   - GOLD: 15-25
+   - LAPIS: 10-15 _xp_
+   - DIAMOND: 30-45 _xp_
+   - EMERALD: 50-70 _xp_
+   - DEBRIS: 100-125 _xp_
 
 ## **Blocks**
    - DIRT: 3-6 _xp_
