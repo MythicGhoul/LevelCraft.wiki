@@ -1,5 +1,5 @@
-## 🎮 Gameplay progress.
-## ⚒ Player Requirements
+# 🎮 Gameplay progress.
+# ⚒ Player Requirements
 **LevelCraft has a custom progression system.**
 
 The mineral item sets used for weapons, armor, and tools are limited to the player's skill level.
@@ -8,14 +8,14 @@ It will be explained in more detail below.
 
 The requirements for mineral tiers are as follows:
 
-### Crafting-LVL Requirements:
+## Crafting-LVL Requirements:
   - Leather: 10
   - Wood: 15
   - Stone: 25
   - Iron: 50
   - Diamond: 75
   - Netherite: 150
-### Crop-LVL Requirements:
+## Crop-LVL Requirements:
   - WHEAT: 1
   - CARROTS: 2
   - POTATOES: 2
@@ -30,7 +30,7 @@ The requirements for mineral tiers are as follows:
   - CACTUS: 3
   - GLOW_BERRIES: 8
 
-## ♦ Player Gui Stats
+# ♦ Player Gui Stats
 You can view and track the progress of your skills with the _/lc stasts_ or _/stats_ command
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/stats.PNG?raw=true)
 
