@@ -12,3 +12,23 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 2. Put the [LevelCraft](https://github.com/MythicGhoul/LevelCraft/wiki) Plugin in your _Server/Plugins_ folder.
 3. Start or Restart your server to correctly load the plugin.
 4. Check your console, if the plugin loads correctly it will output **LevelCraft: Was Enabled!**.
+
+## Features
+
+■ Skill Progression System
+■ Milestone System
+■ Runesmith System
+■ Runesmith Milestones
+■ Rank Path System
+■ Combat & Stat Scaling
+■ Mob Scaling System
+■ Rarity & Forge System
+■ Coin Economy System
+■ Immersive UI
+■ Admin Management
+
+## ⚡ Performance
+
+Lightweight ✔
+Optimised systems ✔
+Large server ready ✔
