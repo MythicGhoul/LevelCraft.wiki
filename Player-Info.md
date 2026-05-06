@@ -6,7 +6,7 @@ logging, killing mobs, etc.
 ## ⚔ Combat 
 - You gain experience by killing mobs.
 - The higher the level of the mob, the more experience it will give you.
-- He will also give you money as a reward depending on the level of the mob.
+- They also give you money as a reward depending on the level of the mob.
 - The Bosses release more experience (EnderDragon, Wither and Warden).
 
 ## ⛏ Mining
@@ -22,7 +22,16 @@ logging, killing mobs, etc.
 - The rarer the crop, the more experience it will give you.
 
 ## 🎣 Fishing
+- Gain experience fishing.
+- One sushi a year doesn't hurt.
 
+## 🐮 Hunting
+- Gain experience by hunting animals.
+- They also give you money as a reward depending on the level of the mob.
+
+## ⚒ Smithing
+- Gives you experience when forging an item.
+- Forging items with better quality gives you more experience.
 ## Experience values
 **Ores:**
    - Coal: 3 to 7
