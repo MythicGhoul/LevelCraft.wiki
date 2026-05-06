@@ -46,6 +46,8 @@ logging, killing mobs, etc.
 - Gives you experience when crafting runes.
 - More powerful runes grant more experience.
 
+***
+
 # 🎟 Milestones for Skills
 Reaching a certain skill level will grant you additional bonuses.
 
@@ -91,8 +93,41 @@ Reaching a certain skill level will grant you additional bonuses.
 - **LvL 40: Forge Sparks** → Chance to gain useful forge materials.
 - **LvL 50: Master Smith** → Rare chance to forge premium rewards.
 
+### Exploration
+- **LvL 10: Trailblazer** → Gain 10% more Exploration XP.
+- **LvL 25: Swiftstride** → Gain an additional movement speed bonus.
+- **LvL 40: Pathfinder** → Chance to find useful travel supplies.
+- **LvL 50: Wanderer's Luck** → Rare chance to discover valuable exploration loot.
+
+### Excavation
+- **LvL 10: Steady Digging** → Gain 10% more Excavation XP.
+- **LvL 25: Soft Ground** → Chance to gain extra excavation materials.
+- **LvL 40: Buried Finds** → Chance to uncover hidden materials while digging.
+- **LvL 50: Ancient Relics** → Rare chance to unearth valuable relics.
+
+### Crafting
+- **LvL 10: Efficient Hands** → Gain 10% more Crafting XP.
+- **LvL 25: Careful Assembly** → Chance to recover part of your crafting materials.
+- **LvL 40: Artisan's Touch** → Chance to craft an extra result.
+- **LvL 50: Masterwork** → Rare chance to gain premium crafting supplies.
+
+### Runesmith
+- **LvL 10: Careful Inscription** → Gain 10% more Runesmith XP.
+- **LvL 25: Efficient Scribing** → Chance to craft an extra rune.
+- **LvL 40: Empowered Runes** → Rune effects become more powerful.
+- **LvL 50: Master Runeweaver** → Rare chance to preserve a rune when used.
+
+***
 
 # 🟢 Experience values
+## **CraftingEXP**
+   - Leather: 10
+   - Wood: 15
+   - Stone: 25
+   - Iron: 50
+   - Diamond: 75
+   - Netherite: 150
+
 ## **Ores**
    - COAL: 3-7 _xp_
    - STONE: 1-2 _xp_
