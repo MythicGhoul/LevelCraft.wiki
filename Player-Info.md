@@ -46,8 +46,8 @@ logging, killing mobs, etc.
 - Gives you experience when crafting runes.
 - More powerful runes grant more experience.
 
-## Experience values
-**Ores:**
+# Experience values
+## **Ores:**
    - Coal: 3-7 _xp_
    - Stone: 1-2 _xp_
    - Copper: 7-13 _xp_
@@ -59,7 +59,7 @@ logging, killing mobs, etc.
    - Emerald: 50-70 _xp_
    - Debris: 100-125 _xp_
 
-**Blocks:**
+## **Blocks:**
    - DIRT: 3-6 _xp_
    - GRASS_BLOCK: 3-6 _xp_
    - COARSE_DIRT: 4-7 _xp_
@@ -73,7 +73,7 @@ logging, killing mobs, etc.
    - SUSPICIOUS_SAND: 15-25 _xp_
    - SUSPICIOUS_GRAVEL: 15-25 _xp_
 
-**Passive-Mobs:**
+## **Passive-Mobs:**
    - CHICKEN: 3-6 _xp_
    - RABBIT: 4-8 _xp_
    - SHEEP: 5-10 _xp_
