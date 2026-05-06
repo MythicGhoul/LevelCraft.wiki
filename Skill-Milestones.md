@@ -1,4 +1,3 @@
-# 🎟 Milestones for Skills
 Reaching a certain skill level will grant you additional bonuses.
 
 ### Combat
