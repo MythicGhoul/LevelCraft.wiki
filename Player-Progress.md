@@ -68,3 +68,13 @@ Note: Every time you improve an item, its probability of being able to be improv
 Cores are valuable items used to upgrade your weapons, armor and tools, each core has its own level, from a Common core with low stats to a Master core that grants even higher stats.
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Cores.PNG?raw=true)
+
+## 💎Runes
+
+You can create Runes that will help you on your adventure, each Rune has unique abilities.
+
+### Runes Crafting Recipes.
+Basic Runes:
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/Rune.webp?raw=true)
+Greater Runes:
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/GreatRune.webp?raw=true)
