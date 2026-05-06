@@ -46,7 +46,7 @@ logging, killing mobs, etc.
 - Gives you experience when crafting runes.
 - More powerful runes grant more experience.
 
-#Perks for Skills
+# 🎟 Perks for Skills
 Reaching a certain skill level will grant you additional bonuses.
 
 ### Combat:
