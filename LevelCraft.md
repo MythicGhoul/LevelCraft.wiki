@@ -15,17 +15,17 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 
 ## Features
 
-■ Skill Progression System.
-■ Milestone System.
-■ Runesmith System.
-■ Runesmith Milestones.
-■ Rank Path System.
-■ Combat & Stat Scaling.
-■ Mob Scaling System.
-■ Rarity & Forge System.
-■ Coin Economy System.
-■ Immersive UI.
-■ Admin Management.
+* ■ Skill Progression System.
+*  ■ Milestone System.
+* ■ Runesmith System.
+* ■ Runesmith Milestones.
+* ■ Rank Path System.
+* ■ Combat & Stat Scaling.
+* ■ Mob Scaling System.
+* ■ Rarity & Forge System.
+* ■ Coin Economy System.
+* ■ Immersive UI.
+* ■ Admin Management.
 
 ## ⚡ Performance
 
