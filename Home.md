@@ -7,8 +7,11 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 
 ***
 
-## Navigation
-- Installation
+# Plugin Content
+## Installation
+
+
+
 - Commands & Permissions
 - Skills Overview
 - Fishing
