@@ -1,4 +1,4 @@
-# LevelCraft Wiki
+# Home
 ## Plugin Info
 Welcome to the official LevelCraft Wiki.
 
