@@ -30,5 +30,11 @@ The requirements for mineral tiers are as follows:
   - CACTUS: 3
   - GLOW_BERRIES: 8
 
+## ♦ Player Gui Stats
 You can view and track the progress of your skills with the _/lc stasts_ or _/stats_ command
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/stats.PNG?raw=true)
+
+In this menu you can track the progress of each skill.
+You will be able to see the scope of the skill.
+You will be able to see how much experience you have accumulated for each skill.
+The levels needed to unlock a perk.
