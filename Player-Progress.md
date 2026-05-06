@@ -40,7 +40,7 @@ You will be able to see how much experience you have accumulated for each skill.
 The levels needed to unlock a perk.
 
 # 🗡 Player Gui Foge
-This menu allows you to form new items to make them more powerful. You need a core and a permitted item to be able to forge it.
+This menu allows you to forge new items to make them more powerful. You need a core and a permitted item to be able to forge it.
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/ForgeGui.png?raw=true)
 Mobs will rarely drop items with rarity, quality and power.
 These can be improved with cores.
