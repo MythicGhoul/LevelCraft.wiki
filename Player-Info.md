@@ -41,7 +41,9 @@ logging, killing mobs, etc.
 ## 🪕 Excavation
 - Gain experience by digging blocks like dirt, sand, etc.
 - Flattening a mountain has never been as good as it is now.
-
+## 💱 Crafting
+- Gain experience crafting weapons, armor, and tools
+- The rarer the item's material, the more experience you will gain.
 ## 💎Runesmith
 - Gives you experience when crafting runes.
 - More powerful runes grant more experience.
