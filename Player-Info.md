@@ -31,7 +31,14 @@ logging, killing mobs, etc.
 
 ## ⚒ Smithing
 - Gives you experience when forging an item.
+- Use _/lc forge_ to forge an item.
 - Forging items with better quality gives you more experience.
+
+## 🏃‍♂️ Exploration
+- Gives you experience when exploring.
+- Get out and explore the world, it's beautiful.
+
+
 ## Experience values
 **Ores:**
    - Coal: 3 to 7
