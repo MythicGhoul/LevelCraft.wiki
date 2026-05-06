@@ -15,7 +15,7 @@ The requirements for mineral tiers are as follows:
   - Iron: 50
   - Diamond: 75
   - Netherite: 150
-### Crop-EXP Requirements: #Farming lvl unlockables
+### Crop-EXP Requirements:
   - WHEAT: 1
   - CARROTS: 2
   - POTATOES: 2
