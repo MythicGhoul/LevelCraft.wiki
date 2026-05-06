@@ -49,17 +49,17 @@ logging, killing mobs, etc.
 # 🎟 Perks for Skills
 Reaching a certain skill level will grant you additional bonuses.
 
-### Combat:
-- LvL 10: Battle Hardened → Gain 10% more Combat XP.
-- LvL 25: Savage Strikes → Chance to deal bonus damage on hit.
-- LvL 40: Bloodthirst →  Chance to heal after defeating enemies.
-- LvL 50: Executioner → Rare chance to gain extra rewards on kill.
+### Combat
+- **LvL 10: Battle Hardened** → Gain 10% more Combat XP.
+- **LvL 25: Savage Strikes** → Chance to deal bonus damage on hit.
+- **LvL 40: Bloodthirst** →  Chance to heal after defeating enemies.
+- **LvL 50: Executioner** → Rare chance to gain extra rewards on kill.
 
-### Mining:
-- LvL 10: Stonebreaker → Gain 10% more Mining XP.
-- LvL 25: Vein Miner → Chance to break connected ore veins.
-- LvL 40: Rich Veins →  Chance to gain bonus ore from mining.
-- LvL 50: Ancient Cache → Rare chance to uncover valuable buried ore.
+### Mining
+- **LvL 10: Stonebreaker** → Gain 10% more Mining XP.
+- **LvL 25: Vein Miner** → Chance to break connected ore veins.
+- **LvL 40: Rich Veins** →  Chance to gain bonus ore from mining.
+- **LvL 50: Ancient Cache** → Rare chance to uncover valuable buried ore.
 
 
 # Experience values
