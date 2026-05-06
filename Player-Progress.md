@@ -29,3 +29,6 @@ The requirements for mineral tiers are as follows:
   - SUGAR_CANE: 2
   - CACTUS: 3
   - GLOW_BERRIES: 8
+
+You can view and track the progress of your skills with the _/lc stasts_ or _/stats_ command
+![alt](<img width="351" height="184" alt="image" src="https://github.com/user-attachments/assets/8f6f0c90-8ece-459a-a365-1e8e79d7f9c9" />)
