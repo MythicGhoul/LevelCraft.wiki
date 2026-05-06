@@ -1,6 +1,7 @@
 # Gameplay progress.
 ## Player Requirements
 **LevelCraft has a custom progression system.**
+
 The mineral item sets used for weapons, armor, and tools are limited to the player's skill level.
 The player's progress depends on the level of skills they have, that is, they will not be able to use an item that is above their skill level.
 It will be explained in more detail below.
