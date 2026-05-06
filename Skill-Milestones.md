@@ -54,7 +54,7 @@ Reaching a certain skill level will grant you additional bonuses.
 - **LvL 40: Buried Finds** → Chance to uncover hidden materials while digging.
 - **LvL 50: Ancient Relics** → Rare chance to unearth valuable relics.
 
-###  Crafting
+### 💱 Crafting
 - **LvL 10: Efficient Hands** → Gain 10% more Crafting XP.
 - **LvL 25: Careful Assembly** → Chance to recover part of your crafting materials.
 - **LvL 40: Artisan's Touch** → Chance to craft an extra result.
