@@ -46,7 +46,7 @@ logging, killing mobs, etc.
 - Gives you experience when crafting runes.
 - More powerful runes grant more experience.
 
-# 🎟 Perks for Skills
+# 🎟 Milestones for Skills
 Reaching a certain skill level will grant you additional bonuses.
 
 ### Combat
@@ -66,6 +66,30 @@ Reaching a certain skill level will grant you additional bonuses.
 - **LvL 25: Tree Feller** → Chance to fell an entire tree at once.
 - **LvL 40: Resin Harvest** → Chance to extract bonus natural materials.
 - **LvL 50: Ancient Timber** → Rare chance to uncover valuable forest finds.
+
+### Farming
+- **LvL 10: Green Thumb** → Gain 10% more Farming XP.
+- **LvL 25: Harvest Burst** → Chance to harvest nearby crops and auto-replant from inventory.
+- **LvL 40: Bountiful Harvest** → Chance to gain bonus crops when harvesting.
+- **LvL 50: Blessed Yield** → Rare chance to receive premium farming rewards.
+
+### Fishing
+- **LvL 10: Steady Hands** → Gain 10% more Fishing XP.
+- **LvL 25: Double Hook** → Chance to pull in an extra fish.
+- **LvL 40: Treasure Find** → Chance to reel in useful fishing loot.
+- **LvL 50: Sunken Relic** → Rare chance to recover relics from the depths.
+
+### Hunting
+- **LvL 10: Keen Eye** → Gain 10% more Hunting XP.
+- **LvL 25: Clean Kill** → Chance to gain extra drops from hunted animals.
+- **LvL 40: Game Forager** → Chance to uncover useful hunting materials.
+- **LvL 50: Hunter's Cache** → Rare chance to reveal premium hunting rewards.
+
+### Smithing
+- **LvL 10: Tempered Hands** → Gain 10% more Smithing XP.
+- **LvL 25: Efficient Smelting** → Chance to gain extra smelted output.
+- **LvL 40: Forge Sparks** → Chance to gain useful forge materials.
+- **LvL 50: Master Smith** → Rare chance to forge premium rewards.
 
 
 # 🟢 Experience values
