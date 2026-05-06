@@ -61,8 +61,14 @@ Reaching a certain skill level will grant you additional bonuses.
 - **LvL 40: Rich Veins** →  Chance to gain bonus ore from mining.
 - **LvL 50: Ancient Cache** → Rare chance to uncover valuable buried ore.
 
+### Woodcutting
+- **LvL 10: Efficient Cuts** → Gain 10% more Woodcutting XP.
+- **LvL 25: Tree Feller** → Chance to fell an entire tree at once.
+- **LvL 40: Resin Harvest** → Chance to extract bonus natural materials.
+- **LvL 50: Ancient Timber** → Rare chance to uncover valuable forest finds.
 
-# Experience values
+
+# 🟢 Experience values
 ## **Ores**
    - COAL: 3-7 _xp_
    - STONE: 1-2 _xp_
