@@ -14,13 +14,13 @@ logging, killing mobs, etc.
 - Rare minerals grant better experience.
 ### Experience values
 **Ores:**
-    Coal: 3 to 7
-    Stone: 1 to 2
-    Copper: 7 to 13
-    Iron: 15 to 25
-    Redstone: 10 to 20
-    Gold: 15 to 25
-    Lapis: 10 to 15
-    Diamond: 30 to 45
-    Emerald: 50 to 70
-    Debris: 100 to 125
+   - Coal: 3 to 7
+   - Stone: 1 to 2
+   - Copper: 7 to 13
+   - Iron: 15 to 25
+   - Redstone: 10 to 20
+   - Gold: 15 to 25
+   - Lapis: 10 to 15
+   - Diamond: 30 to 45
+   - Emerald: 50 to 70
+   - Debris: 100 to 125
