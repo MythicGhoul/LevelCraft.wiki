@@ -63,8 +63,16 @@ Common(vanilla) → Uncommon → Rare → Epic → Legendary → MasterCraft
 
 ## Core tier for upgrade
 Uncommon → Rare → Epic → Legendary → Mastercraft
-
 In short, an item's level needs a higher Core level to be upgraded.
+ 
+Each rarity grants additional stats to the item, meaning that a **Common** rarity item will have different stats than a **Legendary** rarity item.
+
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/tier_item.PNG?raw=true)
+
+_The images show an example of a **Common** rarity Iron chest piece and a **Legendary** rarity iron chest piece._
+
+
+
 
 Note: Every time you improve an item, its probability of being able to be improved will decrease. A common item has a 100% probability of improvement. This probability decreases depending on the rarity of the item.
 
