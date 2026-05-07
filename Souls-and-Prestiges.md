@@ -9,4 +9,5 @@ You can see how many souls you have in your profile menu, which you can access w
 Each time you die, you lose a soul. Once you reach 0 souls, you will no longer be able to keep your inventory.
 
 You can obtain more souls by collecting 9 **Shard of Fallen Essence** to obtain a **Purified Soul** which you can use to add another soul and continue preserving your inventory after dying.
-[text](https://github.com/yordanfrank123/mcserver/blob/main/crafting_soul1.png?raw=true)
+
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/crafting_soul1.png?raw=true
