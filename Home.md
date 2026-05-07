@@ -31,6 +31,7 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 ## 📈 Planned Features
 
 - Prestige System
+- Socket System
 - Souls Expansion
 - Relics & Trinkets
 - Talent Trees
