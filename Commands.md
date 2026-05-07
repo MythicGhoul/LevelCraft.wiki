@@ -11,12 +11,12 @@ Command | Permission | Description
 /lc rank info | none | Displays information about the rank path you chose, the title it entails, and the player's overall level.
 /lc guide | none | Displays a LevelCraft quick guide within the game
 /lc prestige | none | Displays the prestige menu where you can reset your level in exchange for souls
+ 
+<!--EndFragment-->
 
 ***
 
 # Admin Commands
-
-<!--EndFragment-->
 
 <!--StartFragment-->
 Command | Permission | Description
