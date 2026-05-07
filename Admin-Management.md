@@ -113,3 +113,25 @@ You can enable rare coin bag drops, and you can change the probability of obtain
     - Rare-Bag: 100,250 → _**Minimum and maximum value that a rare bag can release**_
     - Epic-Bag: 250,500
     - Legendary-Bag: 500,1000
+
+***
+
+# Requirements System
+
+As you may know, LevelCraft has a system of requirements for using items of assigned material tiers.
+
+The following format corresponds to the customization of requirements for each material tier.
+
+**These requirements are associated with the player's _Crafting_ skill level.**
+
+- Unlock-Levels:
+  - Materials:
+    - Wood: 1
+    - Stone: 3
+    - Leather: 5
+    - Copper: 10
+    - Iron: 20
+    - Gold: 30
+    - Diamond: 40
+    - Netherite: 50
+
