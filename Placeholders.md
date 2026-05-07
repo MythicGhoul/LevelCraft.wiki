@@ -28,5 +28,5 @@ Download PlaceholderApi [HERE](https://www.spigotmc.org/resources/placeholderapi
 * `%levelcraft_excavation_level%`→ Show current Excavation skill level.
 ***
 The following placeholders show the player's ranking and level.
-* %levelcraft_top_1_name% → Replace the number 1 with the position number in the ranking you want to obtain (Top 10 maximum)
-* %levelcraft_top_1_level% → Replace the number 1 with the position number in the ranking level you want to obtain (Top 10 maximum)
+* `%levelcraft_top_1_name% `→ Replace the number 1 with the position number in the ranking you want to obtain (Top 10 maximum)
+* `%levelcraft_top_1_level%` → Replace the number 1 with the position number in the ranking level you want to obtain (Top 10 maximum)
