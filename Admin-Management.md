@@ -22,7 +22,7 @@ To obtain or give a rare item, use the command:
 
 This command allows you to obtain an item from any available material and with any rarity you desire. You can obtain the same item from the same material but with a different rarity, making it more dynamic to acquire items of the same type but with greater power.
 
-# Exp System
+# 🟢 Exp System
 Each skill can be configured to define a minimum and maximum amount of experience that can be gained by performing an action.
 
 These options are represented within the **config.yml** file.
@@ -80,7 +80,7 @@ You can also enable or disable experience gained from killing a player with the 
     /lc admin pvp
 
 ***
-# Economy System
+# 💰 Economy System
 
 The Coin Economy system is similar to the experience system.
 
@@ -116,7 +116,7 @@ You can enable rare coin bag drops, and you can change the probability of obtain
 
 ***
 
-# Requirements System
+# ⚒ Requirements System
 
 As you may know, LevelCraft has a system of requirements for using items of assigned material tiers.
 
