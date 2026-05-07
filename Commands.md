@@ -4,13 +4,13 @@
 <!--StartFragment-->
 Command | Permission | Description
 -- | -- | --
-/profile | none | The base command for ValhallaMMO features
-/stats | none | Shows you all accessible /val commands
-/lc stats | none | Allows you to give anyone any amount of any skill experience.If no player is given, exp will be given to command sender
-/lc forge | none | Allows access to the recipe manager, allowing the user to create, edit, and delete recipes
-/lc rank | none | Creates a new recipe of the given type with the given name.The name must be unique
-/lc rank info | none | Directly brings up the recipe editor for the given recipe
-/lc guide | none | Copies an existing recipe and gives the cop
-/lc prestige | none | Copies an existing recipe and gives the cop
+/profile | none | Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
+/stats | none | Alias for Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
+/lc stats | none | Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
+/lc forge | none | Displays the Forge menu where you can upgrade your weapons and armor.
+/lc rank | none | Displays the Rank Path menu, here you can see the information for each Rank Path and choose one.
+/lc rank info | none | Displays information about the rank path you chose, the title it entails, and the player's overall level.
+/lc guide | none | Displays a LevelCraft quick guide within the game
+/lc prestige | none | Displays the prestige menu where you can reset your level in exchange for souls
 
 <!--EndFragment-->
