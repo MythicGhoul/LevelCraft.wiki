@@ -18,7 +18,7 @@ In this menu:
 
 To obtain or give a rare item, use the command:
 
-**/lc admin item `<player>` `<material>` `<rarity>`>**
+      **/lc admin item `<player>` `<material>` `<rarity>`>**
 
 This command allows you to obtain an item from any available material and with any rarity you desire. You can obtain the same item from the same material but with a different rarity, making it more dynamic to acquire items of the same type but with greater power.
 
