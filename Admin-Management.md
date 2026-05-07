@@ -94,7 +94,7 @@ These will be grouped into a single section.
     - Zombie: 10,50 → _**10 is the minimum number of coins they can release and 50 is the maximum number.**_
     - Spider: 5,20
 
-- Animals: 3,10 → _**This section is for all mobs of the hunting skill**_
+- Animals: 3,10 → _**This section is for all mobs of the Hunting skill**_
 
 The bosses also have their own section where you can set custom experience and money values.
 - Bosses:
