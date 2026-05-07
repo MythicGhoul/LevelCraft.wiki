@@ -23,3 +23,5 @@ Each time you perform a Prestige, you'll gain +2 Soul Skills and bonuses to expe
 You can perform a Prestige a maximum of five times. To do so, access the Ascension Altar menu with the command **`/lc prestige.`**
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Prestige.PNG?raw=true)
+
+You can see your Prestige in your profile menu, which you can access with **`/profile`.**
