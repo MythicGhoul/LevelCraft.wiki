@@ -30,9 +30,9 @@ You will find it in the following format:
 
 Example:
 
-==============================
+-==============================
       Excavation EXP 
-==============================
+-==============================
 
 Excavation:
   - Blocks:
