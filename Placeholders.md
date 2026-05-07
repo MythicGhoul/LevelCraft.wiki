@@ -17,12 +17,12 @@ Download PlaceholderApi [HERE](https://www.spigotmc.org/resources/placeholderapi
 ***
 * `%levelcraft_souls%` Shows the Player's current soul count
 ***
-`%levelcraft_combat_level%` Show current Combat skill level.
-`%levelcraft_mining_level%` Show current Mining skill level.
-`%levelcraft_woodcutting_level%` Show current Woodcutting skill level.
-`%levelcraft_farming_level%` Show current Farming skill level.
-`%levelcraft_fishing_level%` Show current Fishing skill level.
-`%levelcraft_hunting_level%` Show current Hunting skill level.
-`%levelcraft_smithing_level%` Show current Smithing skill level.
-`%levelcraft_exploration_level%` Show current Exploration skill level.
-`%levelcraft_excavation_level%` Show current Excavation skill level.
+* `%levelcraft_combat_level%` Show current Combat skill level.
+* `%levelcraft_mining_level%` Show current Mining skill level.
+* `%levelcraft_woodcutting_level%` Show current Woodcutting skill level.
+* `%levelcraft_farming_level%` Show current Farming skill level.
+* `%levelcraft_fishing_level%` Show current Fishing skill level.
+* `%levelcraft_hunting_level%` Show current Hunting skill level.
+* `%levelcraft_smithing_level%` Show current Smithing skill level.
+* `%levelcraft_exploration_level%` Show current Exploration skill level.
+* `%levelcraft_excavation_level%` Show current Excavation skill level.
