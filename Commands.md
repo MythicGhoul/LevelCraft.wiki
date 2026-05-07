@@ -5,7 +5,7 @@
 Command | Permission | Description
 -- | -- | --
 /profile | none | Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
-/stats | none | Alias for Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
+/stats | none | Alternative for displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
 /lc stats | none | Displays the player information menu, where you can view your Stats, Skills, Rank Path, Progress, milestones, etc.
 /lc forge | none | Displays the Forge menu where you can upgrade your weapons and armor.
 /lc rank | none | Displays the Rank Path menu, here you can see the information for each Rank Path and choose one.
