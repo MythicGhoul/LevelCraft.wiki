@@ -29,7 +29,7 @@ Command | Permission | Description
 /lc admin item <player> <material> <rarity> | none | Displays information about the rank path you chose, the title it entails, and the player's overall level.
 /lc admin rune `<player>` `<rune>` `<mount>` | none | Displays a LevelCraft quick guide within the game
 /lc admin frag `<amount>` | none | Displays the prestige menu where you can reset your level in exchange for souls
-/lc admin `blood` `<mobs|players|all>` `<on|off|toggle>` | none | Displays the prestige menu where you can reset your level in exchange for souls
+/lc admin blood <mobs|players|all> <on|off|toggle> | none | Displays the prestige menu where you can reset your level in exchange for souls
 /lc admin pvp | none | Displays the prestige menu where you can reset your level in exchange for souls
 
 <!--EndFragment-->
