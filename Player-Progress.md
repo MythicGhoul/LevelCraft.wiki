@@ -91,3 +91,24 @@ Basic Runes:
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Rune.webp?raw=true)
 Greater Runes:
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/GreatRune.webp?raw=true)
+
+# 🔷 Sockets and Gems
+
+Socket and Gem system .
+
+Weapons and armor will have sockets where you can place gems that will allow you to provide more power to your items.
+This allows you to add buffed gems to your weapons that contain available sockets.
+Each gem will give you an additional bonus such as more experience, more damage, etc.
+Current Gems:
+
+* Ruby of Strength — Increased Damage
+* Sapphire of Vitality — Increased Health
+* Emerald of Wisdom — Increased Skill XP
+* Shard of Grace — Increased Movement Speed
+
+All gems are fully integrated into the new socket system and support:
+* Custom models
+* Persistent gem data
+* Dynamic socket lore
+* Future expansion compatibility
+_**You can download the resource pack [here](https://www.dropbox.com/scl/fi/axrfln0vlx6u4trzgippg/LevelCraft.zip?rlkey=1cjbwbmmygad48l8nsfna12t9&st=klwdrg0g&dl=1). Likewise, the resource package is already included when downloading the plugin.**_
