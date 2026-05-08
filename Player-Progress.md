@@ -82,14 +82,14 @@ Cores are valuable items used to upgrade your weapons, armor and tools, each cor
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Cores.PNG?raw=true)
 
-# 💎Runes
+# 💎Spells
 
-You can create Runes that will help you on your adventure, each Rune has unique abilities.
+You can create Spells that will help you on your adventure, each Spell has unique abilities.
 
-### Runes Crafting Recipes.
-Basic Runes:
+### Spell Crafting Recipes.
+Basic Spells:
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/Rune.webp?raw=true)
-Greater Runes:
+Greater Spells:
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/GreatRune.webp?raw=true)
 
 # 🔷 Sockets and Gems
