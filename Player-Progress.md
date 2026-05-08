@@ -111,4 +111,5 @@ All gems are fully integrated into the new socket system and support:
 * Persistent gem data
 * Dynamic socket lore
 * Future expansion compatibility
+
 _**You can download the resource pack [here](https://www.dropbox.com/scl/fi/axrfln0vlx6u4trzgippg/LevelCraft.zip?rlkey=1cjbwbmmygad48l8nsfna12t9&st=klwdrg0g&dl=1). Likewise, the resource package is already included when downloading the plugin.**_
