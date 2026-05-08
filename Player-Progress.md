@@ -99,6 +99,9 @@ Socket and Gem system .
 Weapons and armor will have sockets where you can place gems that will allow you to provide more power to your items.
 This allows you to add buffed gems to your weapons that contain available sockets.
 Each gem will give you an additional bonus such as more experience, more damage, etc.
+
+![alt](https://github.com/yordanfrank123/mcserver/blob/main/image2.png?raw=true)
+
 Current Gems:
 
 * Ruby of Strength — Increased Damage
