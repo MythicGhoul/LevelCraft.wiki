@@ -102,7 +102,7 @@ Each gem will give you an additional bonus such as more experience, more damage,
 
 ![alt](https://github.com/yordanfrank123/mcserver/blob/main/image2.png?raw=true)
 
-Current Gems:
+## Current Gems:
 
 * Ruby of Strength — Increased Damage
 * Sapphire of Vitality — Increased Health
