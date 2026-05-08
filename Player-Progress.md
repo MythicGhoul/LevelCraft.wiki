@@ -113,3 +113,10 @@ All gems are fully integrated into the new socket system and support:
 * Future expansion compatibility
 
 _**You can download the resource pack [here](https://www.dropbox.com/scl/fi/axrfln0vlx6u4trzgippg/LevelCraft.zip?rlkey=1cjbwbmmygad48l8nsfna12t9&st=klwdrg0g&dl=1). Likewise, the resource package is already included when downloading the plugin.**_
+
+Socketed gems can now drop naturally from hostile mobs through the combat system.
+This creates the first true gameplay loop for the upcoming item enhancement system:
+
+**Fight → Loot Gems → Socket Gear → Grow Stronger**
+
+All sockets can be equipped to a weapon by opening your inventory, picking up the gem and simply placing on the same slot as the desired tool/weapon/armor. specifically whatever the exp boost gem is placed on you will be granted 10% more exp within that skill i.e combat(swords) mining(pickaxe) etc.
