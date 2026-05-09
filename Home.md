@@ -14,6 +14,10 @@ Item Forging, Item Progression, Mob Scaling according to player progress.
 3. Start or Restart your server to correctly load the plugin.
 4. Check your console, if the plugin loads correctly it will output **LevelCraft: Was Enabled!**.
 
+### Dependencies
+1. Level craft requires Vault for economy integration. Download it [here(https://www.spigotmc.org/resources/vault.34315/).
+2. LoveCraft requires Placeholderapi as a soft dependency for placeholder integration. Download it [here](https://www.spigotmc.org/resources/placeholderapi.6245/).
+ 
 ## 🗒 Features 
 
 * Skill Progression System. ✅
