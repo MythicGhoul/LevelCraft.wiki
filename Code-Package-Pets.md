@@ -1,0 +1,21 @@
+# Source package — Pets
+
+*[Developer](Home) · [All articles](All-Pages)*
+
+> **Source of truth:** `Pets` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+
+The uploaded Java source contains **3** classes in this directory. Use these articles for exact declared methods, constants, persistent-data keys, configuration paths and event handler entrypoints.
+
+| Class | Source lines | Declared methods | Event handlers |
+| --- | --- | --- | --- |
+| [WolfLevelListener](Code-Pets-WolfLevelListener) | 271 | 11 | 10 |
+| [WolfLevelManager](Code-Pets-WolfLevelManager) | 506 | 30 | 0 |
+| [WolfRegenTask](Code-Pets-WolfRegenTask) | 55 | 2 | 0 |
+
+These source-reference articles **do not** substitute for an in-game behavior test, especially for event ordering, tick scheduling and third-party plugin integration.
+
+[Java source index](Java-Source-Index)
+
+---
+
+[← Wiki home](Home) · [All pages](All-Pages)
