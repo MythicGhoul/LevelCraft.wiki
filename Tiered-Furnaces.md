@@ -1,9 +1,5 @@
 # All Five Tiered Furnaces
 
-*[Items](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/Furnaces/TieredFurnaceTier.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Tiered Furnaces reduce cook time and can generate additional output with chance-based bonuses. `TieredFurnaceTier.java` defines the exact values.
 
 | Furnace | Tier | Cook-time multiplier | Bonus chance | Bonus amount | Smithing required |
@@ -18,6 +14,5 @@ Tiered Furnaces reduce cook time and can generate additional output with chance-
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
-
+[← Wiki home](Home) · [Browse all features](All-Pages)
 [All five exact furnace recipes](Custom-Recipes)

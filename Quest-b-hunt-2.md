@@ -1,75 +1,20 @@
-# B-Rank: Bastion Breach — Quest
+# B-Rank: Bastion Breach
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_hunt_2`
+Defeat **45 Piglin Brute** mobs.
 
-## Objective
-
-- Defeat 45 Piglin Brute.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Bastion Breach |
-| Icon | GOLDEN_AXE |
-| Type | KILL_MOB |
-| Target | PIGLIN_BRUTE |
-| Amount | 45 |
-| Quest-Line | b_rank_hunts |
-| Line-Order | 2 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [B Rank Hunts questline](Questline-b-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 3650 |
-| Skill-XP | Enabled: True; COMBAT: 4200 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 3,650
+- **Combat XP:** 4,200
 
-[Return to questline](Questline-b-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_hunt_2:
-  Display-Name: '&9B-Rank: Bastion Breach'
-  Description:
-  - '&7Defeat &e45 Piglin Brute&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: GOLDEN_AXE
-  Type: KILL_MOB
-  Target: PIGLIN_BRUTE
-  Amount: 45
-  Quest-Line: b_rank_hunts
-  Line-Order: 2
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 3650
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 4200
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

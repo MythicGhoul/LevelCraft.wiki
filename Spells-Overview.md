@@ -1,10 +1,6 @@
 # Complete Spell Compendium
 
-*[Magic](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/MagicItems/SpellRegistry.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-The supplied source registers **49 spells**. Every row below is the exact **base** value from `SpellRegistry.java`, not guaranteed in-game damage after scaling. See the individual spell page for scaled values, utility effects, visual/status details and ideal single-target totals.
+LevelCraft includes **49 spells**, from early-game healing and fire attacks to legendary world-shaking magic. Each spell has its own **Sorcery level requirement, mana cost, cooldown and base damage**. Select any spell below for its full effects and damage estimates. **Base damage is not final damage:** your Sorcery level, perks, enemy armour and area effects can change the result.
 
 ## Basic spells
 
@@ -85,9 +81,8 @@ The supplied source registers **49 spells**. Every row below is the exact **base
 | [Null Dominion](Spell-null-dominion) | Void | 50 | 75 | 75 | 70.0 |
 | [DOOM](Spell-doom) | Void | 50 | 85 | 90 | 72.0 |
 
-
 [How spell damage is calculated](Spell-Damage-Calculation) · [Casting, loadouts and mana](Mana-and-Wands)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

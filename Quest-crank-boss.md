@@ -1,75 +1,20 @@
-# C Is For Crap, I'm Screwed! — Quest
+# C Is For Crap, I'm Screwed!
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `crank_boss`
+kill boss **1 × C Rank Promo**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | C Is For Crap, I'm Screwed! |
-| Type | KILL_BOSS |
-| Target | C_RANK_PROMO |
-| Amount | 1 |
-| Quest-Line | crank |
-| Line-Order | 11 |
-| Permission-Tier | D |
-| Repeatable | No |
+This is step **11** of the [Crank questline](Questline-crank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 3500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: True; msg %player% Congratulations on finishing your exam! You are now C-Rank, manuadd %player% c-rank, crate key givem %player% artifact 2, bcast Congratulations %player%, for reaching C-Rank., manudelp %player% essentials.warps.Boss-C-Rank, manload |
+- **Combat XP:** 3,500
+- **Additional server-awarded rewards** may be granted on completion (varies by server integrations).
 
-**Note:** command rewards depend on installed external plugins or command syntax; this Wiki reproduces their configured form and does not guarantee the external command exists.
+## Completing the quest
 
-[Return to questline](Questline-crank)
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-## Full configuration record
-
-```yaml
-crank_boss:
-  Display-Name: '&b&lC Is For Crap, I''m Screwed!'
-  Type: KILL_BOSS
-  Target: C_RANK_PROMO
-  Amount: 1
-  Quest-Line: crank
-  Line-Order: 11
-  Permission-Tier: D
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 3500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: true
-      Rewards:
-      - msg %player% Congratulations on finishing your exam! You are now &bC-Rank
-      - manuadd %player% c-rank
-      - crate key givem %player% artifact 2
-      - bcast Congratulations %player%, for reaching C-Rank.
-      - manudelp %player% essentials.warps.Boss-C-Rank
-      - manload
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

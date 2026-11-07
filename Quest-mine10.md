@@ -1,67 +1,19 @@
-# Master Miner — Quest
+# Master Miner
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `mine10`
+**Mine 250** eligible targets or actions.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Master Miner |
-| Type | MINE_BLOCK |
-| Target | ANY |
-| Amount | 250 |
-| Quest-Line | mining |
-| Line-Order | 10 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **10** of the [Mining questline](Questline-mining).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; MINING: 1800 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Mining XP:** 1,800
 
-[Return to questline](Questline-mining)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-mine10:
-  Display-Name: '&6Master Miner'
-  Type: MINE_BLOCK
-  Target: ANY
-  Amount: 250
-  Quest-Line: mining
-  Line-Order: 10
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        MINING: 1800
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

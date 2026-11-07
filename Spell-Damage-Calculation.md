@@ -1,9 +1,5 @@
 # Spell Damage Calculation
 
-*[Magic](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/MagicItems/SpellDamageCalculator.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 The authoritative code is `SpellDamageCalculator.getScaledDamage(player, spell)`. For a spell whose registry damage is above 0:
 
 ```text
@@ -31,4 +27,4 @@ TierCatchup: BASIC 0.010, ADVANCED 0.006, RARE 0.003, EPIC/ULTIMATE/LEGENDARY 0.
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

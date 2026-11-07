@@ -1,75 +1,20 @@
-# B-Rank: End City Sweep — Quest
+# B-Rank: End City Sweep
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_hunt_3`
+Defeat **60 Shulker** mobs.
 
-## Objective
-
-- Defeat 60 Shulker.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: End City Sweep |
-| Icon | SHULKER_SHELL |
-| Type | KILL_MOB |
-| Target | SHULKER |
-| Amount | 60 |
-| Quest-Line | b_rank_hunts |
-| Line-Order | 3 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [B Rank Hunts questline](Questline-b-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 4350 |
-| Skill-XP | Enabled: True; COMBAT: 4900 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 4,350
+- **Combat XP:** 4,900
 
-[Return to questline](Questline-b-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_hunt_3:
-  Display-Name: '&9B-Rank: End City Sweep'
-  Description:
-  - '&7Defeat &e60 Shulker&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: SHULKER_SHELL
-  Type: KILL_MOB
-  Target: SHULKER
-  Amount: 60
-  Quest-Line: b_rank_hunts
-  Line-Order: 3
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 4350
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 4900
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

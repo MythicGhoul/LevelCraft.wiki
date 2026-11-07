@@ -1,67 +1,19 @@
-# Spell It Out For Me — Quest
+# Spell It Out For Me
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `arank_spells`
+**Cast 750** eligible targets or actions.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Spell It Out For Me |
-| Type | CAST_SPELL |
-| Target | ANY |
-| Amount | 750 |
-| Quest-Line | arank |
-| Line-Order | 6 |
-| Permission-Tier | B |
-| Repeatable | No |
+This is step **6** of the [Arank questline](Questline-arank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; SORCERY: 4500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Sorcery XP:** 4,500
 
-[Return to questline](Questline-arank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-arank_spells:
-  Display-Name: '&d&lSpell It Out For Me'
-  Type: CAST_SPELL
-  Target: ANY
-  Amount: 750
-  Quest-Line: arank
-  Line-Order: 6
-  Permission-Tier: B
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 4500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

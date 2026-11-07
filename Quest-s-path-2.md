@@ -1,75 +1,20 @@
-# S-Rank: Angler Survey — Quest
+# S-Rank: Angler Survey
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_path_2`
+**catch fish 350** eligible targets or actions.
 
-## Objective
-
-- Catch 350 fish.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Angler Survey |
-| Icon | FISHING_ROD |
-| Type | CATCH_FISH |
-| Target | ANY |
-| Amount | 350 |
-| Quest-Line | s_rank_pathfinder |
-| Line-Order | 2 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [S Rank Pathfinder questline](Questline-s-rank-pathfinder).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 10000 |
-| Skill-XP | Enabled: True; FISHING: 12500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 10,000
+- **Fishing XP:** 12,500
 
-[Return to questline](Questline-s-rank-pathfinder)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_path_2:
-  Display-Name: '&4&lS-Rank: Angler Survey'
-  Description:
-  - '&7Catch &e350 fish&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: FISHING_ROD
-  Type: CATCH_FISH
-  Target: ANY
-  Amount: 350
-  Quest-Line: s_rank_pathfinder
-  Line-Order: 2
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 10000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FISHING: 12500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,9 +1,5 @@
 # Character Card and Player Statistics
 
-*[Players](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `PlayerStats.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Players can inspect their LevelCraft progression through `/stats`, `/profile` and `/lc stats`. The Character Card GUI exposes a combination of active progression data and optional integrations.
 
 ## Data families
@@ -16,12 +12,10 @@ Players can inspect their LevelCraft progression through `/stats`, `/profile` an
 - Party/clan data, claimed territory, kills/deaths and other counters where stored.
 - Known spells, active loadout slots, equipment Power Level and sockets.
 
-The exact displayed items depend on loaded managers and whether optional systems are enabled. See the exhaustive [PlaceholderAPI reference](PlaceholderAPI-Reference) for machine-readable properties.
-
-**Source:** `Utils/PlayerStats.java`, `Utils/StatsConfig.java`, `Utils/PlayerStatsConfiguration.java`, `Utils/SqlStatsConfiguration.java`, `Utils/StatsDatabase.java`, `Utils/Placeholders.java`.
+The exact displayed items depend on loaded managers and whether optional systems are enabled. See the exhaustive PlaceholderAPI reference for machine-readable properties.
 
 [Skills](Skills-Overview) · [Races](Races-Overview) · [Paths](Paths-Overview)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

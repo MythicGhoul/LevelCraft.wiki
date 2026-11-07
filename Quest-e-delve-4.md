@@ -1,76 +1,21 @@
-# E-Rank: Level 1 Core Purge — Quest
+# E-Rank: Level 1 Core Purge
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `e_delve_4`
+corruption core **1 × Level 1**.
 
-## Objective
-
-- Eliminate 1 level 1 corruption core.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank: Level 1 Core Purge |
-| Icon | CRYING_OBSIDIAN |
-| Type | CORRUPTION_CORE |
-| Target | LEVEL_1 |
-| Amount | 1 |
-| Quest-Line | e_rank_delving |
-| Line-Order | 4 |
-| Permission-Tier | E |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [E Rank Delving questline](Questline-e-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1000 |
-| Skill-XP | Enabled: True; COMBAT: 720, EXPLORATION: 600 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,000
+- **Combat XP:** 720
+- **Exploration XP:** 600
 
-[Return to questline](Questline-e-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-e_delve_4:
-  Display-Name: '&bE-Rank: Level 1 Core Purge'
-  Description:
-  - '&7Eliminate &e1 level 1 corruption core&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: CRYING_OBSIDIAN
-  Type: CORRUPTION_CORE
-  Target: LEVEL_1
-  Amount: 1
-  Quest-Line: e_rank_delving
-  Line-Order: 4
-  Permission-Tier: E
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 720
-        EXPLORATION: 600
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

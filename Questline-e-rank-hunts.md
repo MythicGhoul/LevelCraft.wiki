@@ -1,54 +1,20 @@
-# E-Rank • Guild Hunt Contracts — Questline
+# E-Rank • Guild Hunt Contracts
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Combat assignments against increasingly dangerous creatures. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `e_rank_hunts`
+## Quest walkthrough
 
-- Combat assignments against increasingly dangerous creatures.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [E-Rank: Crypt Clearance](Quest-e-hunt-1) | Defeat 50 Zombie mobs. |
+| 2 | [E-Rank: Bone Patrol](Quest-e-hunt-2) | Defeat 40 Skeleton mobs. |
+| 3 | [E-Rank: Webbed Roads](Quest-e-hunt-3) | Defeat 40 Spider mobs. |
+| 4 | [E-Rank: Powder Watch](Quest-e-hunt-4) | Defeat 30 Creeper mobs. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank • Guild Hunt Contracts |
-| Icon | NETHERITE_SWORD |
-| Slot | 19 |
-| Sequential | Yes |
-| Permission-Tier | E |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [E-Rank: Crypt Clearance](Quest-e-hunt-1) | KILL_MOB | ZOMBIE | 50 |
-| 2 | [E-Rank: Bone Patrol](Quest-e-hunt-2) | KILL_MOB | SKELETON | 40 |
-| 3 | [E-Rank: Webbed Roads](Quest-e-hunt-3) | KILL_MOB | SPIDER | 40 |
-| 4 | [E-Rank: Powder Watch](Quest-e-hunt-4) | KILL_MOB | CREEPER | 30 |
-
-## Exact questline configuration
-
-```yaml
-e_rank_hunts:
-  Display-Name: '&bE-Rank • Guild Hunt Contracts'
-  Description:
-  - '&7Combat assignments against increasingly dangerous creatures.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: NETHERITE_SWORD
-  Slot: 19
-  Sequential: true
-  Permission-Tier: E
-  Quests:
-  - e_hunt_1
-  - e_hunt_2
-  - e_hunt_3
-  - e_hunt_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

@@ -1,75 +1,20 @@
-# A-Rank: Angler Survey — Quest
+# A-Rank: Angler Survey
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `a_path_2`
+**catch fish 220** eligible targets or actions.
 
-## Objective
-
-- Catch 220 fish.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank: Angler Survey |
-| Icon | FISHING_ROD |
-| Type | CATCH_FISH |
-| Target | ANY |
-| Amount | 220 |
-| Quest-Line | a_rank_pathfinder |
-| Line-Order | 2 |
-| Permission-Tier | A |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [A Rank Pathfinder questline](Questline-a-rank-pathfinder).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 6000 |
-| Skill-XP | Enabled: True; FISHING: 7500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 6,000
+- **Fishing XP:** 7,500
 
-[Return to questline](Questline-a-rank-pathfinder)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-a_path_2:
-  Display-Name: '&cA-Rank: Angler Survey'
-  Description:
-  - '&7Catch &e220 fish&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: FISHING_ROD
-  Type: CATCH_FISH
-  Target: ANY
-  Amount: 220
-  Quest-Line: a_rank_pathfinder
-  Line-Order: 2
-  Permission-Tier: A
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 6000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FISHING: 7500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

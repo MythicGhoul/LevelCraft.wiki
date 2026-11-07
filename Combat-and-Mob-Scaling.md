@@ -1,9 +1,5 @@
 # Combat, Mob Levels and Difficulty
 
-*[World](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `MobScaling.java / config.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## Normal mob level targeting
 
 The spawning code (`MobScaling.getMobLevel`) considers **Survival and Adventure players within 128 blocks** of the spawn location, uses the **lowest nearby Total Level** (normalized 1–550), and applies a triangular random spread around that level. Players in Creative/Spectator and dead players do not contribute. With no eligible player, mobs default to level 1. After the mob is tagged with `mob_level`, its level does not change when a stronger player walks nearby.
@@ -49,4 +45,4 @@ Combat skill level, rarity bonus, held item's Power Level, path/race passives, w
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

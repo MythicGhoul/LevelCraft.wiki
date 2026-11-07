@@ -1,54 +1,20 @@
-# S-Rank • Delving Mandates — Questline
+# S-Rank • Delving Mandates
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Mining, excavation and corruption-core contracts. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `s_rank_delving`
+## Quest walkthrough
 
-- Mining, excavation and corruption-core contracts.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [S-Rank: Mythic Netherite Reserve](Quest-s-delve-1) | Mine 128 × Ancient Debris. |
+| 2 | [S-Rank: Obsidian Dominion](Quest-s-delve-2) | Mine 512 × Obsidian. |
+| 3 | [S-Rank: Worldshaper Contract](Quest-s-delve-3) | Dig 4096 eligible targets or actions. |
+| 4 | [S-Rank: Level 10 Core Purge](Quest-s-delve-4) | corruption core 1 × Level 10. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank • Delving Mandates |
-| Icon | DIAMOND_PICKAXE |
-| Slot | 29 |
-| Sequential | Yes |
-| Permission-Tier | S |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [S-Rank: Mythic Netherite Reserve](Quest-s-delve-1) | MINE_BLOCK | ANCIENT_DEBRIS | 128 |
-| 2 | [S-Rank: Obsidian Dominion](Quest-s-delve-2) | MINE_BLOCK | OBSIDIAN | 512 |
-| 3 | [S-Rank: Worldshaper Contract](Quest-s-delve-3) | DIG_BLOCK | ANY | 4096 |
-| 4 | [S-Rank: Level 10 Core Purge](Quest-s-delve-4) | CORRUPTION_CORE | LEVEL_10 | 1 |
-
-## Exact questline configuration
-
-```yaml
-s_rank_delving:
-  Display-Name: '&4&lS-Rank • Delving Mandates'
-  Description:
-  - '&7Mining, excavation and corruption-core contracts.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: DIAMOND_PICKAXE
-  Slot: 29
-  Sequential: true
-  Permission-Tier: S
-  Quests:
-  - s_delve_1
-  - s_delve_2
-  - s_delve_3
-  - s_delve_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

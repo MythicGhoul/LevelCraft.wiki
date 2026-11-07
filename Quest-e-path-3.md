@@ -1,75 +1,20 @@
-# E-Rank: Arcane Fieldwork — Quest
+# E-Rank: Arcane Fieldwork
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `e_path_3`
+**Cast 25** eligible targets or actions.
 
-## Objective
-
-- Cast 25 spells of any type.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank: Arcane Fieldwork |
-| Icon | BLAZE_ROD |
-| Type | CAST_SPELL |
-| Target | ANY |
-| Amount | 25 |
-| Quest-Line | e_rank_pathfinder |
-| Line-Order | 3 |
-| Permission-Tier | E |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [E Rank Pathfinder questline](Questline-e-rank-pathfinder).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 750 |
-| Skill-XP | Enabled: True; SORCERY: 900 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 750
+- **Sorcery XP:** 900
 
-[Return to questline](Questline-e-rank-pathfinder)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-e_path_3:
-  Display-Name: '&bE-Rank: Arcane Fieldwork'
-  Description:
-  - '&7Cast &e25 spells&7 of any type.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: BLAZE_ROD
-  Type: CAST_SPELL
-  Target: ANY
-  Amount: 25
-  Quest-Line: e_rank_pathfinder
-  Line-Order: 3
-  Permission-Tier: E
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 750
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 900
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

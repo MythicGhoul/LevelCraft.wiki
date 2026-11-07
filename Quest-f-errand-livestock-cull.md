@@ -1,75 +1,20 @@
-# F-Rank: Livestock Cull — Quest
+# F-Rank: Livestock Cull
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_livestock_cull`
+Defeat **12 Cow** mobs.
 
-## Objective
-
-- Hunt 12 cows for the Guild kitchens.
-- A modest contract for aspiring hunters.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Livestock Cull |
-| Icon | BEEF |
-| Type | KILL_MOB |
-| Target | COW |
-| Amount | 12 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 4 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **4** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 65 |
-| Skill-XP | Enabled: True; HUNTING: 90 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 65
+- **Hunting XP:** 90
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_livestock_cull:
-  Display-Name: '&7F-Rank: Livestock Cull'
-  Description:
-  - '&7Hunt &612 cows &7for the Guild kitchens.'
-  - '&8A modest contract for aspiring hunters.'
-  Icon: BEEF
-  Type: KILL_MOB
-  Target: COW
-  Amount: 12
-  Quest-Line: f_rank_errands
-  Line-Order: 4
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 65
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        HUNTING: 90
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

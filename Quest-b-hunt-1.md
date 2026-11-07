@@ -1,75 +1,20 @@
-# B-Rank: Fortress Cull — Quest
+# B-Rank: Fortress Cull
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_hunt_1`
+Defeat **120 Wither Skeleton** mobs.
 
-## Objective
-
-- Defeat 120 Wither Skeleton.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Fortress Cull |
-| Icon | WITHER_SKELETON_SKULL |
-| Type | KILL_MOB |
-| Target | WITHER_SKELETON |
-| Amount | 120 |
-| Quest-Line | b_rank_hunts |
-| Line-Order | 1 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [B Rank Hunts questline](Questline-b-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 2950 |
-| Skill-XP | Enabled: True; COMBAT: 3500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 2,950
+- **Combat XP:** 3,500
 
-[Return to questline](Questline-b-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_hunt_1:
-  Display-Name: '&9B-Rank: Fortress Cull'
-  Description:
-  - '&7Defeat &e120 Wither Skeleton&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: WITHER_SKELETON_SKULL
-  Type: KILL_MOB
-  Target: WITHER_SKELETON
-  Amount: 120
-  Quest-Line: b_rank_hunts
-  Line-Order: 1
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 2950
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 3500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

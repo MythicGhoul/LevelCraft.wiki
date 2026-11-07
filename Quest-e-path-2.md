@@ -1,75 +1,20 @@
-# E-Rank: Angler Survey — Quest
+# E-Rank: Angler Survey
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `e_path_2`
+**catch fish 30** eligible targets or actions.
 
-## Objective
-
-- Catch 30 fish.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank: Angler Survey |
-| Icon | FISHING_ROD |
-| Type | CATCH_FISH |
-| Target | ANY |
-| Amount | 30 |
-| Quest-Line | e_rank_pathfinder |
-| Line-Order | 2 |
-| Permission-Tier | E |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [E Rank Pathfinder questline](Questline-e-rank-pathfinder).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 600 |
-| Skill-XP | Enabled: True; FISHING: 750 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 600
+- **Fishing XP:** 750
 
-[Return to questline](Questline-e-rank-pathfinder)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-e_path_2:
-  Display-Name: '&bE-Rank: Angler Survey'
-  Description:
-  - '&7Catch &e30 fish&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: FISHING_ROD
-  Type: CATCH_FISH
-  Target: ANY
-  Amount: 30
-  Quest-Line: e_rank_pathfinder
-  Line-Order: 2
-  Permission-Tier: E
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 600
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FISHING: 750
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -116,7 +116,7 @@ One universal wand; spells are learned separately
 | C | ENDER_CHEST |
 | N | NETHERITE_INGOT |
 
-Produces the special PDC-linked Transmutation Chest
+Produces the special item data-linked Transmutation Chest
 
 ### [Netherite Scythe](Recipe-Netherite-Scythe)
 

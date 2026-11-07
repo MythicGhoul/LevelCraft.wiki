@@ -1,9 +1,5 @@
 # Path Power Tiers and Bonus Scaling
 
-*[Paths](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/RankManagement/RankManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 `RankManager.getPowerTier()` determines how a configured path's passive statistics increase based on a player's Total Level. It is a multiplicative **tier weight**, not the XP level of an individual skill.
 
 | Total Level | Power Tier |
@@ -22,4 +18,4 @@ For example, a Warrior whose melee bonus is configured as `0.05 × tier` gains a
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

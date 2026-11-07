@@ -1,19 +1,15 @@
 # Ice Spell
 
-*[Magic](Home) · [All articles](All-Pages)*
+**School:** Ice · **Tier:** Basic · **Identifier:** `ice`
 
-> **Source of truth:** `SpellRegistry.java / WandListener.java / SpellDamageCalculator.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-**School:** Ice · **Tier:** Basic · **Internal ID:** `ice`
-
-## Requirements and cast cost
+## Unlock requirements
 
 | Stat | Value |
 | --- | --- |
 | Minimum Sorcery level | 5 |
 | Mana cost (base) | 5 |
 | Cooldown (base) | 4 seconds |
-| Registry base damage | 14.0 |
+| Base damage | 14.0 |
 
 The player must **learn/discover** the spell and equip it in one of six spellbook slots before casting. A learned spell still cannot be cast below its required Sorcery level.
 
@@ -21,33 +17,23 @@ The player must **learn/discover** the spell and equip it in one of six spellboo
 
 | Damage statistic | Value |
 | --- | --- |
-| Registry base damage | 14.0 |
+| Base damage | 14.0 |
 | Power multiplier | 1.35× |
 | At unlock level 5 | 24.35 |
 | At Sorcery 50 | 141.14 |
 
 **Ideal total at unlock:** 24.35 damage. **Ideal total at Sorcery 50:** 141.14 damage. These are **pre-mitigation estimates**, not promised combat damage; pulses, invulnerability frames, armor and range matter.
 
-## What happens when cast
+## What the spell does
 
-- The spell is implemented through `SpellVisuals.castIceStream(...)`.
-- Potion/status types referenced in the implementation: `SLOWNESS`.
-- Visual particle types referenced: `SNOWFLAKE`.
-- Cast sound: `BLOCK_GLASS_BREAK`.
+- **Status effects:** `SLOWNESS`.
+- **Visual effects:** `SNOWFLAKE`.
+- **Cast sound:** `BLOCK_GLASS_BREAK`.
 
-## Mana and cooldown at Sorcery 50
+## Archmage discount (Sorcery 50)
 
 If the player enables the level-50 **Archmage** perk, both base mana and cooldown are multiplied by **0.90**. Mana is rounded **up** to a whole number and never below 1; cooldown is clamped to at least 0.25 seconds. Mana is charged only after a spell cast reports success.
 
-## Technical references
-
-- Registry: `src/MagicItems/SpellRegistry.java`
-- Casting: `src/MagicItems/WandListener.java`
-- Damage scaling: `src/MagicItems/SpellDamageCalculator.java`
-- Visual/effects: `src/MagicItems/SpellVisuals.java`
-
-[All spells](Spells-Overview) · [Damage formula](Spell-Damage-Calculation) · [Mana and wands](Mana-and-Wands)
-
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

@@ -1,9 +1,5 @@
 # All 41 Questlines
 
-*[Quests](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 The supplied `quests.yml` defines **41 questlines**; all step lists, ordering, rank gates, sequential requirements, and individual objectives are documented in linked pages.
 
 | Questline | ID | Required rank | Sequential | Promotion | Steps |
@@ -54,4 +50,4 @@ The supplied `quests.yml` defines **41 questlines**; all step lists, ordering, r
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

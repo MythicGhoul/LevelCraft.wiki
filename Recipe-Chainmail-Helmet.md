@@ -7,7 +7,7 @@
 [C] [ ] [C]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -16,7 +16,5 @@
 ## Notes
 
 Vanilla chainmail item with LevelCraft rarity applied on crafted equipment
-
-**Implementation:** `src/ItemHandlers/ChainmailRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

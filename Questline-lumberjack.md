@@ -1,66 +1,26 @@
-# The Way Of The Axe — Questline
+# The Way Of The Axe
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank questline** · **10 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Lets do some logging! Increased log count means more XP.
 
-**Questline ID:** `lumberjack`
+## Quest walkthrough
 
-- Lets do some logging!
-- Increased log count means more XP.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [First Swing](Quest-log1) | Chop 10 eligible targets or actions. |
+| 2 | [Splintered Beginnings](Quest-log2) | Chop 25 eligible targets or actions. |
+| 3 | [Woodland Worker](Quest-log3) | Chop 40 eligible targets or actions. |
+| 4 | [Axe Apprentice](Quest-log4) | Chop 60 eligible targets or actions. |
+| 5 | [Timber Trail](Quest-log-5) | Chop 85 eligible targets or actions. |
+| 6 | [Forest Forager](Quest-log6) | Chop 110 eligible targets or actions. |
+| 7 | [Canopy Cutter](Quest-log7) | Chop 140 eligible targets or actions. |
+| 8 | [Timber Titan](Quest-log8) | Chop 175 eligible targets or actions. |
+| 9 | [Heart Of The Forest](Quest-log9) | Chop 210 eligible targets or actions. |
+| 10 | [Master Lumberjack](Quest-log10) | Chop 250 eligible targets or actions. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | The Way Of The Axe |
-| Icon | IRON_AXE |
-| Slot | 11 |
-| Sequential | Yes |
-| Permission-Tier | F |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [First Swing](Quest-log1) | CHOP_LOG | ANY | 10 |
-| 2 | [Splintered Beginnings](Quest-log2) | CHOP_LOG | ANY | 25 |
-| 3 | [Woodland Worker](Quest-log3) | CHOP_LOG | ANY | 40 |
-| 4 | [Axe Apprentice](Quest-log4) | CHOP_LOG | ANY | 60 |
-| 5 | [Timber Trail](Quest-log-5) | CHOP_LOG | ANY | 85 |
-| 6 | [Forest Forager](Quest-log6) | CHOP_LOG | ANY | 110 |
-| 7 | [Canopy Cutter](Quest-log7) | CHOP_LOG | ANY | 140 |
-| 8 | [Timber Titan](Quest-log8) | CHOP_LOG | ANY | 175 |
-| 9 | [Heart Of The Forest](Quest-log9) | CHOP_LOG | ANY | 210 |
-| 10 | [Master Lumberjack](Quest-log10) | CHOP_LOG | ANY | 250 |
-
-## Exact questline configuration
-
-```yaml
-lumberjack:
-  Display-Name: '&aThe Way Of The Axe'
-  Description:
-  - Lets do some logging!
-  - Increased log count means more XP.
-  Icon: IRON_AXE
-  Slot: 11
-  Sequential: true
-  Permission-Tier: F
-  Quests:
-  - log1
-  - log2
-  - log3
-  - log4
-  - log_5
-  - log6
-  - log7
-  - log8
-  - log9
-  - log10
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

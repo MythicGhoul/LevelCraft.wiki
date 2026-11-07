@@ -1,67 +1,19 @@
-# It's Coal-d Down Here — Quest
+# It's Coal-d Down Here
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `drank_coal`
+Mine **256 × Coal Ore**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | It's Coal-d Down Here |
-| Type | MINE_BLOCK |
-| Target | COAL_ORE |
-| Amount | 256 |
-| Quest-Line | drank |
-| Line-Order | 2 |
-| Permission-Tier | E |
-| Repeatable | No |
+This is step **2** of the [Drank questline](Questline-drank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; MINING: 750 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Mining XP:** 750
 
-[Return to questline](Questline-drank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-drank_coal:
-  Display-Name: '&2&lIt''s Coal-d Down Here'
-  Type: MINE_BLOCK
-  Target: COAL_ORE
-  Amount: 256
-  Quest-Line: drank
-  Line-Order: 2
-  Permission-Tier: E
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        MINING: 750
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

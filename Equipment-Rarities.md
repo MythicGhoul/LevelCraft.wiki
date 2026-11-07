@@ -1,9 +1,5 @@
 # Item Rarity, Bonuses and Sources
 
-*[Equipment](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ItemHandlers/Rarity.java / SocketManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Weapons, armor, tools, shields, bows, tridents, maces, elytra and fishing rods can receive LevelCraft rarity metadata. **VoidTouched** is corruption-exclusive and not part of ordinary rarity rolls.
 
 | ID | Display name | Damage bonus | Armor bonus | Gem sockets |
@@ -32,4 +28,4 @@ Item tier determines gem socket capacity (0–5). The upgrade forge uses specifi
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

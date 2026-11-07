@@ -1,32 +1,16 @@
-# Blood Moon: Nighttime World Event
+# 🌕 Blood Moon
 
-*[World](Home) · [All articles](All-Pages)*
+Some nights become far more dangerous. During a **Blood Moon**, hostile undead gather into recurring hordes, pushing players to defend settlements and survive until the event ends.
 
-> **Source of truth:** `BloodMoonEventManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## What happens?
 
-Blood Moon is a scheduled/configurable hostile-night event. Active worlds can acquire stronger zombie encounters, special spawn rules, rewards, and server announcements. Its own scheduler, visual feedback and Discord hook are separate from normal Corruption and the global XP event.
+- The supplied build has a **10% Blood Moon chance** for eligible nights.
+- New waves can appear approximately every **45 seconds** during the event.
+- A wave typically tries to bring **5–15 zombies per player**.
+- A local cap of **25 zombies** limits how many can gather around a player.
 
-## Complete shipped configuration
+## Surviving the event
 
-| Setting | Default |
-| --- | --- |
-| Chance-Percent | 10.0 |
-| Horde.Interval-Seconds | 45 |
-| Horde.Min-Zombies-Per-Player | 5 |
-| Horde.Max-Zombies-Per-Player | 15 |
-| Horde.Max-Zombies-Near-Player | 25 |
+Prepare a safe retreat, keep food and healing available, and use your combat perks, wand spells and party support to handle waves. Blood Moon difficulty is influenced by the server's normal mob levelling rules.
 
-## Operational notes
-
-- The manager selects eligible worlds, checks the moon timing/rolls and marks active worlds.
-- Special zombies carry PDC identity to preserve behavior.
-- Spawn density and sunlight-burning behavior are configurable.
-- Admins can manually force events through available handlers/GUI controls where exposed.
-
-**Source:** `WorldEvents/BloodMoonEventManager.java`.
-
-[World encounters](World-Encounters) · [Fishing events](Fishing-Events)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Combat and mob scaling](Combat-and-Mob-Scaling) · [World encounters](World-Encounters) · [Magic](Spells-Overview)

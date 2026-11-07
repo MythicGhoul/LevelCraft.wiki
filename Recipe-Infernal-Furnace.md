@@ -8,7 +8,7 @@
 [O] [E] [O]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -20,7 +20,5 @@
 ## Notes
 
 Requires Smithing 35
-
-**Implementation:** `src/Furnaces/TieredFurnaceRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

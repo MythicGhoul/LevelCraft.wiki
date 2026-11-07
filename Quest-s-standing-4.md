@@ -1,75 +1,20 @@
-# S-Rank: Demon King Contract — Quest
+# S-Rank: Demon King Contract
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_standing_4`
+kill boss **1 × Demon King**.
 
-## Objective
-
-- Defeat the world boss Demon King.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Demon King Contract |
-| Icon | NETHER_STAR |
-| Type | KILL_BOSS |
-| Target | DEMON_KING |
-| Amount | 1 |
-| Quest-Line | s_rank_standing |
-| Line-Order | 4 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [S Rank Standing questline](Questline-s-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 20000 |
-| Skill-XP | Enabled: True; COMBAT: 25000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 20,000
+- **Combat XP:** 25,000
 
-[Return to questline](Questline-s-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_standing_4:
-  Display-Name: '&4&lS-Rank: Demon King Contract'
-  Description:
-  - '&7Defeat the world boss &eDemon King&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: NETHER_STAR
-  Type: KILL_BOSS
-  Target: DEMON_KING
-  Amount: 1
-  Quest-Line: s_rank_standing
-  Line-Order: 4
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 20000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 25000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

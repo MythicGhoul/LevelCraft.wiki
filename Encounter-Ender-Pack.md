@@ -1,95 +1,26 @@
-# Ender Pack — World Encounter
+# Ender Pack
 
-*[World](Home) · [All articles](All-Pages)*
+A roaming encounter that can appear while exploring. These packs are separate from corruption outbreaks and special boss fights.
 
-> **Source of truth:** `config.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Enemies you may encounter
 
-Encounter spawns are governed by both this template and global `World-Encounters` settings (cooldowns, roll intervals, player distance, claim checks, active caps).
-
-| Setting | Exact shipped value |
+| Enemy | Pack size |
 | --- | --- |
-| Enabled | Yes |
-| Name | Ender Pack |
-| Weight | 6 |
-| Worlds | List of 0 items: None |
-| Environments | List of 1 items: NORMAL |
-| Biomes | List of 0 items: None |
-| Min-Y | -64 |
-| Max-Y | 320 |
-| Surface-Only | Yes |
-| Require-Night | No |
-| Require-Rain | No |
-| Sunlight-Immune | Yes |
-| Pack-Radius | 10 |
-| Mobs.ENDERMAN.Min | 3 |
-| Mobs.ENDERMAN.Max | 5 |
-| Mobs.ENDERMITE.Min | 1 |
-| Mobs.ENDERMITE.Max | 3 |
-| Leader.Enabled | Yes |
-| Leader.Chance | 0.24 |
-| Leader.Type | ENDERMAN |
-| Leader.Name | Void Stalker |
-| Leader.Health-Multiplier | 3.0 |
-| Leader.Damage-Multiplier | 1.75 |
-| Leader.Armor-Bonus | 5.0 |
-| Leader.Ability | VOID_STEP |
-| Leader.Ability-Interval-Seconds | 8 |
-| Leader.Glowing | No |
-| Boss.Enabled | No |
-| Boss.Chance | 0.02 |
-| Boss.Boss-Id |  |
-| Rewards.Combat-XP | 170 |
-| Rewards.Money | 275.0 |
-| Rewards.Commands | List of 0 items: None |
+| Enderman | 3–5 |
+| Endermite | 1–3 |
 
-## Complete configuration
+## Pack leader
 
-```yaml
-Ender-Pack:
-  Enabled: true
-  Name: '&5Ender Pack'
-  Weight: 6
-  Worlds: []
-  Environments:
-  - NORMAL
-  Biomes: []
-  Min-Y: -64
-  Max-Y: 320
-  Surface-Only: true
-  Require-Night: false
-  Require-Rain: false
-  Sunlight-Immune: true
-  Pack-Radius: 10
-  Mobs:
-    ENDERMAN:
-      Min: 3
-      Max: 5
-    ENDERMITE:
-      Min: 1
-      Max: 3
-  Leader:
-    Enabled: true
-    Chance: 0.24
-    Type: ENDERMAN
-    Name: '&5&lVoid Stalker'
-    Health-Multiplier: 3.0
-    Damage-Multiplier: 1.75
-    Armor-Bonus: 5.0
-    Ability: VOID_STEP
-    Ability-Interval-Seconds: 8
-    Glowing: false
-  Boss:
-    Enabled: false
-    Chance: 0.02
-    Boss-Id: ''
-  Rewards:
-    Combat-XP: 170
-    Money: 275.0
-    Commands: []
-```
+**Void Stalker** may accompany the group. Leader appearance chance: **24%**. It has **3.0× health** and **1.75× damage** compared with its base mob. Its signature ability is **Void Step**.
 
-[All encounters](World-Encounters)
+## Where and when
 
----
+- Found on accessible surface locations.
+- Dimension: Normal.
 
-[← Wiki home](Home) · [All pages](All-Pages)
+## Rewards for defeating the encounter
+
+- **Combat XP:** 170
+- **Coins:** 275
+
+[All roaming encounters](World-Encounters) · [Mob scaling](Combat-and-Mob-Scaling)

@@ -1,75 +1,20 @@
-# D-Rank: Ironbound Reserve — Quest
+# D-Rank: Ironbound Reserve
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_delve_1`
+Mine **128 × Iron Ore**.
 
-## Objective
-
-- Mine 128 Iron Ore.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Ironbound Reserve |
-| Icon | IRON_BLOCK |
-| Type | MINE_BLOCK |
-| Target | IRON_ORE |
-| Amount | 128 |
-| Quest-Line | d_rank_delving |
-| Line-Order | 1 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [D Rank Delving questline](Questline-d-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1050 |
-| Skill-XP | Enabled: True; MINING: 1265 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,050
+- **Mining XP:** 1,265
 
-[Return to questline](Questline-d-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_delve_1:
-  Display-Name: '&fD-Rank: Ironbound Reserve'
-  Description:
-  - '&7Mine &e128 Iron Ore&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: IRON_BLOCK
-  Type: MINE_BLOCK
-  Target: IRON_ORE
-  Amount: 128
-  Quest-Line: d_rank_delving
-  Line-Order: 1
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1050
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        MINING: 1265
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

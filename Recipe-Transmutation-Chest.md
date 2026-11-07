@@ -8,7 +8,7 @@
 [D] [N] [D]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -21,7 +21,5 @@
 ## Notes
 
 Produces the special PDC-linked Transmutation Chest
-
-**Implementation:** `src/TransmutationSystem/TransmutationSystem.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

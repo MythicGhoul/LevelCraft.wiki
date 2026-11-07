@@ -1,54 +1,20 @@
-# A-Rank • Guild Hunt Contracts — Questline
+# A-Rank • Guild Hunt Contracts
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Combat assignments against increasingly dangerous creatures. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `a_rank_hunts`
+## Quest walkthrough
 
-- Combat assignments against increasingly dangerous creatures.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [A-Rank: Evoker Eradication](Quest-a-hunt-1) | Defeat 65 Evoker mobs. |
+| 2 | [A-Rank: Monument Breaker](Quest-a-hunt-2) | Defeat 6 Elder Guardian mobs. |
+| 3 | [A-Rank: Siegebreaker](Quest-a-hunt-3) | Defeat 24 Ravager mobs. |
+| 4 | [A-Rank: Deep Dark Mandate](Quest-a-hunt-4) | Defeat 3 Warden mobs. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank • Guild Hunt Contracts |
-| Icon | NETHERITE_SWORD |
-| Slot | 19 |
-| Sequential | Yes |
-| Permission-Tier | A |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [A-Rank: Evoker Eradication](Quest-a-hunt-1) | KILL_MOB | EVOKER | 65 |
-| 2 | [A-Rank: Monument Breaker](Quest-a-hunt-2) | KILL_MOB | ELDER_GUARDIAN | 6 |
-| 3 | [A-Rank: Siegebreaker](Quest-a-hunt-3) | KILL_MOB | RAVAGER | 24 |
-| 4 | [A-Rank: Deep Dark Mandate](Quest-a-hunt-4) | KILL_MOB | WARDEN | 3 |
-
-## Exact questline configuration
-
-```yaml
-a_rank_hunts:
-  Display-Name: '&cA-Rank • Guild Hunt Contracts'
-  Description:
-  - '&7Combat assignments against increasingly dangerous creatures.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: NETHERITE_SWORD
-  Slot: 19
-  Sequential: true
-  Permission-Tier: A
-  Quests:
-  - a_hunt_1
-  - a_hunt_2
-  - a_hunt_3
-  - a_hunt_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

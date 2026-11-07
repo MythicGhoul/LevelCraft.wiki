@@ -1,76 +1,21 @@
-# C-Rank: Corruption Response — Quest
+# C-Rank: Corruption Response
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `c_path_4`
+**corruption core 5** eligible targets or actions.
 
-## Objective
-
-- Eliminate 5 corruption cores of any level.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank: Corruption Response |
-| Icon | RESPAWN_ANCHOR |
-| Type | CORRUPTION_CORE |
-| Target | ANY |
-| Amount | 5 |
-| Quest-Line | c_rank_pathfinder |
-| Line-Order | 4 |
-| Permission-Tier | C |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [C Rank Pathfinder questline](Questline-c-rank-pathfinder).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 3200 |
-| Skill-XP | Enabled: True; COMBAT: 2400, EXPLORATION: 2400 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 3,200
+- **Combat XP:** 2,400
+- **Exploration XP:** 2,400
 
-[Return to questline](Questline-c-rank-pathfinder)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-c_path_4:
-  Display-Name: '&6C-Rank: Corruption Response'
-  Description:
-  - '&7Eliminate &e5 corruption cores&7 of any level.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: RESPAWN_ANCHOR
-  Type: CORRUPTION_CORE
-  Target: ANY
-  Amount: 5
-  Quest-Line: c_rank_pathfinder
-  Line-Order: 4
-  Permission-Tier: C
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 3200
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 2400
-        EXPLORATION: 2400
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

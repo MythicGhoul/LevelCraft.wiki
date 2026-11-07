@@ -1,75 +1,20 @@
-# C-Rank: Frost Discipline — Quest
+# C-Rank: Frost Discipline
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `c_standing_3`
+Cast **45 × Ice**.
 
-## Objective
-
-- Cast 45 Ice spells.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank: Frost Discipline |
-| Icon | ENCHANTED_BOOK |
-| Type | CAST_SPELL |
-| Target | ICE |
-| Amount | 45 |
-| Quest-Line | c_rank_standing |
-| Line-Order | 3 |
-| Permission-Tier | C |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [C Rank Standing questline](Questline-c-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 2900 |
-| Skill-XP | Enabled: True; SORCERY: 3600 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 2,900
+- **Sorcery XP:** 3,600
 
-[Return to questline](Questline-c-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-c_standing_3:
-  Display-Name: '&6C-Rank: Frost Discipline'
-  Description:
-  - '&7Cast &e45 Ice spells&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENCHANTED_BOOK
-  Type: CAST_SPELL
-  Target: ICE
-  Amount: 45
-  Quest-Line: c_rank_standing
-  Line-Order: 3
-  Permission-Tier: C
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 2900
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 3600
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

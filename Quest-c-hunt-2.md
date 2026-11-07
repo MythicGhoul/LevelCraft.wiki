@@ -1,75 +1,20 @@
-# C-Rank: Axe Guard — Quest
+# C-Rank: Axe Guard
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `c_hunt_2`
+Defeat **55 Vindicator** mobs.
 
-## Objective
-
-- Defeat 55 Vindicator.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank: Axe Guard |
-| Icon | IRON_AXE |
-| Type | KILL_MOB |
-| Target | VINDICATOR |
-| Amount | 55 |
-| Quest-Line | c_rank_hunts |
-| Line-Order | 2 |
-| Permission-Tier | C |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [C Rank Hunts questline](Questline-c-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 2100 |
-| Skill-XP | Enabled: True; COMBAT: 2400 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 2,100
+- **Combat XP:** 2,400
 
-[Return to questline](Questline-c-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-c_hunt_2:
-  Display-Name: '&6C-Rank: Axe Guard'
-  Description:
-  - '&7Defeat &e55 Vindicator&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: IRON_AXE
-  Type: KILL_MOB
-  Target: VINDICATOR
-  Amount: 55
-  Quest-Line: c_rank_hunts
-  Line-Order: 2
-  Permission-Tier: C
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 2100
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 2400
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

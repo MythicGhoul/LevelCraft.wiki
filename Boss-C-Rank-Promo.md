@@ -1,185 +1,27 @@
-# Vaelora, Stormbound Judge — Boss Guide
+# 👑 Vaelora, Stormbound Judge
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 650** boss based on a **Drowned**, armed with a **Trident**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `C_Rank_Promo`
+- **Equipment:** Diamond Helmet, Diamond Chestplate, Diamond Leggings, Diamond Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 32 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | DROWNED |
-| Name | Vaelora, Stormbound Judge |
-| Level | 650 |
-| Weapon | TRIDENT |
+- **Teleport:** 8% trigger chance, 12s cooldown, 7 radius (blocks).
+- **Lightning Storm:** 8% trigger chance, 17s cooldown, 18.0 damage, 7 radius (blocks).
+- **Arcane Barrage:** 7% trigger chance, 17s cooldown, 14.0 damage, 5 projectiles.
+- **Ice Shard:** 9% trigger chance, 9s cooldown, 16.0 damage.
+- **Frost Nova:** 6% trigger chance, 18s cooldown, 6 radius (blocks), 80 slowness duration (ticks).
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | DIAMOND_HELMET |
-| Chestplate | DIAMOND_CHESTPLATE |
-| Leggings | DIAMOND_LEGGINGS |
-| Boots | DIAMOND_BOOTS |
+**Natural spawning is disabled** for this boss in the supplied build. You may encounter it through a boss spawner, event or promotion content if the server has set that up.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 32 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | No |
-| Chance | 0.001 |
-| Replace-Mob | DROWNED |
-| Worlds | List of 0 items: None |
-| Biomes | List of 0 items: None |
-| Min-Y | -64 |
-| Max-Y | 320 |
-| Min-Light | 0 |
-| Max-Light | 15 |
-| Require-Night | No |
-| Player-Radius | 40 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Teleport
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.08 |
-| Cooldown-Seconds | 12 |
-| Radius | 7 |
-
-### Lightning-Storm
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.08 |
-| Cooldown-Seconds | 17 |
-| Radius | 7 |
-| Damage | 18.0 |
-| Strikes | 4 |
-
-### Arcane-Barrage
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.07 |
-| Cooldown-Seconds | 17 |
-| Bolts | 5 |
-| Damage | 14.0 |
-| Spread-Radius | 7.0 |
-| Impact-Radius | 1.8 |
-
-### Ice-Shard
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.09 |
-| Cooldown-Seconds | 9 |
-| Damage | 16.0 |
-
-### Frost-Nova
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.06 |
-| Cooldown-Seconds | 18 |
-| Radius | 6 |
-| Slowness-Duration | 80 |
-| Slowness-Amplifier | 1 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: crate key give %player% bosskey 1, eco give %player% 10000 |
-
-## Full shipped boss definition
-
-```yaml
-C_Rank_Promo:
-  Type: DROWNED
-  Name: '&b&lVaelora, Stormbound Judge'
-  Level: 650
-  Weapon: TRIDENT
-  Armor:
-    Helmet: DIAMOND_HELMET
-    Chestplate: DIAMOND_CHESTPLATE
-    Leggings: DIAMOND_LEGGINGS
-    Boots: DIAMOND_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 32
-  Natural-Spawn:
-    Enabled: false
-    Chance: 0.001
-    Replace-Mob: DROWNED
-    Worlds: []
-    Biomes: []
-    Min-Y: -64
-    Max-Y: 320
-    Min-Light: 0
-    Max-Light: 15
-    Require-Night: false
-    Player-Radius: 40
-    Min-Players-Nearby: 1
-  Abilities:
-    Teleport:
-      Enabled: true
-      Chance: 0.08
-      Cooldown-Seconds: 12
-      Radius: 7
-    Lightning-Storm:
-      Enabled: true
-      Chance: 0.08
-      Cooldown-Seconds: 17
-      Radius: 7
-      Damage: 18.0
-      Strikes: 4
-    Arcane-Barrage:
-      Enabled: true
-      Chance: 0.07
-      Cooldown-Seconds: 17
-      Bolts: 5
-      Damage: 14.0
-      Spread-Radius: 7.0
-      Impact-Radius: 1.8
-    Ice-Shard:
-      Enabled: true
-      Chance: 0.09
-      Cooldown-Seconds: 9
-      Damage: 16.0
-    Frost-Nova:
-      Enabled: true
-      Chance: 0.06
-      Cooldown-Seconds: 18
-      Radius: 6
-      Slowness-Duration: 80
-      Slowness-Amplifier: 1
-  Rewards:
-    Commands:
-    - crate key give %player% bosskey 1
-    - eco give %player% 10000
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

@@ -1,100 +1,38 @@
-# Coins, Vault Economy, Soul Items and Sacrifice
+# 💰 Coins, Loot Bags and Souls
 
-*[Economy](Home) · [All articles](All-Pages)*
+LevelCraft adds RPG rewards to exploration and combat. Coins can pay for NPC goods, clan land and other services; souls are a separate resource used for more powerful gameplay systems.
 
-> **Source of truth:** `SoulsManager.java / config.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Earning coins
 
-## Economy
+Defeating different mobs can provide different rewards. Tougher enemies and bosses typically have higher coin ranges, and your path, Combat level and prestige can affect gains.
 
-LevelCraft requires **Vault** and bridges configured coin rewards and NPC purchases through compatible Vault economy providers. Skill rewards, guild buyers, quest rewards and certain item effects may deposit or withdraw coins.
-
-| Setting | Shipped default |
+| Enemy | Base coin range |
 | --- | --- |
-| Mob-Bag-Drops-Enabled | No |
-| Action-Bar-Minimum | 100 |
-| Multipliers.Combat-Level | 0.5 |
-| Multipliers.Rank-Path-Bonus | Yes |
-| Multipliers.Prestige-Bonus | 0.05 |
-| Path-Bonuses.Warrior | 1.1 |
-| Path-Bonuses.Artisan | 1.05 |
-| Path-Bonuses.Ranger | 1.08 |
-| Path-Bonuses.Scholar | 1.0 |
-| Path-Bonuses.Nomad | 1.12 |
-| Drops.Zombie | 10,20 |
-| Drops.Spider | 5,15 |
-| Drops.Skeleton | 20,30 |
-| Drops.Creeper | 40,55 |
-| Drops.Enderman | 12,16 |
-| Drops.Witch | 35,50 |
-| Drops.Silverfish | 15,25 |
-| Drops.Blaze | 60,80 |
-| Drops.Ghast | 75,100 |
-| Drops.Husk | 12,35 |
-| Drops.Drowned | 25,45 |
-| Drops.Phantom | 70,90 |
-| Drops.Stray | 30,50 |
-| Drops.Vindicator | 45,65 |
-| Drops.Evoker | 55,75 |
-| Drops.Pillager | 40,60 |
-| Drops.WitherSkeleton | 70,90 |
-| Drops.Ravager | 80,100 |
-| Drops.Illusioner | 90,110 |
-| Drops.Shulker | 55,75 |
-| Drops.ElderGuardian | 80,100 |
-| Drops.Vex | 40,60 |
-| Drops.PiglinBrute | 70,90 |
-| Drops.Guardian | 40,60 |
-| Drops.Hoglin | 30,50 |
-| Drops.CaveSpider | 12,28 |
-| Drops.Endermite | 18,30 |
-| Drops.MagmaCube | 20,40 |
-| Drops.Slime | 10,25 |
-| Drops.Zoglin | 55,80 |
-| Drops.ZombifiedPiglin | 28,48 |
-| Drops.Bogged | 24,42 |
-| Drops.Breeze | 65,90 |
-| Drops.Creaking | 70,95 |
-| Bosses.EnderDragon | 300,550 |
-| Bosses.Wither | 500,750 |
-| Bosses.Warden | 750,1000 |
-| Animals | 3,10 |
-| Rare-Drops.Enabled | Yes |
-| Rare-Drops.Chances.Rare-Bag | 0.15 |
-| Rare-Drops.Chances.Epic-Bag | 0.05 |
-| Rare-Drops.Chances.Legendary-Bag | 0.01 |
-| Rare-Drops.Values.Rare-Bag | 100,250 |
-| Rare-Drops.Values.Epic-Bag | 250,500 |
-| Rare-Drops.Values.Legendary-Bag | 500,1000 |
+| Zombie | 10–20 |
+| Skeleton | 20–30 |
+| Creeper | 40–55 |
+| Witch | 35–50 |
+| Blaze | 60–80 |
+| Ghast | 75–100 |
+| Ravager | 80–100 |
+| Witherskeleton | 70–90 |
+| Enderdragon | 300–550 |
+| Wither | 500–750 |
+| Warden | 750–1000 |
 
-## Soul system
+Beyond coin drops, visit [Guild Buyers](NPC-Shops-and-Guild-Buyers) and complete [quests](Quests-Overview) for additional sources of income.
 
-Souls are tracked by player and may be earned/consumed through deaths, rewards, prestige and Transmutation. Source files include `SoulSystem/SoulsManager.java`, `SoulType.java`, `SoulsDeathListener.java`.
+## Rare money bags
 
-| Setting | Shipped default |
-| --- | --- |
-| Starting | 5 |
-| Maximum | 15 |
-| Per-Prestige | 2 |
-| Gain.Fragments.Enabled | Yes |
-| Gain.Fragments.Drop-Chance | 0.02 |
-| Gain.Fragments.Craft-Amount | 9 |
-| Playtime-Rewards.Enabled | Yes |
-| Playtime-Rewards.Hours-Per-Soul | 3 |
-| Playtime-Rewards.Check-Interval-Seconds | 120 |
-| Playtime-Rewards.Count-Spectators | No |
-| Playtime-Rewards.Notify | Yes |
-| Playtime-Rewards.Anti-AFK.Enabled | Yes |
-| Playtime-Rewards.Anti-AFK.AFK-After-Minutes | 10 |
-| Playtime-Rewards.Anti-AFK.Notify-When-AFK | No |
-| Playtime-Rewards.Anti-AFK.Count-Movement-As-Activity | Yes |
-| Playtime-Rewards.Anti-AFK.Ignore-Liquid-Movement | Yes |
+Rare coin bag drops add bonus money. The supplied build lists **rare**, **epic** and **legendary** bags worth **100–250**, **250–500** and **500–1,000 coins** respectively (before any applicable multipliers).
 
-## Commands
+## Your soul resource
 
-`/lc admin souls <player> <amount>`, `/lc admin soul <player> <amount>` and other source-defined admin subcommands can modify tracked resources. Use caution: syntax and permission coverage vary by handler.
+- You begin with **5 souls**, with a normal maximum of **15**.
+- Prestige increases soul capacity by **2 per prestige level**.
+- Soul fragments have a **2% eligible drop chance**. **Nine** fragments can be combined into a soul item where supported.
+- Playing actively can award **one soul every 3 hours**. An AFK check prevents simply idling to accumulate them.
 
-[Transmutation](Transmutation-and-Aether) · [NPC shops](NPC-Shops-and-Guild-Buyers)
+Souls may be consumed by special effects, sacrifice and other systems. They are **not** the same as your coin balance or Aether.
 
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Transmutation & Aether](Transmutation-and-Aether) · [Prestige](Prestige-and-Ascension) · [Guild Loot](Guild-Loot-Items)

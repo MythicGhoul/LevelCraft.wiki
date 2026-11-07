@@ -1,67 +1,19 @@
-# Into The Boneyard — Quest
+# Into The Boneyard
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `erank_skeleton`
+Defeat **25 Skeleton** mobs.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Into The Boneyard |
-| Type | KILL_MOB |
-| Target | SKELETON |
-| Amount | 25 |
-| Quest-Line | erank |
-| Line-Order | 5 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **5** of the [Erank questline](Questline-erank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Combat XP:** 250
 
-[Return to questline](Questline-erank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-erank_skeleton:
-  Display-Name: '&b&lInto The Boneyard'
-  Type: KILL_MOB
-  Target: SKELETON
-  Amount: 25
-  Quest-Line: erank
-  Line-Order: 5
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

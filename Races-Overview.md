@@ -1,9 +1,5 @@
 # Six Playable Races
 
-*[Races](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/RaceSystems/RaceType.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Races define passive bonuses **and** a permanent drawback. The choices below come from the `RaceType` enum in this source archive.
 
 | Race | Title | Bonuses | Drawback |
@@ -21,4 +17,4 @@ Races define passive bonuses **and** a permanent drawback. The choices below com
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

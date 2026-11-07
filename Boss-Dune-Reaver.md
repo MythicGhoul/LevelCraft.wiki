@@ -1,133 +1,24 @@
-# Dune Reaver — Boss Guide
+# 👑 Dune Reaver
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 400** boss based on a **Husk**, armed with a **Diamond Axe**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `Dune_Reaver`
+- **Equipment:** Golden Helmet, Iron Chestplate, Iron Leggings, Golden Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 26 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | HUSK |
-| Name | Dune Reaver |
-| Level | 400 |
-| Weapon | DIAMOND_AXE |
+- **Knockback:** 11% trigger chance, 10s cooldown, 1.45 knockback strength.
+- **Flame Wave:** 5.5% trigger chance, 19s cooldown, 15.0 damage, 5 radius (blocks).
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | GOLDEN_HELMET |
-| Chestplate | IRON_CHESTPLATE |
-| Leggings | IRON_LEGGINGS |
-| Boots | GOLDEN_BOOTS |
+This boss **can appear naturally** under specific conditions in the supplied build. Eligible world(s): world. Eligible biomes: Desert. It requires nighttime. Appearance is still chance-based.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 26 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.002 |
-| Replace-Mob | HUSK |
-| Worlds | List of 1 items: world |
-| Biomes | List of 1 items: DESERT |
-| Min-Y | 50 |
-| Max-Y | 130 |
-| Min-Light | 0 |
-| Max-Light | 10 |
-| Require-Night | Yes |
-| Player-Radius | 40 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Knockback
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.11 |
-| Cooldown-Seconds | 10 |
-| Strength | 1.45 |
-
-### Flame-Wave
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.055 |
-| Cooldown-Seconds | 19 |
-| Radius | 5 |
-| Damage | 15.0 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: eco give %player% 1100, give %player% gold_ingot 2 |
-
-## Full shipped boss definition
-
-```yaml
-Dune_Reaver:
-  Type: HUSK
-  Name: '&6&lDune Reaver'
-  Level: 400
-  Weapon: DIAMOND_AXE
-  Armor:
-    Helmet: GOLDEN_HELMET
-    Chestplate: IRON_CHESTPLATE
-    Leggings: IRON_LEGGINGS
-    Boots: GOLDEN_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 26
-  Natural-Spawn:
-    Enabled: true
-    Chance: 0.002
-    Replace-Mob: HUSK
-    Worlds:
-    - world
-    Biomes:
-    - DESERT
-    Min-Y: 50
-    Max-Y: 130
-    Min-Light: 0
-    Max-Light: 10
-    Require-Night: true
-    Player-Radius: 40
-    Min-Players-Nearby: 1
-  Abilities:
-    Knockback:
-      Enabled: true
-      Chance: 0.11
-      Cooldown-Seconds: 10
-      Strength: 1.45
-    Flame-Wave:
-      Enabled: true
-      Chance: 0.055
-      Cooldown-Seconds: 19
-      Radius: 5
-      Damage: 15.0
-  Rewards:
-    Commands:
-    - eco give %player% 1100
-    - give %player% gold_ingot 2
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

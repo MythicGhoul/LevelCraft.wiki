@@ -1,67 +1,19 @@
-# Woodcutting Skill — Quest
+# Woodcutting Skill
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `woodsman`
+Chop **10 × Oak Log**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Woodcutting Skill |
-| Type | CHOP_LOG |
-| Target | OAK_LOG |
-| Amount | 10 |
-| Quest-Line | starter |
-| Line-Order | 1 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **1** of the [Starter questline](Questline-starter).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; WOODCUTTING: 50 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Woodcutting XP:** 50
 
-[Return to questline](Questline-starter)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-woodsman:
-  Display-Name: '&6Woodcutting Skill'
-  Type: CHOP_LOG
-  Target: OAK_LOG
-  Amount: 10
-  Quest-Line: starter
-  Line-Order: 1
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 50
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

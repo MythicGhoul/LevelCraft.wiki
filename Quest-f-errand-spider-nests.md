@@ -1,75 +1,20 @@
-# F-Rank: Spider Nests — Quest
+# F-Rank: Spider Nests
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_spider_nests`
+Defeat **10 Spider** mobs.
 
-## Objective
-
-- Cull 10 spiders before their nests spread.
-- Routine work for a new adventurer.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Spider Nests |
-| Icon | STRING |
-| Type | KILL_MOB |
-| Target | SPIDER |
-| Amount | 10 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 3 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **3** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 70 |
-| Skill-XP | Enabled: True; COMBAT: 90 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 70
+- **Combat XP:** 90
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_spider_nests:
-  Display-Name: '&7F-Rank: Spider Nests'
-  Description:
-  - '&7Cull &810 spiders &7before their nests spread.'
-  - '&8Routine work for a new adventurer.'
-  Icon: STRING
-  Type: KILL_MOB
-  Target: SPIDER
-  Amount: 10
-  Quest-Line: f_rank_errands
-  Line-Order: 3
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 70
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 90
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

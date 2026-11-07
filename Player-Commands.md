@@ -1,9 +1,5 @@
 # All Player Commands and Aliases
 
-*[Commands](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `plugin.yml / LevelCraftCommand.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## LevelCraft player commands
 
 | Command | Operation |
@@ -41,10 +37,10 @@
 | `/questwall` | qw, questboard | /questwall | — |
 | `/trade` | None | /trade <player> | lc.trade |
 
-Some `/lc` subcommands are dispatched internally by `LevelCraftCommand`, and may not appear as separate top-level Bukkit registrations. Permissions are described in [the reference](Permissions-Reference).
+Some `/lc` subcommands are dispatched internally by `LevelCraftCommand`, and may not appear as separate top-level Bukkit registrations. Permissions are described in the reference.
 
-[Admin command catalogue](Admin-Commands) · [Quests](Quests-Overview) · [Clans](Clans-and-Territory)
+Admin command catalogue · [Quests](Quests-Overview) · [Clans](Clans-and-Territory)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

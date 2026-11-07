@@ -1,9 +1,5 @@
 # Skill Levels, Total Level, Prestige, XP and Unlock Overview
 
-*[Progression](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `SkillXPManager.java / MilestoneManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## Skill progression
 
 - **11 skills**, with individual levels **1–50**.
@@ -22,4 +18,4 @@ LevelCraft calculates base skill XP from each event (kill, harvest, mining, craf
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

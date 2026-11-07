@@ -1,9 +1,5 @@
 # 4×3 Interactive Sign Quest Walls
 
-*[Quests](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `Quests/QuestWallManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 LevelCraft has **per-player dynamic** 4×3 sign wall displays. Twelve physical signs can act as a menu while sending different page content to each viewer, rather than changing the world's actual sign text for everyone.
 
 ## Navigation
@@ -26,10 +22,8 @@ The `QuestWallManager` command supports creating/removing/listing walls, filteri
 
 All walls should be tested with two online players to confirm the client-specific update path does not overwrite a different viewer's page.
 
-**Source:** `Quests/QuestWallManager.java`, `QuestGUI.java`, `QuestManager.java`.
-
 [Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Promotions](Promotion-Exams)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

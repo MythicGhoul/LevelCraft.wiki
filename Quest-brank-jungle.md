@@ -1,67 +1,19 @@
-# A Parrot Those Would Look Reaaal Nice — Quest
+# A Parrot Those Would Look Reaaal Nice
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_jungle`
+Chop **3000 × Jungle Log**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A Parrot Those Would Look Reaaal Nice |
-| Type | CHOP_LOG |
-| Target | JUNGLE_LOG |
-| Amount | 3000 |
-| Quest-Line | brank |
-| Line-Order | 8 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **8** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; WOODCUTTING: 4000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Woodcutting XP:** 4,000
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_jungle:
-  Display-Name: '&9&lA Parrot Those Would Look Reaaal Nice'
-  Type: CHOP_LOG
-  Target: JUNGLE_LOG
-  Amount: 3000
-  Quest-Line: brank
-  Line-Order: 8
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 4000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

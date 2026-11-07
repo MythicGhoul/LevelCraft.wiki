@@ -1,75 +1,20 @@
-# S-Rank: Absolute Frost Mastery — Quest
+# S-Rank: Absolute Frost Mastery
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_standing_3`
+Cast **80 × Greater Ice**.
 
-## Objective
-
-- Cast 80 Greater Ice spells.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Absolute Frost Mastery |
-| Icon | ENCHANTED_BOOK |
-| Type | CAST_SPELL |
-| Target | GREATER_ICE |
-| Amount | 80 |
-| Quest-Line | s_rank_standing |
-| Line-Order | 3 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [S Rank Standing questline](Questline-s-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 14400 |
-| Skill-XP | Enabled: True; SORCERY: 18000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 14,400
+- **Sorcery XP:** 18,000
 
-[Return to questline](Questline-s-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_standing_3:
-  Display-Name: '&4&lS-Rank: Absolute Frost Mastery'
-  Description:
-  - '&7Cast &e80 Greater Ice spells&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENCHANTED_BOOK
-  Type: CAST_SPELL
-  Target: GREATER_ICE
-  Amount: 80
-  Quest-Line: s_rank_standing
-  Line-Order: 3
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 14400
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 18000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

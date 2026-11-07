@@ -1,75 +1,20 @@
-# F-Rank: Zombie Patrol — Quest
+# F-Rank: Zombie Patrol
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_zombie_patrol`
+Defeat **12 Zombie** mobs.
 
-## Objective
-
-- Clear out 12 zombies near the settlements.
-- A simple repeatable Guild contract.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Zombie Patrol |
-| Icon | ROTTEN_FLESH |
-| Type | KILL_MOB |
-| Target | ZOMBIE |
-| Amount | 12 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 1 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **1** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 75 |
-| Skill-XP | Enabled: True; COMBAT: 100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 75
+- **Combat XP:** 100
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_zombie_patrol:
-  Display-Name: '&7F-Rank: Zombie Patrol'
-  Description:
-  - '&7Clear out &a12 zombies &7near the settlements.'
-  - '&8A simple repeatable Guild contract.'
-  Icon: ROTTEN_FLESH
-  Type: KILL_MOB
-  Target: ZOMBIE
-  Amount: 12
-  Quest-Line: f_rank_errands
-  Line-Order: 1
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 75
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,66 +1,19 @@
-# A Small Guild Donation... Apparently — Quest
+# A Small Guild Donation... Apparently
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `arank_money`
+**pay money 750000** eligible targets or actions.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A Small Guild Donation... Apparently |
-| Type | PAY_MONEY |
-| Target | ANY |
-| Amount | 750000 |
-| Quest-Line | arank |
-| Line-Order | 9 |
-| Permission-Tier | B |
-| Repeatable | No |
+This is step **9** of the [Arank questline](Questline-arank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: False; |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+No direct reward is listed for this quest; progression through the questline may still be required.
 
-[Return to questline](Questline-arank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-arank_money:
-  Display-Name: '&e&lA Small Guild Donation... Apparently'
-  Type: PAY_MONEY
-  Target: ANY
-  Amount: 750000
-  Quest-Line: arank
-  Line-Order: 9
-  Permission-Tier: B
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: false
-      Rewards: {}
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

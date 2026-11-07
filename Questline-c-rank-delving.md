@@ -1,54 +1,20 @@
-# C-Rank • Delving Mandates — Questline
+# C-Rank • Delving Mandates
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Mining, excavation and corruption-core contracts. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `c_rank_delving`
+## Quest walkthrough
 
-- Mining, excavation and corruption-core contracts.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [C-Rank: Redstone Mandate](Quest-c-delve-1) | Mine 256 × Redstone Ore. |
+| 2 | [C-Rank: Diamond Authority](Quest-c-delve-2) | Mine 48 × Diamond Ore. |
+| 3 | [C-Rank: Guild Earthworks](Quest-c-delve-3) | Dig 1024 eligible targets or actions. |
+| 4 | [C-Rank: Level 3 Core Purge](Quest-c-delve-4) | corruption core 1 × Level 3. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank • Delving Mandates |
-| Icon | DIAMOND_PICKAXE |
-| Slot | 38 |
-| Sequential | Yes |
-| Permission-Tier | C |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [C-Rank: Redstone Mandate](Quest-c-delve-1) | MINE_BLOCK | REDSTONE_ORE | 256 |
-| 2 | [C-Rank: Diamond Authority](Quest-c-delve-2) | MINE_BLOCK | DIAMOND_ORE | 48 |
-| 3 | [C-Rank: Guild Earthworks](Quest-c-delve-3) | DIG_BLOCK | ANY | 1024 |
-| 4 | [C-Rank: Level 3 Core Purge](Quest-c-delve-4) | CORRUPTION_CORE | LEVEL_3 | 1 |
-
-## Exact questline configuration
-
-```yaml
-c_rank_delving:
-  Display-Name: '&6C-Rank • Delving Mandates'
-  Description:
-  - '&7Mining, excavation and corruption-core contracts.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: DIAMOND_PICKAXE
-  Slot: 38
-  Sequential: true
-  Permission-Tier: C
-  Quests:
-  - c_delve_1
-  - c_delve_2
-  - c_delve_3
-  - c_delve_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

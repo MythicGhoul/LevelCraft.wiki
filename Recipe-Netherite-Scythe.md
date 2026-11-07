@@ -8,7 +8,7 @@
 [ ] [ ] [S]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -18,7 +18,5 @@
 ## Notes
 
 Preview is Common; actual rarity assigned on craft
-
-**Implementation:** `src/ItemHandlers/ScytheRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

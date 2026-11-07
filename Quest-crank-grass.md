@@ -1,67 +1,19 @@
-# Of Course It Is Called Touch Grass — Quest
+# Of Course It Is Called Touch Grass
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `crank_grass`
+Dig **1000 × Grass Block**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Of Course It Is Called Touch Grass |
-| Type | DIG_BLOCK |
-| Target | GRASS_BLOCK |
-| Amount | 1000 |
-| Quest-Line | crank |
-| Line-Order | 3 |
-| Permission-Tier | D |
-| Repeatable | No |
+This is step **3** of the [Crank questline](Questline-crank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; EXCAVATION: 1250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Excavation XP:** 1,250
 
-[Return to questline](Questline-crank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-crank_grass:
-  Display-Name: '&b&lOf Course It Is Called Touch Grass'
-  Type: DIG_BLOCK
-  Target: GRASS_BLOCK
-  Amount: 1000
-  Quest-Line: crank
-  Line-Order: 3
-  Permission-Tier: D
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 1250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

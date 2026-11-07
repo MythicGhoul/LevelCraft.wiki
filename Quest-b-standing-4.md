@@ -1,75 +1,20 @@
-# B-Rank: Frost Warden Contract — Quest
+# B-Rank: Frost Warden Contract
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_standing_4`
+kill boss **1 × Frost Warden**.
 
-## Objective
-
-- Defeat the world boss Frost Warden.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Frost Warden Contract |
-| Icon | NETHER_STAR |
-| Type | KILL_BOSS |
-| Target | FROST_WARDEN |
-| Amount | 1 |
-| Quest-Line | b_rank_standing |
-| Line-Order | 4 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [B Rank Standing questline](Questline-b-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 7000 |
-| Skill-XP | Enabled: True; COMBAT: 8750 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 7,000
+- **Combat XP:** 8,750
 
-[Return to questline](Questline-b-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_standing_4:
-  Display-Name: '&9B-Rank: Frost Warden Contract'
-  Description:
-  - '&7Defeat the world boss &eFrost Warden&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: NETHER_STAR
-  Type: KILL_BOSS
-  Target: FROST_WARDEN
-  Amount: 1
-  Quest-Line: b_rank_standing
-  Line-Order: 4
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 7000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 8750
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

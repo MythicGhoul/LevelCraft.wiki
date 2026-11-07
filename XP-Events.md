@@ -1,9 +1,5 @@
 # Double XP Events and Multipliers
 
-*[World](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `ExpSystem/XPEventManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 A temporary world-wide XP event multiplies eligible LevelCraft skill XP when the multiplier is applied through `XPEventManager`.
 
 - Administrators can start an event for a specified duration and multiplier, inspect status or stop it.
@@ -13,10 +9,8 @@ A temporary world-wide XP event multiplies eligible LevelCraft skill XP when the
 
 **Commands:** `/lc admin xpevent start <duration> [multiplier]`, `/lc admin xpevent status`, `/lc admin xpevent stop`.
 
-**Source:** `ExpSystem/XPEventManager.java`, `SkillXPManager.java`.
-
-[Skills](Skills-Overview) · [PlaceholderAPI](PlaceholderAPI-Reference)
+[Skills](Skills-Overview) · PlaceholderAPI
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

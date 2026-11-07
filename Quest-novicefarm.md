@@ -1,67 +1,19 @@
-# Novice Farmer — Quest
+# Novice Farmer
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `novicefarm`
+Harvest **25 × Wheat**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Novice Farmer |
-| Type | HARVEST_CROP |
-| Target | WHEAT |
-| Amount | 25 |
-| Quest-Line | greenthumb |
-| Line-Order | 1 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **1** of the [Greenthumb questline](Questline-greenthumb).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; FARMING: 250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Farming XP:** 250
 
-[Return to questline](Questline-greenthumb)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-novicefarm:
-  Display-Name: '&aNovice Farmer'
-  Type: HARVEST_CROP
-  Target: WHEAT
-  Amount: 25
-  Quest-Line: greenthumb
-  Line-Order: 1
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

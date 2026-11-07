@@ -1,269 +1,32 @@
-# Malachar, The Fallen Monarch — Boss Guide
+# 👑 Malachar, The Fallen Monarch
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 1750** boss based on a **Zombie**, armed with a **Netherite Sword**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `S_Rank_Promo`
+- **Equipment:** Netherite Helmet, Netherite Chestplate, Netherite Leggings, Netherite Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 42 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | ZOMBIE |
-| Name | Malachar, The Fallen Monarch |
-| Level | 1750 |
-| Weapon | NETHERITE_SWORD |
+- **Teleport:** 7% trigger chance, 13s cooldown, 9 radius (blocks).
+- **Void Step:** 5.5% trigger chance, 18s cooldown.
+- **Shadow Bolt:** 8% trigger chance, 11s cooldown, 25.0 damage.
+- **Arcane Barrage:** 5.5% trigger chance, 20s cooldown, 21.0 damage, 8 projectiles.
+- **Gravity Well:** 4.5% trigger chance, 24s cooldown, 16.0 damage, 8 radius (blocks).
+- **Life Drain:** 4% trigger chance, 25s cooldown, 20.0 damage, 7 radius (blocks).
+- **Meteor:** 3.5% trigger chance, 28s cooldown, 38.0 damage, 6 radius (blocks).
+- **Shield Pulse:** 3% trigger chance, 35s cooldown.
+- **Summon Minions:** 3.5% trigger chance, 32s cooldown, 8 radius (blocks), 4 minions, 28 duration (s), summons Wither Skeleton.
+- **Soul Explosion:** 3.5% trigger chance, 28s cooldown, 34.0 damage, 8 radius (blocks).
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | NETHERITE_HELMET |
-| Chestplate | NETHERITE_CHESTPLATE |
-| Leggings | NETHERITE_LEGGINGS |
-| Boots | NETHERITE_BOOTS |
+**Natural spawning is disabled** for this boss in the supplied build. You may encounter it through a boss spawner, event or promotion content if the server has set that up.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 42 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | No |
-| Chance | 0.001 |
-| Replace-Mob | ZOMBIE |
-| Worlds | List of 0 items: None |
-| Biomes | List of 0 items: None |
-| Min-Y | -64 |
-| Max-Y | 320 |
-| Min-Light | 0 |
-| Max-Light | 15 |
-| Require-Night | No |
-| Player-Radius | 56 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Teleport
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.07 |
-| Cooldown-Seconds | 13 |
-| Radius | 9 |
-
-### Void-Step
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.055 |
-| Cooldown-Seconds | 18 |
-| Blindness-Duration | 80 |
-
-### Shadow-Bolt
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.08 |
-| Cooldown-Seconds | 11 |
-| Damage | 25.0 |
-
-### Arcane-Barrage
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.055 |
-| Cooldown-Seconds | 20 |
-| Bolts | 8 |
-| Damage | 21.0 |
-| Spread-Radius | 10.0 |
-| Impact-Radius | 2.3 |
-
-### Gravity-Well
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.045 |
-| Cooldown-Seconds | 24 |
-| Radius | 8 |
-| Damage | 16.0 |
-| Pull-Strength | 1.5 |
-| Duration-Ticks | 80 |
-
-### Life-Drain
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.04 |
-| Cooldown-Seconds | 25 |
-| Radius | 7 |
-| Damage | 20.0 |
-| Heal-Percent | 0.5 |
-
-### Meteor
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.035 |
-| Cooldown-Seconds | 28 |
-| Radius | 6 |
-| Damage | 38.0 |
-
-### Shield-Pulse
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.03 |
-| Cooldown-Seconds | 35 |
-| Duration-Ticks | 120 |
-| Resistance-Amplifier | 0 |
-
-### Summon-Minions
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.035 |
-| Cooldown-Seconds | 32 |
-| Mob-Type | WITHER_SKELETON |
-| Amount | 4 |
-| Radius | 8 |
-| Duration-Seconds | 28 |
-
-### Soul-Explosion
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.035 |
-| Cooldown-Seconds | 28 |
-| Radius | 8 |
-| Damage | 34.0 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: crate key give %player% bosskey 1, eco give %player% 50000 |
-
-## Full shipped boss definition
-
-```yaml
-S_Rank_Promo:
-  Type: ZOMBIE
-  Name: '&4&lMalachar, The Fallen Monarch'
-  Level: 1750
-  Weapon: NETHERITE_SWORD
-  Armor:
-    Helmet: NETHERITE_HELMET
-    Chestplate: NETHERITE_CHESTPLATE
-    Leggings: NETHERITE_LEGGINGS
-    Boots: NETHERITE_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 42
-  Natural-Spawn:
-    Enabled: false
-    Chance: 0.001
-    Replace-Mob: ZOMBIE
-    Worlds: []
-    Biomes: []
-    Min-Y: -64
-    Max-Y: 320
-    Min-Light: 0
-    Max-Light: 15
-    Require-Night: false
-    Player-Radius: 56
-    Min-Players-Nearby: 1
-  Abilities:
-    Teleport:
-      Enabled: true
-      Chance: 0.07
-      Cooldown-Seconds: 13
-      Radius: 9
-    Void-Step:
-      Enabled: true
-      Chance: 0.055
-      Cooldown-Seconds: 18
-      Blindness-Duration: 80
-    Shadow-Bolt:
-      Enabled: true
-      Chance: 0.08
-      Cooldown-Seconds: 11
-      Damage: 25.0
-    Arcane-Barrage:
-      Enabled: true
-      Chance: 0.055
-      Cooldown-Seconds: 20
-      Bolts: 8
-      Damage: 21.0
-      Spread-Radius: 10.0
-      Impact-Radius: 2.3
-    Gravity-Well:
-      Enabled: true
-      Chance: 0.045
-      Cooldown-Seconds: 24
-      Radius: 8
-      Damage: 16.0
-      Pull-Strength: 1.5
-      Duration-Ticks: 80
-    Life-Drain:
-      Enabled: true
-      Chance: 0.04
-      Cooldown-Seconds: 25
-      Radius: 7
-      Damage: 20.0
-      Heal-Percent: 0.5
-    Meteor:
-      Enabled: true
-      Chance: 0.035
-      Cooldown-Seconds: 28
-      Radius: 6
-      Damage: 38.0
-    Shield-Pulse:
-      Enabled: true
-      Chance: 0.03
-      Cooldown-Seconds: 35
-      Duration-Ticks: 120
-      Resistance-Amplifier: 0
-    Summon-Minions:
-      Enabled: true
-      Chance: 0.035
-      Cooldown-Seconds: 32
-      Mob-Type: WITHER_SKELETON
-      Amount: 4
-      Radius: 8
-      Duration-Seconds: 28
-    Soul-Explosion:
-      Enabled: true
-      Chance: 0.035
-      Cooldown-Seconds: 28
-      Radius: 8
-      Damage: 34.0
-  Rewards:
-    Commands:
-    - crate key give %player% bosskey 1
-    - eco give %player% 50000
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

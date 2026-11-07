@@ -1,75 +1,20 @@
-# E-Rank: Roadwork Detail — Quest
+# E-Rank: Roadwork Detail
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `e_delve_3`
+**Dig 256** eligible targets or actions.
 
-## Objective
-
-- Excavate 256 approved blocks.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank: Roadwork Detail |
-| Icon | IRON_SHOVEL |
-| Type | DIG_BLOCK |
-| Target | ANY |
-| Amount | 256 |
-| Quest-Line | e_rank_delving |
-| Line-Order | 3 |
-| Permission-Tier | E |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [E Rank Delving questline](Questline-e-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 750 |
-| Skill-XP | Enabled: True; EXCAVATION: 900 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 750
+- **Excavation XP:** 900
 
-[Return to questline](Questline-e-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-e_delve_3:
-  Display-Name: '&bE-Rank: Roadwork Detail'
-  Description:
-  - '&7Excavate &e256 approved blocks&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: IRON_SHOVEL
-  Type: DIG_BLOCK
-  Target: ANY
-  Amount: 256
-  Quest-Line: e_rank_delving
-  Line-Order: 3
-  Permission-Tier: E
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 750
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 900
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

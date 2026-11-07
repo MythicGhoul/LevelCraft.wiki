@@ -1,67 +1,19 @@
-# Warden Your Step — Quest
+# Warden Your Step
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_wardens`
+Defeat **10 Warden** mobs.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Warden Your Step |
-| Type | KILL_MOB |
-| Target | WARDEN |
-| Amount | 10 |
-| Quest-Line | srank |
-| Line-Order | 1 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **1** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 6000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Combat XP:** 6,000
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_wardens:
-  Display-Name: '&6&lWarden Your Step'
-  Type: KILL_MOB
-  Target: WARDEN
-  Amount: 10
-  Quest-Line: srank
-  Line-Order: 1
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 6000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

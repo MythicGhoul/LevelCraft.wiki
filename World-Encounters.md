@@ -1,54 +1,28 @@
-# Roaming World Encounters
+# 🌲 Roaming World Encounters
 
-*[World](Home) · [All articles](All-Pages)*
+While exploring, you can stumble upon special packs of hostile mobs. Encounters give the wilderness surprises: undead patrols, spider nests, pillager scouts and more, sometimes led by tougher named enemies.
 
-> **Source of truth:** `config.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## How encounters work
 
-World Encounters dynamically create packs of mobs around eligible players. They are distinct from natural boss spawns and corruption outbreak systems.
+- Eligible players can trigger an encounter while travelling through the world.
+- Packs appear at a distance, rather than directly on top of a player.
+- Some packs have **named leaders** with bonus health, attack power and special abilities.
+- Encounters avoid protected spawn areas and clan claims where required.
+- Defeating the pack can award **Combat XP** and coins.
 
-## System settings
+## Encounter catalogue
 
-| Setting | Default |
-| --- | --- |
-| Enabled | Yes |
-| Check-Interval-Seconds | 25 |
-| Spawn-Chance-Per-Player | 0.08 |
-| Per-Player-Cooldown-Seconds | 600 |
-| Min-Spawn-Distance | 35 |
-| Max-Spawn-Distance | 70 |
-| Spawn-Attempts | 24 |
-| Spawn-Protection-Radius | 200 |
-| Disabled-Worlds | List of 0 items: None |
-| Avoid-Clan-Claims | Yes |
-| Max-Active-Global | 20 |
-| Max-Active-Near-Player | 1 |
-| Nearby-Encounter-Radius | 128 |
-| Max-Encounter-Mobs-Near-Player | 24 |
-| Minimum-Encounter-Separation | 80 |
-| Shared-Aggro-Radius | 64 |
-| Reward-Radius | 80 |
-| Max-Lifetime-Seconds | 360 |
-| Despawn-Distance | 140 |
-| Spawn-Particles | Yes |
-| Announce-Spawns | Yes |
-| Announce-Completions | Yes |
-| Announcement-Radius | 110 |
+| Encounter | Enemy groups | Combat XP | Coins |
+| --- | --- | --- | --- |
+| [Undead Patrol](Encounter-Undead-Patrol) | Zombie, Skeleton, Husk | 90 | 125 |
+| [Slime Swarm](Encounter-Slime-Swarm) | Slime | 75 | 90 |
+| [Spider Nest](Encounter-Spider-Nest) | Spider, Cave Spider | 85 | 110 |
+| [Skeleton Warband](Encounter-Skeleton-Warband) | Skeleton, Stray | 100 | 140 |
+| [Pillager Scouts](Encounter-Pillager-Scouts) | Pillager, Vindicator | 110 | 175 |
+| [Nether Incursion](Encounter-Nether-Incursion) | Zombified Piglin, Magma Cube, Blaze | 150 | 240 |
+| [Ender Pack](Encounter-Ender-Pack) | Enderman, Endermite | 170 | 275 |
+| [Corrupted Hunting Pack](Encounter-Corrupted-Pack) | Zombie, Skeleton, Husk, Spider | 210 | 350 |
 
-## All encounter templates
+Open an encounter page to see its **exact enemies, group sizes, possible leader, conditions and rewards**. These are regular roaming events, not guaranteed world bosses.
 
-| Template | Weight | Leader enabled | Boss enabled | Rewards |
-| --- | --- | --- | --- | --- |
-| [Undead Patrol](Encounter-Undead-Patrol) | 30 | Yes | No | Combat-XP: 90, Money: 125.0, Commands: [] |
-| [Slime Swarm](Encounter-Slime-Swarm) | 24 | Yes | No | Combat-XP: 75, Money: 90.0, Commands: [] |
-| [Spider Nest](Encounter-Spider-Nest) | 20 | Yes | No | Combat-XP: 85, Money: 110.0, Commands: [] |
-| [Skeleton Warband](Encounter-Skeleton-Warband) | 18 | Yes | No | Combat-XP: 100, Money: 140.0, Commands: [] |
-| [Pillager Scouts](Encounter-Pillager-Scouts) | 15 | Yes | No | Combat-XP: 110, Money: 175.0, Commands: [] |
-| [Nether Incursion](Encounter-Nether-Incursion) | 8 | Yes | No | Combat-XP: 150, Money: 240.0, Commands: [] |
-| [Ender Pack](Encounter-Ender-Pack) | 6 | Yes | No | Combat-XP: 170, Money: 275.0, Commands: [] |
-| [Corrupted Hunting Pack](Encounter-Corrupted-Pack) | 10 | Yes | No | Combat-XP: 210, Money: 350.0, Commands: [] |
-
-[Mob scaling](Combat-and-Mob-Scaling)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Combat and mob difficulty](Combat-and-Mob-Scaling) · [Boss compendium](Bosses-Overview)

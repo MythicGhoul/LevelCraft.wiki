@@ -1,9 +1,5 @@
 # Leveling Wolves and Pet Regeneration
 
-*[Players](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `Pets/WolfLevelManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Tamed player wolves can be managed as persistent RPG companions. Pet level/XP and owner are stored in PDC, so they survive ordinary loading.
 
 | Stat | Hardcoded default |
@@ -26,4 +22,4 @@ Pets display configurable level and health information in their nametag. Ownersh
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

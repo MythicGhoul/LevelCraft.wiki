@@ -1,76 +1,20 @@
-# D-Rank: Guild Contribution — Quest
+# D-Rank: Guild Contribution
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_standing_2`
+**pay money 25000** eligible targets or actions.
 
-## Objective
-
-- Pay 25,000 coins through Vault.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Guild Contribution |
-| Icon | GOLD_INGOT |
-| Type | PAY_MONEY |
-| Target | ANY |
-| Amount | 25000 |
-| Quest-Line | d_rank_standing |
-| Line-Order | 2 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [D Rank Standing questline](Questline-d-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; CRAFTING: 770, SMITHING: 770 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Crafting XP:** 770
+- **Smithing XP:** 770
 
-[Return to questline](Questline-d-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_standing_2:
-  Display-Name: '&fD-Rank: Guild Contribution'
-  Description:
-  - '&7Pay &e25,000 coins&7 through Vault.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: GOLD_INGOT
-  Type: PAY_MONEY
-  Target: ANY
-  Amount: 25000
-  Quest-Line: d_rank_standing
-  Line-Order: 2
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 770
-        SMITHING: 770
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,100 +1,53 @@
-# Prestige, Ascension and Perk Tree
+# ✨ Prestige, Ascension and Permanent Perks
 
-*[Progression](Home) · [All articles](All-Pages)*
+Prestige is the long-term progression system for players who have trained their skills and completed major adventures. It lets you reset eligible progression and build permanent power through **Ascension Points**.
 
-> **Source of truth:** `config.yml / src/PrestigeSystem/PrestigeManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Qualifying for prestige
 
-Prestige is a repeatable progression loop with server-configurable requirements and reset behavior. Its source is `PrestigeManager.java`, with UI in `PrestigeGUI.java` and per-perk enumeration in `PrestigePerk.java`.
+- The highest **seven** eligible skill levels contribute to the prestige score. **Fishing is excluded**.
+- Your first required score is **300**. Each successive prestige increases the requirement by **25**.
+- The supplied build supports **five prestige levels**.
+- The configured reset applies to **eligible skills**, rather than necessarily resetting every skill.
+- Each prestige grants **3 Ascension Points** and a **10% XP bonus per prestige level**.
 
-## Exact `config.yml` defaults
+## Prestige titles
 
-| Configuration key | Shipped default |
+| Prestige | Title |
 | --- | --- |
-| Max-Level | 5 |
-| XP-Boost-Per-Level | 0.1 |
-| Requirement.Mode | HIGHEST_SKILLS |
-| Requirement.Highest-Skills-Count | 7 |
-| Requirement.Required-Score | 300 |
-| Requirement.Required-Score-Increase-Per-Prestige | 25 |
-| Requirement.Excluded-Skills | List of 1 items: FISHING |
-| Reset.Mode | ELIGIBLE_SKILLS |
-| Ascension.Require-Race-And-Path | Yes |
-| Ascension.Points-Per-Level | 3 |
-| Ascension.Bonus-Points-At-Max | 0 |
-| Ascension.Titles.0 | Mortal |
-| Ascension.Titles.1 | Awakened |
-| Ascension.Titles.2 | Transcendent |
-| Ascension.Titles.3 | Exalted |
-| Ascension.Titles.4 | Mythic |
-| Ascension.Titles.5 | Ascendant |
-| Ascension.Requirements.1.Rank | C |
-| Ascension.Requirements.1.Prestige-Score | 300 |
-| Ascension.Requirements.1.Completed-Quests | 10 |
-| Ascension.Requirements.1.Bosses-Defeated | 1 |
-| Ascension.Requirements.1.Corruption-Cores-Cleansed | 1 |
-| Ascension.Requirements.1.Shrines-Discovered | 1 |
-| Ascension.Requirements.1.Money | 25000 |
-| Ascension.Requirements.2.Rank | B |
-| Ascension.Requirements.2.Prestige-Score | 315 |
-| Ascension.Requirements.2.Completed-Quests | 20 |
-| Ascension.Requirements.2.Bosses-Defeated | 3 |
-| Ascension.Requirements.2.Corruption-Cores-Cleansed | 2 |
-| Ascension.Requirements.2.Shrines-Discovered | 2 |
-| Ascension.Requirements.2.Money | 50000 |
-| Ascension.Requirements.3.Rank | A |
-| Ascension.Requirements.3.Prestige-Score | 325 |
-| Ascension.Requirements.3.Completed-Quests | 30 |
-| Ascension.Requirements.3.Bosses-Defeated | 6 |
-| Ascension.Requirements.3.Corruption-Cores-Cleansed | 4 |
-| Ascension.Requirements.3.Shrines-Discovered | 3 |
-| Ascension.Requirements.3.Money | 100000 |
-| Ascension.Requirements.4.Rank | S |
-| Ascension.Requirements.4.Prestige-Score | 335 |
-| Ascension.Requirements.4.Completed-Quests | 40 |
-| Ascension.Requirements.4.Bosses-Defeated | 10 |
-| Ascension.Requirements.4.Corruption-Cores-Cleansed | 6 |
-| Ascension.Requirements.4.Shrines-Discovered | 4 |
-| Ascension.Requirements.4.Money | 175000 |
-| Ascension.Requirements.5.Rank | S |
-| Ascension.Requirements.5.Prestige-Score | 345 |
-| Ascension.Requirements.5.Completed-Quests | 50 |
-| Ascension.Requirements.5.Bosses-Defeated | 15 |
-| Ascension.Requirements.5.Corruption-Cores-Cleansed | 10 |
-| Ascension.Requirements.5.Shrines-Discovered | 5 |
-| Ascension.Requirements.5.Money | 250000 |
-| Ascension.Rewards.1.Commands | List of 0 items: None |
-| Ascension.Rewards.2.Commands | List of 0 items: None |
-| Ascension.Rewards.3.Commands | List of 0 items: None |
-| Ascension.Rewards.4.Commands | List of 0 items: None |
-| Ascension.Rewards.5.Commands | List of 0 items: None |
-| Perks.POWER.Max-Level | 5 |
-| Perks.POWER.Damage-Percent-Per-Level | 2.0 |
-| Perks.SURVIVAL.Max-Level | 5 |
-| Perks.SURVIVAL.Health-Per-Level | 10.0 |
-| Perks.SURVIVAL.Corruption-Resistance-Per-Level | 0.03 |
-| Perks.ARCANE.Max-Level | 5 |
-| Perks.ARCANE.Mana-Per-Level | 10 |
-| Perks.ARCANE.Mana-Regen-Per-Level | 1 |
-| Perks.FORTUNE.Max-Level | 5 |
-| Perks.FORTUNE.Coin-Bonus-Per-Level | 0.03 |
-| Perks.FORTUNE.Guild-Loot-Chance-Per-Level | 0.05 |
-| Perks.MASTERY.Max-Level | 5 |
-| Perks.MASTERY.XP-Bonus-Per-Level | 0.03 |
-| Perks.SOUL.Max-Level | 5 |
-| Perks.SOUL.Souls-Per-Level | 1 |
+| 0 | **Mortal** |
+| 1 | **Awakened** |
+| 2 | **Transcendent** |
+| 3 | **Exalted** |
+| 4 | **Mythic** |
+| 5 | **Ascendant** |
 
-## Ascending
+## Ascension requirements
 
-`performAscension` verifies requirements and cost, withdraws configured money through Vault if needed, resets the configured skills, increments Prestige, replenishes souls to their new maximum, awards Ascension Points and runs configured console commands. It then publishes `LevelCraftPrestigeEvent`.
+Each level requires appropriate guild standing and proof of adventuring. The following are the supplied build's thresholds; every row lists the minimum achievements required for that step.
 
-Prestige titles are configurable; fallback names in Java are: Prestige 0 **Mortal**, 1 **Awakened**, 2 **Transcendent**, 3 **Exalted**, 4 **Mythic**, 5 **Ascendant**.
+| Ascension | Rank | Skill score | Quests | Bosses | Cores cleansed | Shrines | Coins |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | C | 300 | 10 | 1 | 1 | 1 | 25,000 |
+| 2 | B | 315 | 20 | 3 | 2 | 2 | 50,000 |
+| 3 | A | 325 | 30 | 6 | 4 | 3 | 100,000 |
+| 4 | S | 335 | 40 | 10 | 6 | 4 | 175,000 |
+| 5 | S | 345 | 50 | 15 | 10 | 5 | 250,000 |
 
-## XP and skill points
+## Ascension perk tree
 
-XP boost and point awarding are separate. Code uses `Prestige.XP-Boost-Per-Level` as a starting configuration value and supports progression rewards for Power, Survival, Arcane, Fortune, Mastery and Soul perks. The detailed costs and caps are in the table above.
+Choose how to invest the points you earn. Each perk has a maximum level of **5**.
 
-[Skill cap and XP](Progression-and-XP) · [Souls](Coin-Economy-and-Souls)
+| Perk | Bonus per point invested |
+| --- | --- |
+| **Power** | 2% extra damage |
+| **Survival** | 10 maximum health and 3% corruption resistance |
+| **Arcane** | 10 maximum mana and 1 mana regeneration |
+| **Fortune** | 3% coin bonus and 5% Guild Loot chance |
+| **Mastery** | 3% extra skill XP |
+| **Soul** | 1 additional soul capacity |
 
----
+## What happens when you ascend?
 
-[← Wiki home](Home) · [All pages](All-Pages)
+After meeting the requirements and paying the cost, the game advances your prestige, resets the eligible skills, replenishes your souls to your new maximum and grants your Ascension Points. Use the prestige interface to review your progress and choose bonuses.
+
+[Skills and milestones](Skills-Overview) · [Ranks and exams](Promotion-Exams) · [Souls](Coin-Economy-and-Souls)

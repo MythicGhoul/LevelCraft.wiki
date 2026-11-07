@@ -1,9 +1,5 @@
 # Quest Objective Types and Validation
 
-*[Quests](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/Quests/QuestType.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 The source declares these quest objective types in `QuestType.java`:
 
 | Objective type |
@@ -32,4 +28,4 @@ The quest editor chooses one objective, a target identifier, an amount, and opti
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

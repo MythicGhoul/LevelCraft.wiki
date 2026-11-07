@@ -1,75 +1,20 @@
-# D-Rank: Potato Stores — Quest
+# D-Rank: Potato Stores
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_supply_2`
+Harvest **256 × Potatoes**.
 
-## Objective
-
-- Complete the Guild order for 256 Potatoes.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Potato Stores |
-| Icon | POTATO |
-| Type | HARVEST_CROP |
-| Target | POTATOES |
-| Amount | 256 |
-| Quest-Line | d_rank_supply |
-| Line-Order | 2 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [D Rank Supply questline](Questline-d-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1150 |
-| Skill-XP | Enabled: True; FARMING: 1430 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,150
+- **Farming XP:** 1,430
 
-[Return to questline](Questline-d-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_supply_2:
-  Display-Name: '&fD-Rank: Potato Stores'
-  Description:
-  - '&7Complete the Guild order for &e256 Potatoes&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: POTATO
-  Type: HARVEST_CROP
-  Target: POTATOES
-  Amount: 256
-  Quest-Line: d_rank_supply
-  Line-Order: 2
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1150
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 1430
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

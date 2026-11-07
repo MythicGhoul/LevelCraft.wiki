@@ -1,19 +1,14 @@
 # Mana, Wands, Spell Learning and Loadouts
 
-*[Magic](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `ManaManager.java / WandListener.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## Mana pool
 
-The default config has:
+In the supplied build, your mana grows with your Sorcery level:
 
 | Setting | Value |
 | --- | --- |
 | Starting | 50 |
 | Max | 1000 |
-| Regen | Enabled: True, Interval-Seconds: 3, Starting: 3, Max: 45 |
-
+| Mana regeneration | From 3 up to 45 mana every 3 seconds, based on Sorcery level |
 
 Max mana is **starting mana + round((maximum − starting) × min(1, Sorcery Level ÷ 50)) + Prestige Arcane bonus**. Sorcery level is not subtracting 1; even level 1 contributes some progress.
 
@@ -46,12 +41,6 @@ The source removes obsolete spell-specific wand recipes and registers **one univ
 - Level 40: spell damage/healing multiplied by 1.10 when perk enabled.
 - Level 50: -10% base mana and spell cooldown (mana rounded up).
 
-## Source references
-
-`src/ManaSystem/ManaManager.java`, `ManaRegenTask.java`, `src/MagicItems/WandListener.java`, `WandRecipes.java`, `WandManager.java`, `SpellbookGUI.java`, `SpellDiscoveryManager.java`.
-
-[Spell compendium](Spells-Overview) · [Sorcery skill](Skill-Sorcery)
-
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

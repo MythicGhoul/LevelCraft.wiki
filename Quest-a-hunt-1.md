@@ -1,75 +1,20 @@
-# A-Rank: Evoker Eradication — Quest
+# A-Rank: Evoker Eradication
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `a_hunt_1`
+Defeat **65 Evoker** mobs.
 
-## Objective
-
-- Defeat 65 Evoker.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank: Evoker Eradication |
-| Icon | TOTEM_OF_UNDYING |
-| Type | KILL_MOB |
-| Target | EVOKER |
-| Amount | 65 |
-| Quest-Line | a_rank_hunts |
-| Line-Order | 1 |
-| Permission-Tier | A |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [A Rank Hunts questline](Questline-a-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 5050 |
-| Skill-XP | Enabled: True; COMBAT: 6000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 5,050
+- **Combat XP:** 6,000
 
-[Return to questline](Questline-a-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-a_hunt_1:
-  Display-Name: '&cA-Rank: Evoker Eradication'
-  Description:
-  - '&7Defeat &e65 Evoker&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: TOTEM_OF_UNDYING
-  Type: KILL_MOB
-  Target: EVOKER
-  Amount: 65
-  Quest-Line: a_rank_hunts
-  Line-Order: 1
-  Permission-Tier: A
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 5050
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 6000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

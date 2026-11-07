@@ -1,76 +1,20 @@
-# Rank Up Promotion — Quest
+# Rank Up Promotion
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `erank_up`
+kill boss **1 × E Rank Promo**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Rank Up Promotion |
-| Type | KILL_BOSS |
-| Target | E_RANK_PROMO |
-| Amount | 1 |
-| Quest-Line | erank |
-| Line-Order | 8 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **8** of the [Erank questline](Questline-erank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 1000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: True; msg %player% Congratulations on finishing your exam! You are now E-Rank, manuadd %player% e-rank, crate key givem %player% artifact 1, lc admin item %player% BOW rare, bcast Congratulations %player%, for reaching E-Rank., manudelp %player% essentials.warps.Boss-E-Rank, manload |
+- **Combat XP:** 1,000
+- **Additional server-awarded rewards** may be granted on completion (varies by server integrations).
 
-**Note:** command rewards depend on installed external plugins or command syntax; this Wiki reproduces their configured form and does not guarantee the external command exists.
+## Completing the quest
 
-[Return to questline](Questline-erank)
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-## Full configuration record
-
-```yaml
-erank_up:
-  Display-Name: '&6&lRank Up Promotion'
-  Type: KILL_BOSS
-  Target: E_RANK_PROMO
-  Amount: 1
-  Quest-Line: erank
-  Line-Order: 8
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 1000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: true
-      Rewards:
-      - msg %player% Congratulations on finishing your exam! You are now &bE-Rank
-      - manuadd %player% e-rank
-      - crate key givem %player% artifact 1
-      - lc admin item %player% BOW rare
-      - bcast Congratulations %player%, for reaching E-Rank.
-      - manudelp %player% essentials.warps.Boss-E-Rank
-      - manload
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

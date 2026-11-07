@@ -1,67 +1,19 @@
-# At Least I'm Not So Soulless Now — Quest
+# At Least I'm Not So Soulless Now
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `crank_soul_sand`
+Dig **750 × Soul Sand**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | At Least I'm Not So Soulless Now |
-| Type | DIG_BLOCK |
-| Target | SOUL_SAND |
-| Amount | 750 |
-| Quest-Line | crank |
-| Line-Order | 2 |
-| Permission-Tier | D |
-| Repeatable | No |
+This is step **2** of the [Crank questline](Questline-crank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; EXCAVATION: 1250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Excavation XP:** 1,250
 
-[Return to questline](Questline-crank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-crank_soul_sand:
-  Display-Name: '&b&lAt Least I''m Not So Soulless Now'
-  Type: DIG_BLOCK
-  Target: SOUL_SAND
-  Amount: 750
-  Quest-Line: crank
-  Line-Order: 2
-  Permission-Tier: D
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 1250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

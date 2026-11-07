@@ -1,54 +1,20 @@
-# B-Rank • Guild Hunt Contracts — Questline
+# B-Rank • Guild Hunt Contracts
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Combat assignments against increasingly dangerous creatures. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `b_rank_hunts`
+## Quest walkthrough
 
-- Combat assignments against increasingly dangerous creatures.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [B-Rank: Fortress Cull](Quest-b-hunt-1) | Defeat 120 Wither Skeleton mobs. |
+| 2 | [B-Rank: Bastion Breach](Quest-b-hunt-2) | Defeat 45 Piglin Brute mobs. |
+| 3 | [B-Rank: End City Sweep](Quest-b-hunt-3) | Defeat 60 Shulker mobs. |
+| 4 | [B-Rank: Night-Sky Purge](Quest-b-hunt-4) | Defeat 100 Phantom mobs. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank • Guild Hunt Contracts |
-| Icon | NETHERITE_SWORD |
-| Slot | 10 |
-| Sequential | Yes |
-| Permission-Tier | B |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [B-Rank: Fortress Cull](Quest-b-hunt-1) | KILL_MOB | WITHER_SKELETON | 120 |
-| 2 | [B-Rank: Bastion Breach](Quest-b-hunt-2) | KILL_MOB | PIGLIN_BRUTE | 45 |
-| 3 | [B-Rank: End City Sweep](Quest-b-hunt-3) | KILL_MOB | SHULKER | 60 |
-| 4 | [B-Rank: Night-Sky Purge](Quest-b-hunt-4) | KILL_MOB | PHANTOM | 100 |
-
-## Exact questline configuration
-
-```yaml
-b_rank_hunts:
-  Display-Name: '&9B-Rank • Guild Hunt Contracts'
-  Description:
-  - '&7Combat assignments against increasingly dangerous creatures.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: NETHERITE_SWORD
-  Slot: 10
-  Sequential: true
-  Permission-Tier: B
-  Quests:
-  - b_hunt_1
-  - b_hunt_2
-  - b_hunt_3
-  - b_hunt_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

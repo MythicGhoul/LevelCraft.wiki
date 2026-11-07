@@ -1,95 +1,26 @@
-# Spider Nest — World Encounter
+# Spider Nest
 
-*[World](Home) · [All articles](All-Pages)*
+A roaming encounter that can appear while exploring. These packs are separate from corruption outbreaks and special boss fights.
 
-> **Source of truth:** `config.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Enemies you may encounter
 
-Encounter spawns are governed by both this template and global `World-Encounters` settings (cooldowns, roll intervals, player distance, claim checks, active caps).
-
-| Setting | Exact shipped value |
+| Enemy | Pack size |
 | --- | --- |
-| Enabled | Yes |
-| Name | Spider Nest |
-| Weight | 20 |
-| Worlds | List of 0 items: None |
-| Environments | List of 1 items: NORMAL |
-| Biomes | List of 0 items: None |
-| Min-Y | -64 |
-| Max-Y | 320 |
-| Surface-Only | Yes |
-| Require-Night | No |
-| Require-Rain | No |
-| Sunlight-Immune | Yes |
-| Pack-Radius | 8 |
-| Mobs.SPIDER.Min | 5 |
-| Mobs.SPIDER.Max | 8 |
-| Mobs.CAVE_SPIDER.Min | 1 |
-| Mobs.CAVE_SPIDER.Max | 2 |
-| Leader.Enabled | Yes |
-| Leader.Chance | 0.17 |
-| Leader.Type | SPIDER |
-| Leader.Name | Broodmother |
-| Leader.Health-Multiplier | 2.45 |
-| Leader.Damage-Multiplier | 1.5 |
-| Leader.Armor-Bonus | 3.0 |
-| Leader.Ability | WEB_BURST |
-| Leader.Ability-Interval-Seconds | 10 |
-| Leader.Glowing | No |
-| Boss.Enabled | No |
-| Boss.Chance | 0.0 |
-| Boss.Boss-Id |  |
-| Rewards.Combat-XP | 85 |
-| Rewards.Money | 110.0 |
-| Rewards.Commands | List of 0 items: None |
+| Spider | 5–8 |
+| Cave Spider | 1–2 |
 
-## Complete configuration
+## Pack leader
 
-```yaml
-Spider-Nest:
-  Enabled: true
-  Name: '&5Spider Nest'
-  Weight: 20
-  Worlds: []
-  Environments:
-  - NORMAL
-  Biomes: []
-  Min-Y: -64
-  Max-Y: 320
-  Surface-Only: true
-  Require-Night: false
-  Require-Rain: false
-  Sunlight-Immune: true
-  Pack-Radius: 8
-  Mobs:
-    SPIDER:
-      Min: 5
-      Max: 8
-    CAVE_SPIDER:
-      Min: 1
-      Max: 2
-  Leader:
-    Enabled: true
-    Chance: 0.17
-    Type: SPIDER
-    Name: '&5&lBroodmother'
-    Health-Multiplier: 2.45
-    Damage-Multiplier: 1.5
-    Armor-Bonus: 3.0
-    Ability: WEB_BURST
-    Ability-Interval-Seconds: 10
-    Glowing: false
-  Boss:
-    Enabled: false
-    Chance: 0.0
-    Boss-Id: ''
-  Rewards:
-    Combat-XP: 85
-    Money: 110.0
-    Commands: []
-```
+**Broodmother** may accompany the group. Leader appearance chance: **17%**. It has **2.45× health** and **1.5× damage** compared with its base mob. Its signature ability is **Web Burst**.
 
-[All encounters](World-Encounters)
+## Where and when
 
----
+- Found on accessible surface locations.
+- Dimension: Normal.
 
-[← Wiki home](Home) · [All pages](All-Pages)
+## Rewards for defeating the encounter
+
+- **Combat XP:** 85
+- **Coins:** 110
+
+[All roaming encounters](World-Encounters) · [Mob scaling](Combat-and-Mob-Scaling)

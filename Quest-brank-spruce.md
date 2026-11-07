@@ -1,67 +1,19 @@
-# Well That Really Spruce'd The Place Up — Quest
+# Well That Really Spruce'd The Place Up
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_spruce`
+Chop **2500 × Spruce Log**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Well That Really Spruce'd The Place Up |
-| Type | CHOP_LOG |
-| Target | SPRUCE_LOG |
-| Amount | 2500 |
-| Quest-Line | brank |
-| Line-Order | 7 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **7** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; WOODCUTTING: 3250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Woodcutting XP:** 3,250
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_spruce:
-  Display-Name: '&9&lWell That Really Spruce''d The Place Up'
-  Type: CHOP_LOG
-  Target: SPRUCE_LOG
-  Amount: 2500
-  Quest-Line: brank
-  Line-Order: 7
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 3250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

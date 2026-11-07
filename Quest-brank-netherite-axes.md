@@ -1,67 +1,19 @@
-# Nether Thought That Scrap'd Make A Good Axe — Quest
+# Nether Thought That Scrap'd Make A Good Axe
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_netherite_axes`
+smith item **5 × Netherite Axe**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Nether Thought That Scrap'd Make A Good Axe |
-| Type | SMITH_ITEM |
-| Target | NETHERITE_AXE |
-| Amount | 5 |
-| Quest-Line | brank |
-| Line-Order | 11 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **11** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; SMITHING: 4500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Smithing XP:** 4,500
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_netherite_axes:
-  Display-Name: '&9&lNether Thought That Scrap''d Make A Good Axe'
-  Type: SMITH_ITEM
-  Target: NETHERITE_AXE
-  Amount: 5
-  Quest-Line: brank
-  Line-Order: 11
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SMITHING: 4500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

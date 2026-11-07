@@ -1,23 +1,15 @@
 # Aquamarine of Angling — Tier 1
 
-*[Gems](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/SocketSystem/GemType.java / SocketManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-**Internal ID:** `aquamarine_fishing_xp` · **Tier:** 1 · **Category:** `FISHING_ROD`
+**Identifier:** `aquamarine_fishing_xp` · **Tier:** 1 · **Category:** `FISHING_ROD`
 
 Increases fishing experience gained.
 
-| Property | Source-derived value |
+| Property | Listed value |
 | --- | --- |
-| Base material | EMERALD |
-| Custom model data | 10112 |
-| Gem family | aquamarine_fishing_xp |
 | Effect | Fishing XP / fish weight |
 | Per-gem bonus at tier 1 | 3% / 1% |
 | Cumulative family cap | 45% / 20% |
 | Compatible item category | FISHING_ROD |
-
 
 Sockets apply to compatible items only. Gem family stacking has a maximum cap and is subject to available sockets. The socket manager validates weapon/armor/pickaxe/axe/shovel/hoe/rod restrictions by actual material type, not just generic “TOOL” wording.
 
@@ -25,4 +17,4 @@ Sockets apply to compatible items only. Gem family stacking has a maximum cap an
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

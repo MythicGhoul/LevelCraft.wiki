@@ -1,67 +1,19 @@
-# Netherite Or Never — Quest
+# Netherite Or Never
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_swords`
+smith item **25 × Netherite Sword**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Netherite Or Never |
-| Type | SMITH_ITEM |
-| Target | NETHERITE_SWORD |
-| Amount | 25 |
-| Quest-Line | srank |
-| Line-Order | 5 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **5** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; SMITHING: 6500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Smithing XP:** 6,500
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_swords:
-  Display-Name: '&6&lNetherite Or Never'
-  Type: SMITH_ITEM
-  Target: NETHERITE_SWORD
-  Amount: 25
-  Quest-Line: srank
-  Line-Order: 5
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SMITHING: 6500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

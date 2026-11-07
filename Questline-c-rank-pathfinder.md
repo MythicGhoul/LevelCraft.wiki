@@ -1,54 +1,20 @@
-# C-Rank • Pathfinder & Arcana — Questline
+# C-Rank • Pathfinder & Arcana
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Travel, fishing, spellcasting and corruption response. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `c_rank_pathfinder`
+## Quest walkthrough
 
-- Travel, fishing, spellcasting and corruption response.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [C-Rank: Roads of the Realm](Quest-c-path-1) | Travel 14000 blocks on foot. |
+| 2 | [C-Rank: Angler Survey](Quest-c-path-2) | catch fish 90 eligible targets or actions. |
+| 3 | [C-Rank: Arcane Fieldwork](Quest-c-path-3) | Cast 75 eligible targets or actions. |
+| 4 | [C-Rank: Corruption Response](Quest-c-path-4) | corruption core 5 eligible targets or actions. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank • Pathfinder & Arcana |
-| Icon | RECOVERY_COMPASS |
-| Slot | 40 |
-| Sequential | Yes |
-| Permission-Tier | C |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [C-Rank: Roads of the Realm](Quest-c-path-1) | WALK_DISTANCE | ANY | 14000 |
-| 2 | [C-Rank: Angler Survey](Quest-c-path-2) | CATCH_FISH | ANY | 90 |
-| 3 | [C-Rank: Arcane Fieldwork](Quest-c-path-3) | CAST_SPELL | ANY | 75 |
-| 4 | [C-Rank: Corruption Response](Quest-c-path-4) | CORRUPTION_CORE | ANY | 5 |
-
-## Exact questline configuration
-
-```yaml
-c_rank_pathfinder:
-  Display-Name: '&6C-Rank • Pathfinder & Arcana'
-  Description:
-  - '&7Travel, fishing, spellcasting and corruption response.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: RECOVERY_COMPASS
-  Slot: 40
-  Sequential: true
-  Permission-Tier: C
-  Quests:
-  - c_path_1
-  - c_path_2
-  - c_path_3
-  - c_path_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

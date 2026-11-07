@@ -1,75 +1,20 @@
-# F-Rank: Excavation Shift — Quest
+# F-Rank: Excavation Shift
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_excavation_shift`
+**Dig 48** eligible targets or actions.
 
-## Objective
-
-- Dig 48 blocks of soil, sand or gravel.
-- Help clear land for future Guild projects.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Excavation Shift |
-| Icon | IRON_SHOVEL |
-| Type | DIG_BLOCK |
-| Target | ANY |
-| Amount | 48 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 10 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **10** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 60 |
-| Skill-XP | Enabled: True; EXCAVATION: 90 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 60
+- **Excavation XP:** 90
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_excavation_shift:
-  Display-Name: '&7F-Rank: Excavation Shift'
-  Description:
-  - '&7Dig &648 blocks &7of soil, sand or gravel.'
-  - '&8Help clear land for future Guild projects.'
-  Icon: IRON_SHOVEL
-  Type: DIG_BLOCK
-  Target: ANY
-  Amount: 48
-  Quest-Line: f_rank_errands
-  Line-Order: 10
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 60
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 90
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

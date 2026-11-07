@@ -1,58 +1,30 @@
-# Artisan Path
+# Artisan — Path Guide
 
-*[Paths](Home) · [All articles](All-Pages)*
+A master of craft, forge, and trade. Artisans turn materials into power.
 
-> **Source of truth:** `RankConfig.yml / RankPassiveBonusListener.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+**Primary skill:** Smithing · **Secondary skill:** Farming
 
-**Internal ID:** `Artisan` · **Shown name:** Artisan · **GUI slot:** 12 · **Icon:** `ANVIL`
+## Bonuses and passive abilities
 
-## Class design
+- **4% chance of bonus crafting rewards** per Power Tier.
+- **5% chance of bonus smelting rewards** per Power Tier.
 
-- A master of craft, forge, and trade.
-- Artisans turn materials into power.
-- 
-- Primary Skill: Smithing
-- Secondary Skill: Farming
-- 
-- Bonuses:
-- • Bonus crafting rewards
-- • Bonus smelting rewards
-- • Future forge cost reduction
+Passive bonuses scale with your [Path Power Tier](Path-Power-Tiers). These are the **per-tier bonuses**, not guaranteed maximum values at the start of the game.
 
-## Primary and secondary skills
+## Titles you can earn
 
-| Attribute | Value |
+| Total level | Path title |
 | --- | --- |
-| Primary | SMITHING |
-| Secondary | FARMING |
-| Passive set | ARTISAN |
-| Enabled | Yes |
+| 0 | **Apprentice** |
+| 50 | **Crafter** |
+| 100 | **Smith** |
+| 200 | **Master Artisan** |
+| 300 | **Forge Lord** |
+| 400 | **Relic Shaper** |
+| 500 | **Celestial Forger** |
 
-## All title milestones (by Total Level)
+## Is this path right for you?
 
-| Required Total Level | Title |
-| --- | --- |
-| 0 | Apprentice |
-| 50 | Crafter |
-| 100 | Smith |
-| 200 | Master Artisan |
-| 300 | Forge Lord |
-| 400 | Relic Shaper |
-| 500 | Celestial Forger |
+Choose Artisan if you enjoy crafting, smithing, smelting and building a supply economy.
 
-## Exact configured passives
-
-| Passive key | Default value |
-| --- | --- |
-| Craft-Bonus-Chance-Per-Tier | 4.0 |
-| Smelting-Bonus-Chance-Per-Tier | 5.0 |
-
-## How passives scale
-
-Passive strengths are multiplied by the player's **Power Tier**, which is derived from Total Level. See [Power Tiers](Path-Power-Tiers). Some chance rolls are percentages; others are probabilities per movement/travel event as implemented in `RankPassiveBonusListener`.
-
-[All paths](Paths-Overview) · [Power tier table](Path-Power-Tiers)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Compare all paths](Paths-Overview) · [Path power tiers](Path-Power-Tiers) · [Races](Races-Overview)

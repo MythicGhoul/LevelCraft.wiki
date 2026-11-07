@@ -1,9 +1,5 @@
 # Progression, XP and Total Level
 
-*[Skills](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ExpSystem/SkillXPManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## Level and experience rules
 
 - **Each of 11 skills:** begins at 1, cap 50.
@@ -38,4 +34,4 @@ The 11 skill systems track a combination of combat, resource gathering, crafting
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

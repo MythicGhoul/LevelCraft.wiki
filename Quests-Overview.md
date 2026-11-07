@@ -1,8 +1,4 @@
-# Complete Quest Catalogue — All 240
-
-*[Quests](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+# 📜 Quest Catalogue — All 240
 
 The uploaded `quests.yml` defines **240 quests**; these pages preserve every objective, rank tier, configured reward, command reward and serialized YAML record.
 
@@ -283,9 +279,8 @@ Quest categories supported by the `QuestType` enum and manager include combat, b
 | [S-Rank: Absolute Frost Mastery](Quest-s-standing-3) | CAST_SPELL | GREATER_ICE | 80 | [Line](Questline-s-rank-standing) |
 | [S-Rank: Demon King Contract](Quest-s-standing-4) | KILL_BOSS | DEMON_KING | 1 | [Line](Questline-s-rank-standing) |
 
-
 [All questlines](Quest-Lines) · [Promotion exams](Promotion-Exams) · [Quest wall](Interactive-Quest-Walls)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

@@ -1,127 +1,38 @@
-# LevelCraft — Complete Plugin Wiki
+# ⚔️ LevelCraft — The Complete RPG Wiki
 
-Welcome to the **LevelCraft Wiki** — an in-depth, source-verified reference for MythicGhoul's RPG progression system for Minecraft servers.
+**Welcome to LevelCraft.** Turn a Minecraft survival world into an adventure filled with skills, classes, magic, rare equipment, world bosses, dangerous corruption and hundreds of quests.
 
-> **This is a complete source-specific documentation package, not the old website.** All navigation opens GitHub's native **Wiki pages**. Use the sidebar to move between feature guides.
+This is the **player's guide to how LevelCraft works**. Each feature has its own article, with the actual unlock levels, bonuses, requirements, chances, costs and rewards found in the supplied LevelCraft v6.4.2 source. There are **no configuration dumps or developer class listings**.
 
-## At a glance
+> **Reading the numbers:** Values describe the supplied plugin build. Servers may run customised settings, and damage shown in spell pages is estimated *before* armour, resistance and other combat effects.
 
-| Count | What it represents |
+## 🚀 Start your adventure
+
+1. [First join and your starter equipment](First-Join-and-Starter-Kit)
+2. [Choose one of six races](Races-Overview) — your bonuses and drawback
+3. [Choose a path](Paths-Overview) — a fighting or lifestyle specialisation
+4. [Train your eleven skills](Skills-Overview) — XP, unlocks, milestones and perks
+5. [View your character sheet](Player-Stats-and-Character-Card) and [learn the player commands](Player-Commands)
+6. [Follow the starter questline](Questline-starter) and [rise through F–S ranks](Promotion-Exams)
+
+## 📖 Explore the systems
+
+| Category | Learn about |
 | --- | --- |
-| 11 | Trainable skills, each with 7 perk unlocks and 4 milestone titles |
-| 49 | Spells with documented Sorcery requirements, mana, cooldown and damage |
-| 6 / 5 | Races / paths actually configured in this snapshot |
-| 240 | Configured quests |
-| 41 | Questlines |
-| 20 | Configured bosses |
-| 48 | Guild Loot items |
-| 42 | Tiered socket gem IDs |
-| 320 | Java classes mapped in technical reference |
+| ⚔️ **Skills & levelling** | [11 skills](Skills-Overview) · [XP and total level](Progression-and-XP) · [Milestones](Skills-Overview) · [Prestige](Prestige-and-Ascension) · [Discoveries](Discoveries-and-Achievements) |
+| 🧬 **Identity** | [Races and drawbacks](Races-Overview) · [Paths and passives](Paths-Overview) · [Power tiers](Path-Power-Tiers) |
+| ✨ **Magic** | [All 49 spells](Spells-Overview) · [Mana, wands and loadouts](Mana-and-Wands) · [Spell damage calculation](Spell-Damage-Calculation) |
+| 📜 **Adventures** | [Quest catalogue](Quests-Overview) · [41 questlines](Quest-Lines) · [Promotion exams](Promotion-Exams) · [Quest walls](Interactive-Quest-Walls) |
+| 💎 **Gear & items** | [Rarities](Equipment-Rarities) · [Power Level](Item-Power-Level) · [Gems](Gems-and-Sockets) · [Forge](Upgrade-Forge) · [Custom items](Misc-Custom-Items) · [Recipes](Custom-Recipes) |
+| 🌎 **The world** | [Mob scaling](Combat-and-Mob-Scaling) · [World encounters](World-Encounters) · [Corruption](Corruption) · [Shrines](Shrines-and-Ruins) · [Events](Blood-Moon) |
+| 👑 **Bosses** | [All 20 bosses](Bosses-Overview) · [Boss attacks and abilities](Boss-Abilities) |
+| 🏘️ **Community** | [Clans and claims](Clans-and-Territory) · [Parties](Parties-and-Experience-Sharing) · [Trading](Player-to-Player-Trading) · [NPC shops](NPC-Shops-and-Guild-Buyers) |
+| 💰 **Resources** | [Coins and souls](Coin-Economy-and-Souls) · [Aether transmutation](Transmutation-and-Aether) · [Guild loot](Guild-Loot-Items) |
 
-**Version notice:** Generated from `LevelCraft (7)(1).zip` supplied on 7 November 2026; internal `plugin.yml` declares v6.4.2. Documentation values reflect that archive and may differ from live server overrides. See [source and version notes](Source-and-Version).
+## 🔍 Looking for something specific?
 
-## Getting started
-
-- [Install and prerequisites](Installation-and-Requirements)
-- [First join and onboarding](First-Join-and-Starter-Kit)
-- [Character card](Player-Stats-and-Character-Card)
-- [Source version and scope](Source-and-Version)
-
-## Progression
-
-- [All 11 skills and milestones](Skills-Overview)
-- [Level curve and XP](All-Progression-System-Mechanics)
-- [Discoveries and achievements](Discoveries-and-Achievements)
-- [Double XP events](XP-Events)
-- [Prestige & ascension](Prestige-and-Ascension)
-- [EXP crystals](Skill-XP-Crystals)
-
-## Identity
-
-- [All races & advantages](Races-Overview)
-- [Configured paths and tradeoffs](Paths-Overview)
-- [Ranks and promotions](Promotion-Exams)
-
-## Magic
-
-- [All 49 spells](Spells-Overview)
-- [Damage & scaling](Spell-Damage-Calculation)
-- [Mana, wands, loadouts](Mana-and-Wands)
-
-## Quests
-
-- [All 240 quests](Quests-Overview)
-- [All 41 questlines](Quest-Lines)
-- [Objective types](Quest-Types)
-- [Rank exams](Promotion-Exams)
-- [Interactive sign walls](Interactive-Quest-Walls)
-
-## Equipment and items
-
-- [Rarity bonuses & sockets](Equipment-Rarities)
-- [Item Power Level](Item-Power-Level)
-- [All 42 gem tiers](Gems-and-Sockets)
-- [Upgrade forge](Upgrade-Forge)
-- [Scythe crafting](Scythes)
-- [All six bombs](Bombs)
-- [Five tiered furnaces](Tiered-Furnaces)
-- [All 28 custom item variants](Misc-Custom-Items)
-- [48 Guild Loot items](Guild-Loot-Items)
-- [Crafting recipes](Recipe-System)
-- [All custom crafting recipes](Custom-Recipes)
-
-## World and bosses
-
-- [Mob levels and combat](Combat-and-Mob-Scaling)
-- [Roaming encounters](World-Encounters)
-- [Blood Moon](Blood-Moon)
-- [Fishing events](Fishing-Events)
-- [Corruption](Corruption)
-- [Corruption levels](Corruption-Levels)
-- [Shrines](Shrines-and-Ruins)
-- [Loot conversion](Structure-Loot)
-- [All 20 bosses](Bosses-Overview)
-- [Boss ability library](Boss-Abilities)
-- [Boss spawners](Boss-Spawners)
-- [Pet wolves](Player-Wolves)
-
-## Social and economy
-
-- [Clans/claim flags](Clans-and-Territory)
-- [Parties and XP sharing](Parties-and-Experience-Sharing)
-- [Direct item trading](Player-to-Player-Trading)
-- [NPC shops](NPC-Shops-and-Guild-Buyers)
-- [Coins and souls](Coin-Economy-and-Souls)
-- [Transmutation](Transmutation-and-Aether)
-- [Nametags](Nametags-and-HUD)
-
-## Commands and configuration
-
-- [Player commands](Player-Commands)
-- [Admin commands](Admin-Commands)
-- [All permission nodes](Permissions-Reference)
-- [PlaceholderAPI](PlaceholderAPI-Reference)
-- [All YAML defaults](Configuration-Files)
-- [plugin.yml](Plugin-Manifest)
-- [Backup and migration](Updating-and-Backups)
-- [Troubleshooting](Troubleshooting)
-
-## Integrations and developers
-
-- [Dynmap, BlueMap and Discord](Maps-and-Discord)
-- [Developer API](Public-API)
-- [All 320 Java class guides](Java-Source-Index)
-- [Provenance and scope](Source-and-Version)
-
-## Using this Wiki
-
-- Start with [installation](Installation-and-Requirements) if you operate a server.
-- For players, read [skills](Skills-Overview), [races](Races-Overview), [paths](Paths-Overview) and [quests](Quests-Overview).
-- For exact numbers, use the **spell**, **boss**, **gem**, **item**, **quest** and **configuration** pages rather than assuming previous design proposals are current.
-- For plugin authors, the [API and Java source class indexes](Java-Source-Index) map the implementation without publishing original Java source.
-
-[Browse every article](All-Pages)
+Use the **wiki sidebar** or the [complete feature index](All-Pages). Every spell, skill, race, path, quest, boss, special item, socket gem, guild loot item and crafting recipe has a dedicated page.
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+*This is a gameplay wiki, not an installation manual. The documented paths are the five actually defined in the uploaded build: Warrior, Artisan, Ranger, Scholar and Nomad.*

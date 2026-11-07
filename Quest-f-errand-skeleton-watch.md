@@ -1,75 +1,20 @@
-# F-Rank: Skeleton Watch — Quest
+# F-Rank: Skeleton Watch
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_skeleton_watch`
+Defeat **10 Skeleton** mobs.
 
-## Objective
-
-- Defeat 10 skeletons roaming the roads.
-- Keep travellers safe for a small reward.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Skeleton Watch |
-| Icon | BONE |
-| Type | KILL_MOB |
-| Target | SKELETON |
-| Amount | 10 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 2 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **2** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 75 |
-| Skill-XP | Enabled: True; COMBAT: 100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 75
+- **Combat XP:** 100
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_skeleton_watch:
-  Display-Name: '&7F-Rank: Skeleton Watch'
-  Description:
-  - '&7Defeat &f10 skeletons &7roaming the roads.'
-  - '&8Keep travellers safe for a small reward.'
-  Icon: BONE
-  Type: KILL_MOB
-  Target: SKELETON
-  Amount: 10
-  Quest-Line: f_rank_errands
-  Line-Order: 2
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 75
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

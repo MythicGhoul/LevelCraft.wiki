@@ -1,67 +1,19 @@
-# Don't Fall In — Quest
+# Don't Fall In
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `crank_chests`
+statistic **1500 × Chest Opened**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Don't Fall In |
-| Type | STATISTIC |
-| Target | CHEST_OPENED |
-| Amount | 1500 |
-| Quest-Line | crank |
-| Line-Order | 5 |
-| Permission-Tier | D |
-| Repeatable | No |
+This is step **5** of the [Crank questline](Questline-crank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; EXPLORATION: 1500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Exploration XP:** 1,500
 
-[Return to questline](Questline-crank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-crank_chests:
-  Display-Name: '&b&lDon''t Fall In'
-  Type: STATISTIC
-  Target: CHEST_OPENED
-  Amount: 1500
-  Quest-Line: crank
-  Line-Order: 5
-  Permission-Tier: D
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXPLORATION: 1500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

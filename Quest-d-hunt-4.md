@@ -1,75 +1,20 @@
-# D-Rank: Coven Breaker — Quest
+# D-Rank: Coven Breaker
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_hunt_4`
+Defeat **35 Witch** mobs.
 
-## Objective
-
-- Defeat 35 Witch.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Coven Breaker |
-| Icon | POTION |
-| Type | KILL_MOB |
-| Target | WITCH |
-| Amount | 35 |
-| Quest-Line | d_rank_hunts |
-| Line-Order | 4 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [D Rank Hunts questline](Questline-d-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1600 |
-| Skill-XP | Enabled: True; COMBAT: 1760 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,600
+- **Combat XP:** 1,760
 
-[Return to questline](Questline-d-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_hunt_4:
-  Display-Name: '&fD-Rank: Coven Breaker'
-  Description:
-  - '&7Defeat &e35 Witch&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: POTION
-  Type: KILL_MOB
-  Target: WITCH
-  Amount: 35
-  Quest-Line: d_rank_hunts
-  Line-Order: 4
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1600
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 1760
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

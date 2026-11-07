@@ -1,62 +1,31 @@
-# Warrior Path
+# Warrior — Path Guide
 
-*[Paths](Home) · [All articles](All-Pages)*
+Forged through battle and bloodshed. Warriors grow stronger through combat.
 
-> **Source of truth:** `RankConfig.yml / RankPassiveBonusListener.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+**Primary skill:** Combat · **Secondary skill:** Smithing
 
-**Internal ID:** `Warrior` · **Shown name:** Warrior · **GUI slot:** 10 · **Icon:** `DIAMOND_SWORD`
+## Bonuses and passive abilities
 
-## Class design
+- **+5% melee attack damage** per Power Tier.
+- **3% lifesteal trigger chance** per Power Tier. A successful trigger heals 1 HP plus another 1 HP per tier.
+- **3% incoming damage reduction** per tier, capped at 20%.
 
-- Forged through battle and bloodshed.
-- Warriors grow stronger through combat.
-- 
-- Primary Skill: Combat
-- Secondary Skill: Smithing
-- 
-- Bonuses:
-- • Increased melee damage
-- • Reduced incoming damage
-- • Small lifesteal chance
+Passive bonuses scale with your [Path Power Tier](Path-Power-Tiers). These are the **per-tier bonuses**, not guaranteed maximum values at the start of the game.
 
-## Primary and secondary skills
+## Titles you can earn
 
-| Attribute | Value |
+| Total level | Path title |
 | --- | --- |
-| Primary | COMBAT |
-| Secondary | SMITHING |
-| Passive set | WARRIOR |
-| Enabled | Yes |
+| 0 | **Recruit** |
+| 50 | **Fighter** |
+| 100 | **Gladiator** |
+| 200 | **Warlord** |
+| 300 | **Champion** |
+| 400 | **Conqueror** |
+| 500 | **Mythic Vanguard** |
 
-## All title milestones (by Total Level)
+## Is this path right for you?
 
-| Required Total Level | Title |
-| --- | --- |
-| 0 | Recruit |
-| 50 | Fighter |
-| 100 | Gladiator |
-| 200 | Warlord |
-| 300 | Champion |
-| 400 | Conqueror |
-| 500 | Mythic Vanguard |
+Choose Warrior if you like close-quarters combat and staying alive in dangerous boss fights.
 
-## Exact configured passives
-
-| Passive key | Default value |
-| --- | --- |
-| Melee-Damage-Per-Tier | 0.05 |
-| Lifesteal-Chance-Per-Tier | 3.0 |
-| Lifesteal-Base-Amount | 1.0 |
-| Lifesteal-Amount-Per-Tier | 1.0 |
-| Damage-Reduction-Per-Tier | 0.03 |
-| Max-Damage-Reduction | 0.2 |
-
-## How passives scale
-
-Passive strengths are multiplied by the player's **Power Tier**, which is derived from Total Level. See [Power Tiers](Path-Power-Tiers). Some chance rolls are percentages; others are probabilities per movement/travel event as implemented in `RankPassiveBonusListener`.
-
-[All paths](Paths-Overview) · [Power tier table](Path-Power-Tiers)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Compare all paths](Paths-Overview) · [Path power tiers](Path-Power-Tiers) · [Races](Races-Overview)

@@ -1,67 +1,19 @@
-# Milling About — Quest
+# Milling About
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `erank_harvest1`
+Harvest **30 × Wheat**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Milling About |
-| Type | HARVEST_CROP |
-| Target | WHEAT |
-| Amount | 30 |
-| Quest-Line | erank |
-| Line-Order | 1 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **1** of the [Erank questline](Questline-erank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; FARMING: 300 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Farming XP:** 300
 
-[Return to questline](Questline-erank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-erank_harvest1:
-  Display-Name: '&b&lMilling About'
-  Type: HARVEST_CROP
-  Target: WHEAT
-  Amount: 30
-  Quest-Line: erank
-  Line-Order: 1
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 300
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

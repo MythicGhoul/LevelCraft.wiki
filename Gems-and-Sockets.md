@@ -1,9 +1,5 @@
 # Sockets and Every Gem Tier
 
-*[Gems](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/SocketSystem/GemType.java / SocketManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 There are **42** tier-specific gem IDs in `GemType.java`, grouped into 14 gem families. Each family offers Tier I–III and an explicit cumulative cap.
 
 ## Socket capacity by rarity
@@ -49,4 +45,4 @@ There are **42** tier-specific gem IDs in `GemType.java`, grouped into 14 gem fa
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

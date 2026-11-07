@@ -1,75 +1,20 @@
-# E-Rank: Flame Discipline — Quest
+# E-Rank: Flame Discipline
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `e_standing_3`
+Cast **20 × Flame**.
 
-## Objective
-
-- Cast 20 Flame spells.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank: Flame Discipline |
-| Icon | ENCHANTED_BOOK |
-| Type | CAST_SPELL |
-| Target | FLAME |
-| Amount | 20 |
-| Quest-Line | e_rank_standing |
-| Line-Order | 3 |
-| Permission-Tier | E |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [E Rank Standing questline](Questline-e-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 900 |
-| Skill-XP | Enabled: True; SORCERY: 1080 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 900
+- **Sorcery XP:** 1,080
 
-[Return to questline](Questline-e-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-e_standing_3:
-  Display-Name: '&bE-Rank: Flame Discipline'
-  Description:
-  - '&7Cast &e20 Flame spells&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENCHANTED_BOOK
-  Type: CAST_SPELL
-  Target: FLAME
-  Amount: 20
-  Quest-Line: e_rank_standing
-  Line-Order: 3
-  Permission-Tier: E
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 900
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 1080
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

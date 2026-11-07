@@ -1,68 +1,20 @@
-# Now You're Gonna Die-Mon — Quest
+# Now You're Gonna Die-Mon
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_diamond_axes`
+Craft **25 × Diamond Axe**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Now You're Gonna Die-Mon |
-| Type | CRAFT_ITEM |
-| Target | DIAMOND_AXE |
-| Amount | 25 |
-| Quest-Line | brank |
-| Line-Order | 10 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **10** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; CRAFTING: 3000, SMITHING: 1500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Crafting XP:** 3,000
+- **Smithing XP:** 1,500
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_diamond_axes:
-  Display-Name: '&9&lNow You''re Gonna Die-Mon'
-  Type: CRAFT_ITEM
-  Target: DIAMOND_AXE
-  Amount: 25
-  Quest-Line: brank
-  Line-Order: 10
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 3000
-        SMITHING: 1500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

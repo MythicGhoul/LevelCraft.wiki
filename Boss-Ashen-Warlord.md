@@ -1,154 +1,25 @@
-# Ashen Warlord — Boss Guide
+# 👑 Ashen Warlord
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 750** boss based on a **Wither Skeleton**, armed with a **Netherite Sword**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `Ashen_Warlord`
+- **Equipment:** Netherite Helmet, Diamond Chestplate, Diamond Leggings, Netherite Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 30 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | WITHER_SKELETON |
-| Name | Ashen Warlord |
-| Level | 750 |
-| Weapon | NETHERITE_SWORD |
+- **Fire Magic:** 10% trigger chance, 11s cooldown, 110 fire duration (ticks).
+- **Flame Wave:** 6% trigger chance, 19s cooldown, 21.0 damage, 6 radius (blocks).
+- **Berserk:** 3% trigger chance, 34s cooldown.
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | NETHERITE_HELMET |
-| Chestplate | DIAMOND_CHESTPLATE |
-| Leggings | DIAMOND_LEGGINGS |
-| Boots | NETHERITE_BOOTS |
+This boss **can appear naturally** under specific conditions in the supplied build. Eligible world(s): world_nether. Eligible biomes: Nether Wastes, Basalt Deltas, Soul Sand Valley, Crimson Forest. Appearance is still chance-based.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 30 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.003 |
-| Replace-Mob | WITHER_SKELETON |
-| Worlds | List of 1 items: world_nether |
-| Biomes | List of 4 items: NETHER_WASTES, BASALT_DELTAS, SOUL_SAND_VALLEY, CRIMSON_FOREST |
-| Min-Y | 20 |
-| Max-Y | 125 |
-| Min-Light | 0 |
-| Max-Light | 15 |
-| Require-Night | No |
-| Player-Radius | 48 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Fire-Magic
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.1 |
-| Cooldown-Seconds | 11 |
-| Fire-Ticks | 110 |
-
-### Flame-Wave
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.06 |
-| Cooldown-Seconds | 19 |
-| Radius | 6 |
-| Damage | 21.0 |
-
-### Berserk
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.03 |
-| Cooldown-Seconds | 34 |
-| Duration-Ticks | 100 |
-| Strength-Amplifier | 0 |
-| Speed-Amplifier | 0 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: eco give %player% 2400, give %player% blaze_rod 2 |
-
-## Full shipped boss definition
-
-```yaml
-Ashen_Warlord:
-  Type: WITHER_SKELETON
-  Name: '&4&lAshen Warlord'
-  Level: 750
-  Weapon: NETHERITE_SWORD
-  Armor:
-    Helmet: NETHERITE_HELMET
-    Chestplate: DIAMOND_CHESTPLATE
-    Leggings: DIAMOND_LEGGINGS
-    Boots: NETHERITE_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 30
-  Natural-Spawn:
-    Enabled: true
-    Chance: 0.003
-    Replace-Mob: WITHER_SKELETON
-    Worlds:
-    - world_nether
-    Biomes:
-    - NETHER_WASTES
-    - BASALT_DELTAS
-    - SOUL_SAND_VALLEY
-    - CRIMSON_FOREST
-    Min-Y: 20
-    Max-Y: 125
-    Min-Light: 0
-    Max-Light: 15
-    Require-Night: false
-    Player-Radius: 48
-    Min-Players-Nearby: 1
-  Abilities:
-    Fire-Magic:
-      Enabled: true
-      Chance: 0.1
-      Cooldown-Seconds: 11
-      Fire-Ticks: 110
-    Flame-Wave:
-      Enabled: true
-      Chance: 0.06
-      Cooldown-Seconds: 19
-      Radius: 6
-      Damage: 21.0
-    Berserk:
-      Enabled: true
-      Chance: 0.03
-      Cooldown-Seconds: 34
-      Duration-Ticks: 100
-      Strength-Amplifier: 0
-      Speed-Amplifier: 0
-  Rewards:
-    Commands:
-    - eco give %player% 2400
-    - give %player% blaze_rod 2
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

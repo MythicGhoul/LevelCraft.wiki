@@ -1,75 +1,20 @@
-# S-Rank: Heroic Provisions — Quest
+# S-Rank: Heroic Provisions
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_supply_3`
+Craft **64 × Golden Apple**.
 
-## Objective
-
-- Complete the Guild order for 64 Golden Apple.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Heroic Provisions |
-| Icon | ENCHANTED_GOLDEN_APPLE |
-| Type | CRAFT_ITEM |
-| Target | GOLDEN_APPLE |
-| Amount | 64 |
-| Quest-Line | s_rank_supply |
-| Line-Order | 3 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [S Rank Supply questline](Questline-s-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 12400 |
-| Skill-XP | Enabled: True; CRAFTING: 15500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 12,400
+- **Crafting XP:** 15,500
 
-[Return to questline](Questline-s-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_supply_3:
-  Display-Name: '&4&lS-Rank: Heroic Provisions'
-  Description:
-  - '&7Complete the Guild order for &e64 Golden Apple&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENCHANTED_GOLDEN_APPLE
-  Type: CRAFT_ITEM
-  Target: GOLDEN_APPLE
-  Amount: 64
-  Quest-Line: s_rank_supply
-  Line-Order: 3
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 12400
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 15500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

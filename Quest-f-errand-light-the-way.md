@@ -1,75 +1,20 @@
-# F-Rank: Light The Way — Quest
+# F-Rank: Light The Way
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_light_the_way`
+Craft **32 × Torch**.
 
-## Objective
-
-- Craft 32 torches for nearby mine routes.
-- Even minor Guild work has value.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Light The Way |
-| Icon | TORCH |
-| Type | CRAFT_ITEM |
-| Target | TORCH |
-| Amount | 32 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 14 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **14** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 55 |
-| Skill-XP | Enabled: True; CRAFTING: 90 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 55
+- **Crafting XP:** 90
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_light_the_way:
-  Display-Name: '&7F-Rank: Light The Way'
-  Description:
-  - '&7Craft &e32 torches &7for nearby mine routes.'
-  - '&8Even minor Guild work has value.'
-  Icon: TORCH
-  Type: CRAFT_ITEM
-  Target: TORCH
-  Amount: 32
-  Quest-Line: f_rank_errands
-  Line-Order: 14
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 55
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 90
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

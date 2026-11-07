@@ -1,76 +1,21 @@
-# C-Rank: Level 3 Core Purge — Quest
+# C-Rank: Level 3 Core Purge
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `c_delve_4`
+corruption core **1 × Level 3**.
 
-## Objective
-
-- Eliminate 1 level 3 corruption core.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | C-Rank: Level 3 Core Purge |
-| Icon | CRYING_OBSIDIAN |
-| Type | CORRUPTION_CORE |
-| Target | LEVEL_3 |
-| Amount | 1 |
-| Quest-Line | c_rank_delving |
-| Line-Order | 4 |
-| Permission-Tier | C |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [C Rank Delving questline](Questline-c-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 3200 |
-| Skill-XP | Enabled: True; COMBAT: 2400, EXPLORATION: 2000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 3,200
+- **Combat XP:** 2,400
+- **Exploration XP:** 2,000
 
-[Return to questline](Questline-c-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-c_delve_4:
-  Display-Name: '&6C-Rank: Level 3 Core Purge'
-  Description:
-  - '&7Eliminate &e1 level 3 corruption core&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: CRYING_OBSIDIAN
-  Type: CORRUPTION_CORE
-  Target: LEVEL_3
-  Amount: 1
-  Quest-Line: c_rank_delving
-  Line-Order: 4
-  Permission-Tier: C
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 3200
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 2400
-        EXPLORATION: 2000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

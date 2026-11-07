@@ -1,68 +1,20 @@
-# Supple Sourdough — Quest
+# Supple Sourdough
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `erank_bread1`
+Craft **10 × Bread**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Supple Sourdough |
-| Type | CRAFT_ITEM |
-| Target | BREAD |
-| Amount | 10 |
-| Quest-Line | erank |
-| Line-Order | 2 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **2** of the [Erank questline](Questline-erank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; CRAFTING: 100, FARMING: 100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Crafting XP:** 100
+- **Farming XP:** 100
 
-[Return to questline](Questline-erank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-erank_bread1:
-  Display-Name: '&b&lSupple Sourdough'
-  Type: CRAFT_ITEM
-  Target: BREAD
-  Amount: 10
-  Quest-Line: erank
-  Line-Order: 2
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 100
-        FARMING: 100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

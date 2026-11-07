@@ -1,75 +1,20 @@
-# D-Rank: Forge Anvils — Quest
+# D-Rank: Forge Anvils
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_supply_4`
+Craft **2 × Anvil**.
 
-## Objective
-
-- Complete the Guild order for 2 Anvil.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Forge Anvils |
-| Icon | ANVIL |
-| Type | CRAFT_ITEM |
-| Target | ANVIL |
-| Amount | 2 |
-| Quest-Line | d_rank_supply |
-| Line-Order | 4 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [D Rank Supply questline](Questline-d-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1600 |
-| Skill-XP | Enabled: True; SMITHING: 1980 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,600
+- **Smithing XP:** 1,980
 
-[Return to questline](Questline-d-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_supply_4:
-  Display-Name: '&fD-Rank: Forge Anvils'
-  Description:
-  - '&7Complete the Guild order for &e2 Anvil&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ANVIL
-  Type: CRAFT_ITEM
-  Target: ANVIL
-  Amount: 2
-  Quest-Line: d_rank_supply
-  Line-Order: 4
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1600
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SMITHING: 1980
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,66 +1,19 @@
-# The Guild Owns My Wallet — Quest
+# The Guild Owns My Wallet
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_money`
+**pay money 2000000** eligible targets or actions.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | The Guild Owns My Wallet |
-| Type | PAY_MONEY |
-| Target | ANY |
-| Amount | 2000000 |
-| Quest-Line | srank |
-| Line-Order | 10 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **10** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: False; |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+No direct reward is listed for this quest; progression through the questline may still be required.
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_money:
-  Display-Name: '&e&lThe Guild Owns My Wallet'
-  Type: PAY_MONEY
-  Target: ANY
-  Amount: 2000000
-  Quest-Line: srank
-  Line-Order: 10
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: false
-      Rewards: {}
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

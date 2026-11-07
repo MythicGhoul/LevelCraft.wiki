@@ -1,9 +1,5 @@
 # Scythes and Crafting Recipe
 
-*[Items](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ItemHandlers/ScytheRecipes.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Scythes use a `NETHERITE_SWORD` base item so they inherit the standard LevelCraft sword, rarity, Power Level, enchantment and Combat calculations. Their distinct appearance is a resource-pack item model keyed by rarity.
 
 ## Recipe
@@ -14,14 +10,11 @@ Scythes use a `NETHERITE_SWORD` base item so they inherit the standard LevelCraf
 [               ] [               ] [STICK           ]
 ```
 
-Craft preview shows the common model; after the craft, the actual rarity and corresponding texture are applied. The special handler handles shift-click to preserve scythe PDC and model data.
-
-**Source:** `src/ItemHandlers/ScytheRecipes.java`.
+Craft preview shows the common model; after the craft, the actual rarity and corresponding texture are applied. The special handler handles shift-click to preserve scythe item data and model data.
 
 [Equipment](Equipment-Rarities)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
-
+[← Wiki home](Home) · [Browse all features](All-Pages)
 [Scythe crafting grid](Recipe-Netherite-Scythe)

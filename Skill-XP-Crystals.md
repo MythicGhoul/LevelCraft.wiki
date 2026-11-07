@@ -1,10 +1,6 @@
 # Skill EXP Crystals and Mining Drops
 
-*[Progression](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `ExpCrystals.yml / ExpCrystalManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-EXP Crystals are custom `AMETHYST_SHARD` items with PDC key `skill_exp_crystal`, a skill-specific custom model and enchantment-style rarity presentation.
+EXP Crystals are custom `AMETHYST_SHARD` items with item data key `skill_exp_crystal`, a skill-specific custom model and enchantment-style rarity presentation.
 
 ## How it works
 
@@ -59,8 +55,8 @@ EXP Crystals are custom `AMETHYST_SHARD` items with PDC key `skill_exp_crystal`,
 
 **Admin commands:** `/lc admin xpcrystal <player> <skill|random|all> [amount]`, `/lc admin xpcrystal reload`.
 
-[Skills](Skills-Overview) · [Admin commands](Admin-Commands)
+[Skills](Skills-Overview) · Admin commands
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

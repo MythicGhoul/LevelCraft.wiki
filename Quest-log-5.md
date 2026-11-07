@@ -1,67 +1,19 @@
-# Timber Trail — Quest
+# Timber Trail
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `log_5`
+**Chop 85** eligible targets or actions.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Timber Trail |
-| Type | CHOP_LOG |
-| Target | ANY |
-| Amount | 85 |
-| Quest-Line | lumberjack |
-| Line-Order | 5 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **5** of the [Lumberjack questline](Questline-lumberjack).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; WOODCUTTING: 600 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Woodcutting XP:** 600
 
-[Return to questline](Questline-lumberjack)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-log_5:
-  Display-Name: '&6Timber Trail'
-  Type: CHOP_LOG
-  Target: ANY
-  Amount: 85
-  Quest-Line: lumberjack
-  Line-Order: 5
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 600
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

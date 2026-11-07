@@ -1,75 +1,20 @@
-# A-Rank: Siegebreaker — Quest
+# A-Rank: Siegebreaker
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `a_hunt_3`
+Defeat **24 Ravager** mobs.
 
-## Objective
-
-- Defeat 24 Ravager.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank: Siegebreaker |
-| Icon | SADDLE |
-| Type | KILL_MOB |
-| Target | RAVAGER |
-| Amount | 24 |
-| Quest-Line | a_rank_hunts |
-| Line-Order | 3 |
-| Permission-Tier | A |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [A Rank Hunts questline](Questline-a-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 7450 |
-| Skill-XP | Enabled: True; COMBAT: 8400 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 7,450
+- **Combat XP:** 8,400
 
-[Return to questline](Questline-a-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-a_hunt_3:
-  Display-Name: '&cA-Rank: Siegebreaker'
-  Description:
-  - '&7Defeat &e24 Ravager&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: SADDLE
-  Type: KILL_MOB
-  Target: RAVAGER
-  Amount: 24
-  Quest-Line: a_rank_hunts
-  Line-Order: 3
-  Permission-Tier: A
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 7450
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 8400
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

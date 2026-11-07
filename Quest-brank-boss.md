@@ -1,75 +1,20 @@
-# B Is For Back, Foul Demon!!!! — Quest
+# B Is For Back, Foul Demon!!!!
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_boss`
+kill boss **1 × B Rank Promo**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B Is For Back, Foul Demon!!!! |
-| Type | KILL_BOSS |
-| Target | B_RANK_PROMO |
-| Amount | 1 |
-| Quest-Line | brank |
-| Line-Order | 14 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **14** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 5000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: True; msg %player% Congratulations on finishing your exam! You are now B-Rank, manuadd %player% b-rank, crate key givem %player% artifact 3, bcast Congratulations %player%, for reaching B-Rank., manudelp %player% essentials.warps.Boss-B-Rank, manload |
+- **Combat XP:** 5,000
+- **Additional server-awarded rewards** may be granted on completion (varies by server integrations).
 
-**Note:** command rewards depend on installed external plugins or command syntax; this Wiki reproduces their configured form and does not guarantee the external command exists.
+## Completing the quest
 
-[Return to questline](Questline-brank)
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-## Full configuration record
-
-```yaml
-brank_boss:
-  Display-Name: '&9&lB Is For Back, Foul Demon!!!!'
-  Type: KILL_BOSS
-  Target: B_RANK_PROMO
-  Amount: 1
-  Quest-Line: brank
-  Line-Order: 14
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 5000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: true
-      Rewards:
-      - msg %player% Congratulations on finishing your exam! You are now &9B-Rank
-      - manuadd %player% b-rank
-      - crate key givem %player% artifact 3
-      - bcast Congratulations %player%, for reaching B-Rank.
-      - manudelp %player% essentials.warps.Boss-B-Rank
-      - manload
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

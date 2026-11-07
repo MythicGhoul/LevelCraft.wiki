@@ -8,7 +8,7 @@
 [ ] [S] [ ]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -19,7 +19,5 @@
 ## Notes
 
 One universal wand; spells are learned separately
-
-**Implementation:** `src/MagicItems/WandRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

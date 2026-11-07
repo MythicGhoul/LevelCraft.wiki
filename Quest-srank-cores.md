@@ -1,68 +1,20 @@
-# Corruption's Final Form — Quest
+# Corruption's Final Form
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_cores`
+corruption core **10 × Level 10**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Corruption's Final Form |
-| Type | CORRUPTION_CORE |
-| Target | LEVEL_10 |
-| Amount | 10 |
-| Quest-Line | srank |
-| Line-Order | 7 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **7** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 3500, EXPLORATION: 3500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Combat XP:** 3,500
+- **Exploration XP:** 3,500
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_cores:
-  Display-Name: '&6&lCorruption''s Final Form'
-  Type: CORRUPTION_CORE
-  Target: LEVEL_10
-  Amount: 10
-  Quest-Line: srank
-  Line-Order: 7
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 3500
-        EXPLORATION: 3500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

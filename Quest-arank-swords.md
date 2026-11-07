@@ -1,67 +1,19 @@
-# Nether Say Nether Again — Quest
+# Nether Say Nether Again
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `arank_swords`
+smith item **10 × Netherite Sword**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Nether Say Nether Again |
-| Type | SMITH_ITEM |
-| Target | NETHERITE_SWORD |
-| Amount | 10 |
-| Quest-Line | arank |
-| Line-Order | 8 |
-| Permission-Tier | B |
-| Repeatable | No |
+This is step **8** of the [Arank questline](Questline-arank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; SMITHING: 5000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Smithing XP:** 5,000
 
-[Return to questline](Questline-arank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-arank_swords:
-  Display-Name: '&d&lNether Say Nether Again'
-  Type: SMITH_ITEM
-  Target: NETHERITE_SWORD
-  Amount: 10
-  Quest-Line: arank
-  Line-Order: 8
-  Permission-Tier: B
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SMITHING: 5000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

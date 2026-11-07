@@ -1,67 +1,19 @@
-# Storage? What's That? — Quest
+# Storage? What's That?
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_chests`
+Craft **1000 × Chest**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Storage? What's That? |
-| Type | CRAFT_ITEM |
-| Target | CHEST |
-| Amount | 1000 |
-| Quest-Line | brank |
-| Line-Order | 9 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **9** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; CRAFTING: 2500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Crafting XP:** 2,500
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_chests:
-  Display-Name: '&9&lStorage? What''s That?'
-  Type: CRAFT_ITEM
-  Target: CHEST
-  Amount: 1000
-  Quest-Line: brank
-  Line-Order: 9
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 2500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,54 +1,20 @@
-# B-Rank • Delving Mandates — Questline
+# B-Rank • Delving Mandates
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Mining, excavation and corruption-core contracts. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `b_rank_delving`
+## Quest walkthrough
 
-- Mining, excavation and corruption-core contracts.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [B-Rank: Diamond War Chest](Quest-b-delve-1) | Mine 96 × Diamond Ore. |
+| 2 | [B-Rank: Ancient Fragments](Quest-b-delve-2) | Mine 32 × Ancient Debris. |
+| 3 | [B-Rank: Soul Valley Works](Quest-b-delve-3) | Dig 1024 × Soul Sand. |
+| 4 | [B-Rank: Level 5 Core Purge](Quest-b-delve-4) | corruption core 1 × Level 5. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank • Delving Mandates |
-| Icon | DIAMOND_PICKAXE |
-| Slot | 11 |
-| Sequential | Yes |
-| Permission-Tier | B |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [B-Rank: Diamond War Chest](Quest-b-delve-1) | MINE_BLOCK | DIAMOND_ORE | 96 |
-| 2 | [B-Rank: Ancient Fragments](Quest-b-delve-2) | MINE_BLOCK | ANCIENT_DEBRIS | 32 |
-| 3 | [B-Rank: Soul Valley Works](Quest-b-delve-3) | DIG_BLOCK | SOUL_SAND | 1024 |
-| 4 | [B-Rank: Level 5 Core Purge](Quest-b-delve-4) | CORRUPTION_CORE | LEVEL_5 | 1 |
-
-## Exact questline configuration
-
-```yaml
-b_rank_delving:
-  Display-Name: '&9B-Rank • Delving Mandates'
-  Description:
-  - '&7Mining, excavation and corruption-core contracts.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: DIAMOND_PICKAXE
-  Slot: 11
-  Sequential: true
-  Permission-Tier: B
-  Quests:
-  - b_delve_1
-  - b_delve_2
-  - b_delve_3
-  - b_delve_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

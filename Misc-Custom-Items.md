@@ -1,9 +1,5 @@
 # All 28 Miscellaneous Custom Items
 
-*[Items](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ItemHandlers/MiscItems.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 The supplied `MiscItems.java` factory returns **28 unique item variants**, including tiered charms. Each page gives the item ID, vanilla base, actual trigger/effect, and its numeric chance/range where available.
 
 | Item | Vanilla base | Function |
@@ -43,4 +39,4 @@ Some effects apply through direct event listeners rather than passive equipment 
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

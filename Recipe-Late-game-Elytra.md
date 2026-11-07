@@ -8,7 +8,7 @@
 [E] [D] [E]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -22,7 +22,5 @@
 ## Notes
 
 End-game rarity-eligible Elytra
-
-**Implementation:** `src/ItemHandlers/ChainmailRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

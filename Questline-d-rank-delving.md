@@ -1,54 +1,20 @@
-# D-Rank • Delving Mandates — Questline
+# D-Rank • Delving Mandates
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Mining, excavation and corruption-core contracts. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `d_rank_delving`
+## Quest walkthrough
 
-- Mining, excavation and corruption-core contracts.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [D-Rank: Ironbound Reserve](Quest-d-delve-1) | Mine 128 × Iron Ore. |
+| 2 | [D-Rank: Goldvein Contract](Quest-d-delve-2) | Mine 64 × Gold Ore. |
+| 3 | [D-Rank: Frontier Excavation](Quest-d-delve-3) | Dig 512 eligible targets or actions. |
+| 4 | [D-Rank: Level 2 Core Purge](Quest-d-delve-4) | corruption core 1 × Level 2. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank • Delving Mandates |
-| Icon | DIAMOND_PICKAXE |
-| Slot | 29 |
-| Sequential | Yes |
-| Permission-Tier | D |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [D-Rank: Ironbound Reserve](Quest-d-delve-1) | MINE_BLOCK | IRON_ORE | 128 |
-| 2 | [D-Rank: Goldvein Contract](Quest-d-delve-2) | MINE_BLOCK | GOLD_ORE | 64 |
-| 3 | [D-Rank: Frontier Excavation](Quest-d-delve-3) | DIG_BLOCK | ANY | 512 |
-| 4 | [D-Rank: Level 2 Core Purge](Quest-d-delve-4) | CORRUPTION_CORE | LEVEL_2 | 1 |
-
-## Exact questline configuration
-
-```yaml
-d_rank_delving:
-  Display-Name: '&fD-Rank • Delving Mandates'
-  Description:
-  - '&7Mining, excavation and corruption-core contracts.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: DIAMOND_PICKAXE
-  Slot: 29
-  Sequential: true
-  Permission-Tier: D
-  Quests:
-  - d_delve_1
-  - d_delve_2
-  - d_delve_3
-  - d_delve_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

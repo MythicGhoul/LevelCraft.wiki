@@ -1,75 +1,20 @@
-# S-Rank: Void Extermination — Quest
+# S-Rank: Void Extermination
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_hunt_2`
+Defeat **350 Enderman** mobs.
 
-## Objective
-
-- Defeat 350 Enderman.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Void Extermination |
-| Icon | ENDER_EYE |
-| Type | KILL_MOB |
-| Target | ENDERMAN |
-| Amount | 350 |
-| Quest-Line | s_rank_hunts |
-| Line-Order | 2 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [S Rank Hunts questline](Questline-s-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 10400 |
-| Skill-XP | Enabled: True; COMBAT: 12000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 10,400
+- **Combat XP:** 12,000
 
-[Return to questline](Questline-s-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_hunt_2:
-  Display-Name: '&4&lS-Rank: Void Extermination'
-  Description:
-  - '&7Defeat &e350 Enderman&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENDER_EYE
-  Type: KILL_MOB
-  Target: ENDERMAN
-  Amount: 350
-  Quest-Line: s_rank_hunts
-  Line-Order: 2
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 10400
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 12000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

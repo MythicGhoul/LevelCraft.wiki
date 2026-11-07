@@ -1,9 +1,5 @@
 # Dynmap, BlueMap, Discord and Web Integrations
 
-*[Integrations](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `MapIntergration/* / DiscordHooks/*` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## Live maps
 
 The plugin can create overlays and points of interest for corruption cores, clan claims, NPC market locations, shrines and boss arenas. Dynmap and BlueMap are **optional**; no map plugin is needed for LevelCraft progression.
@@ -36,10 +32,8 @@ Dynmap markers are managed by the relevant `*DynmapHook` classes and `LevelCraft
 
 Hooks can announce level milestones, corruption outbreaks, Blood Moons and fishing competitions using configured Discord webhooks or DiscordSRV integrations. The uploaded `discord.yml` is blank: there are no configured webhook URLs in the archive to publish. You must supply your own webhook settings where expected.
 
-**Source:** `DiscordHooks/*.java`, `MapIntergration/*.java`.
-
 [Corruption](Corruption) · [Shrines](Shrines-and-Ruins)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

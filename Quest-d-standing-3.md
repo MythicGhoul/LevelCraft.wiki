@@ -1,75 +1,20 @@
-# D-Rank: Storm Discipline — Quest
+# D-Rank: Storm Discipline
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_standing_3`
+Cast **30 × Lightning**.
 
-## Objective
-
-- Cast 30 Lightning spells.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Storm Discipline |
-| Icon | ENCHANTED_BOOK |
-| Type | CAST_SPELL |
-| Target | LIGHTNING |
-| Amount | 30 |
-| Quest-Line | d_rank_standing |
-| Line-Order | 3 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [D Rank Standing questline](Questline-d-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1600 |
-| Skill-XP | Enabled: True; SORCERY: 1980 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,600
+- **Sorcery XP:** 1,980
 
-[Return to questline](Questline-d-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_standing_3:
-  Display-Name: '&fD-Rank: Storm Discipline'
-  Description:
-  - '&7Cast &e30 Lightning spells&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: ENCHANTED_BOOK
-  Type: CAST_SPELL
-  Target: LIGHTNING
-  Amount: 30
-  Quest-Line: d_rank_standing
-  Line-Order: 3
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1600
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SORCERY: 1980
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

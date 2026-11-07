@@ -1,67 +1,19 @@
-# Initiate Farmer — Quest
+# Initiate Farmer
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `initiatefarm`
+Harvest **75 × Wheat**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Initiate Farmer |
-| Type | HARVEST_CROP |
-| Target | WHEAT |
-| Amount | 75 |
-| Quest-Line | greenthumb |
-| Line-Order | 3 |
-| Permission-Tier | F |
-| Repeatable | No |
+This is step **3** of the [Greenthumb questline](Questline-greenthumb).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; FARMING: 350 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Farming XP:** 350
 
-[Return to questline](Questline-greenthumb)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-initiatefarm:
-  Display-Name: '&aInitiate Farmer'
-  Type: HARVEST_CROP
-  Target: WHEAT
-  Amount: 75
-  Quest-Line: greenthumb
-  Line-Order: 3
-  Permission-Tier: F
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 350
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,67 +1,19 @@
-# Withering Heights — Quest
+# Withering Heights
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_wither_skeletons`
+Defeat **500 Wither Skeleton** mobs.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | Withering Heights |
-| Type | KILL_MOB |
-| Target | WITHER_SKELETON |
-| Amount | 500 |
-| Quest-Line | srank |
-| Line-Order | 2 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **2** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 5500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Combat XP:** 5,500
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_wither_skeletons:
-  Display-Name: '&6&lWithering Heights'
-  Type: KILL_MOB
-  Target: WITHER_SKELETON
-  Amount: 500
-  Quest-Line: srank
-  Line-Order: 2
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 5500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

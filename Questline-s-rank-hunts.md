@@ -1,54 +1,20 @@
-# S-Rank • Guild Hunt Contracts — Questline
+# S-Rank • Guild Hunt Contracts
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Combat assignments against increasingly dangerous creatures. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `s_rank_hunts`
+## Quest walkthrough
 
-- Combat assignments against increasingly dangerous creatures.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [S-Rank: Nether Legion](Quest-s-hunt-1) | Defeat 300 Wither Skeleton mobs. |
+| 2 | [S-Rank: Void Extermination](Quest-s-hunt-2) | Defeat 350 Enderman mobs. |
+| 3 | [S-Rank: Silence the Deep](Quest-s-hunt-3) | Defeat 6 Warden mobs. |
+| 4 | [S-Rank: Wither Extinction](Quest-s-hunt-4) | Defeat 4 Wither mobs. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank • Guild Hunt Contracts |
-| Icon | NETHERITE_SWORD |
-| Slot | 28 |
-| Sequential | Yes |
-| Permission-Tier | S |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [S-Rank: Nether Legion](Quest-s-hunt-1) | KILL_MOB | WITHER_SKELETON | 300 |
-| 2 | [S-Rank: Void Extermination](Quest-s-hunt-2) | KILL_MOB | ENDERMAN | 350 |
-| 3 | [S-Rank: Silence the Deep](Quest-s-hunt-3) | KILL_MOB | WARDEN | 6 |
-| 4 | [S-Rank: Wither Extinction](Quest-s-hunt-4) | KILL_MOB | WITHER | 4 |
-
-## Exact questline configuration
-
-```yaml
-s_rank_hunts:
-  Display-Name: '&4&lS-Rank • Guild Hunt Contracts'
-  Description:
-  - '&7Combat assignments against increasingly dangerous creatures.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: NETHERITE_SWORD
-  Slot: 28
-  Sequential: true
-  Permission-Tier: S
-  Quests:
-  - s_hunt_1
-  - s_hunt_2
-  - s_hunt_3
-  - s_hunt_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

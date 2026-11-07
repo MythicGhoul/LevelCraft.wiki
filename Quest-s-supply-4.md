@@ -1,75 +1,20 @@
-# S-Rank: Beacon Constellation — Quest
+# S-Rank: Beacon Constellation
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_supply_4`
+Craft **8 × Beacon**.
 
-## Objective
-
-- Complete the Guild order for 8 Beacon.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Beacon Constellation |
-| Icon | BEACON |
-| Type | CRAFT_ITEM |
-| Target | BEACON |
-| Amount | 8 |
-| Quest-Line | s_rank_supply |
-| Line-Order | 4 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [S Rank Supply questline](Questline-s-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 14400 |
-| Skill-XP | Enabled: True; SMITHING: 18000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 14,400
+- **Smithing XP:** 18,000
 
-[Return to questline](Questline-s-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_supply_4:
-  Display-Name: '&4&lS-Rank: Beacon Constellation'
-  Description:
-  - '&7Complete the Guild order for &e8 Beacon&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: BEACON
-  Type: CRAFT_ITEM
-  Target: BEACON
-  Amount: 8
-  Quest-Line: s_rank_supply
-  Line-Order: 4
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 14400
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        SMITHING: 18000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,75 +1,20 @@
-# B-Rank: Soul Valley Works — Quest
+# B-Rank: Soul Valley Works
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_delve_3`
+Dig **1024 × Soul Sand**.
 
-## Objective
-
-- Excavate 1024 approved blocks.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Soul Valley Works |
-| Icon | SOUL_SAND |
-| Type | DIG_BLOCK |
-| Target | SOUL_SAND |
-| Amount | 1024 |
-| Quest-Line | b_rank_delving |
-| Line-Order | 3 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [B Rank Delving questline](Questline-b-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 4200 |
-| Skill-XP | Enabled: True; EXCAVATION: 5250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 4,200
+- **Excavation XP:** 5,250
 
-[Return to questline](Questline-b-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_delve_3:
-  Display-Name: '&9B-Rank: Soul Valley Works'
-  Description:
-  - '&7Excavate &e1024 approved blocks&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: SOUL_SAND
-  Type: DIG_BLOCK
-  Target: SOUL_SAND
-  Amount: 1024
-  Quest-Line: b_rank_delving
-  Line-Order: 3
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 4200
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 5250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

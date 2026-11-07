@@ -1,67 +1,19 @@
-# This Is A Rocky Start — Quest
+# This Is A Rocky Start
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `crank_gravel`
+Dig **500 × Gravel**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | This Is A Rocky Start |
-| Type | DIG_BLOCK |
-| Target | GRAVEL |
-| Amount | 500 |
-| Quest-Line | crank |
-| Line-Order | 1 |
-| Permission-Tier | D |
-| Repeatable | No |
+This is step **1** of the [Crank questline](Questline-crank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; EXCAVATION: 1250 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Excavation XP:** 1,250
 
-[Return to questline](Questline-crank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-crank_gravel:
-  Display-Name: '&b&lThis Is A Rocky Start'
-  Type: DIG_BLOCK
-  Target: GRAVEL
-  Amount: 500
-  Quest-Line: crank
-  Line-Order: 1
-  Permission-Tier: D
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 1250
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

@@ -1,58 +1,30 @@
-# Scholar Path
+# Scholar — Path Guide
 
-*[Paths](Home) · [All articles](All-Pages)*
+A seeker of knowledge and ancient power. Scholars master magic, XP, and discovery.
 
-> **Source of truth:** `RankConfig.yml / RankPassiveBonusListener.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+**Primary skill:** Sorcery · **Secondary skill:** Exploration
 
-**Internal ID:** `Scholar` · **Shown name:** Scholar · **GUI slot:** 16 · **Icon:** `ENCHANTED_BOOK`
+## Bonuses and passive abilities
 
-## Class design
+- **+10% vanilla experience gains** per Power Tier.
+- **10% chance** to display an experience-related notification where supported.
 
-- A seeker of knowledge and ancient power.
-- Scholars master magic, XP, and discovery.
-- 
-- Primary Skill: Sorcery
-- Secondary Skill: Exploration
-- 
-- Bonuses:
-- • Bonus vanilla XP from kills
-- • Future mana cost reduction
-- • Future magical loot bonuses
+Passive bonuses scale with your [Path Power Tier](Path-Power-Tiers). These are the **per-tier bonuses**, not guaranteed maximum values at the start of the game.
 
-## Primary and secondary skills
+## Titles you can earn
 
-| Attribute | Value |
+| Total level | Path title |
 | --- | --- |
-| Primary | SORCERY |
-| Secondary | EXPLORATION |
-| Passive set | SCHOLAR |
-| Enabled | Yes |
+| 0 | **Novice** |
+| 50 | **Researcher** |
+| 100 | **Scribe** |
+| 200 | **High Scholar** |
+| 300 | **Lorekeeper** |
+| 400 | **Arch Sage** |
+| 500 | **Grand Oracle** |
 
-## All title milestones (by Total Level)
+## Is this path right for you?
 
-| Required Total Level | Title |
-| --- | --- |
-| 0 | Novice |
-| 50 | Researcher |
-| 100 | Scribe |
-| 200 | High Scholar |
-| 300 | Lorekeeper |
-| 400 | Arch Sage |
-| 500 | Grand Oracle |
+Choose Scholar if you want to benefit from experience-focused progression while pursuing Sorcery.
 
-## Exact configured passives
-
-| Passive key | Default value |
-| --- | --- |
-| Vanilla-XP-Bonus-Per-Tier | 0.1 |
-| XP-Message-Chance | 10.0 |
-
-## How passives scale
-
-Passive strengths are multiplied by the player's **Power Tier**, which is derived from Total Level. See [Power Tiers](Path-Power-Tiers). Some chance rolls are percentages; others are probabilities per movement/travel event as implemented in `RankPassiveBonusListener`.
-
-[All paths](Paths-Overview) · [Power tier table](Path-Power-Tiers)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Compare all paths](Paths-Overview) · [Path power tiers](Path-Power-Tiers) · [Races](Races-Overview)

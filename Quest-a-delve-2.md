@@ -1,75 +1,20 @@
-# A-Rank: Emerald Sovereignty — Quest
+# A-Rank: Emerald Sovereignty
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `a_delve_2`
+Mine **64 × Emerald Ore**.
 
-## Objective
-
-- Mine 64 Emerald Ore.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank: Emerald Sovereignty |
-| Icon | EMERALD_BLOCK |
-| Type | MINE_BLOCK |
-| Target | EMERALD_ORE |
-| Amount | 64 |
-| Quest-Line | a_rank_delving |
-| Line-Order | 2 |
-| Permission-Tier | A |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [A Rank Delving questline](Questline-a-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 6700 |
-| Skill-XP | Enabled: True; MINING: 8400 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 6,700
+- **Mining XP:** 8,400
 
-[Return to questline](Questline-a-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-a_delve_2:
-  Display-Name: '&cA-Rank: Emerald Sovereignty'
-  Description:
-  - '&7Mine &e64 Emerald Ore&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: EMERALD_BLOCK
-  Type: MINE_BLOCK
-  Target: EMERALD_ORE
-  Amount: 64
-  Quest-Line: a_rank_delving
-  Line-Order: 2
-  Permission-Tier: A
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 6700
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        MINING: 8400
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

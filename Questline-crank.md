@@ -1,70 +1,27 @@
-# Rank Exam > C — Questline
+# Rank Exam > C
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank questline** · **11 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Complete the C-Rank excavation and exploration examination. Requires D-Rank access.
 
-**Questline ID:** `crank`
+## Quest walkthrough
 
-- Complete the C-Rank excavation and exploration examination.
-- Requires D-Rank access.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [This Is A Rocky Start](Quest-crank-gravel) | Dig 500 × Gravel. |
+| 2 | [At Least I'm Not So Soulless Now](Quest-crank-soul-sand) | Dig 750 × Soul Sand. |
+| 3 | [Of Course It Is Called Touch Grass](Quest-crank-grass) | Dig 1000 × Grass Block. |
+| 4 | [Time To Get Dirty ;)](Quest-crank-dirt) | Dig 1500 × Dirt. |
+| 5 | [Don't Fall In](Quest-crank-chests) | statistic 1500 × Chest Opened. |
+| 6 | [It Needs Some WD40 Now](Quest-crank-doors) | statistic 2000 × Doors Opened. |
+| 7 | [On The Road Again](Quest-crank-travel) | Travel 5000 blocks on foot. |
+| 8 | [It's Too Early For Them There Horns!](Quest-crank-raids) | statistic 10 × Raid Win. |
+| 9 | [Guild Examination Fee](Quest-crank-money) | pay money 75000 eligible targets or actions. |
+| 10 | [A Vote For C-Rank](Quest-crank-votes) | Vote 40 eligible targets or actions. |
+| 11 | [C Is For Crap, I'm Screwed!](Quest-crank-boss) | kill boss 1 × C Rank Promo. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | Rank Exam > C |
-| Icon | GOLD_INGOT |
-| Slot | -1 |
-| Sequential | Yes |
-| Permission-Tier | D |
-| Rank-Promotion | Yes |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [This Is A Rocky Start](Quest-crank-gravel) | DIG_BLOCK | GRAVEL | 500 |
-| 2 | [At Least I'm Not So Soulless Now](Quest-crank-soul-sand) | DIG_BLOCK | SOUL_SAND | 750 |
-| 3 | [Of Course It Is Called Touch Grass](Quest-crank-grass) | DIG_BLOCK | GRASS_BLOCK | 1000 |
-| 4 | [Time To Get Dirty ;)](Quest-crank-dirt) | DIG_BLOCK | DIRT | 1500 |
-| 5 | [Don't Fall In](Quest-crank-chests) | STATISTIC | CHEST_OPENED | 1500 |
-| 6 | [It Needs Some WD40 Now](Quest-crank-doors) | STATISTIC | DOORS_OPENED | 2000 |
-| 7 | [On The Road Again](Quest-crank-travel) | WALK_DISTANCE | ANY | 5000 |
-| 8 | [It's Too Early For Them There Horns!](Quest-crank-raids) | STATISTIC | RAID_WIN | 10 |
-| 9 | [Guild Examination Fee](Quest-crank-money) | PAY_MONEY | ANY | 75000 |
-| 10 | [A Vote For C-Rank](Quest-crank-votes) | VOTE | ANY | 40 |
-| 11 | [C Is For Crap, I'm Screwed!](Quest-crank-boss) | KILL_BOSS | C_RANK_PROMO | 1 |
-
-## Exact questline configuration
-
-```yaml
-crank:
-  Display-Name: '&6Rank Exam > &bC'
-  Description:
-  - '&7Complete the C-Rank excavation and exploration examination.'
-  - '&7Requires D-Rank access.'
-  Icon: GOLD_INGOT
-  Slot: -1
-  Sequential: true
-  Permission-Tier: D
-  Rank-Promotion: true
-  Quests:
-  - crank_gravel
-  - crank_soul_sand
-  - crank_grass
-  - crank_dirt
-  - crank_chests
-  - crank_doors
-  - crank_travel
-  - crank_raids
-  - crank_money
-  - crank_votes
-  - crank_boss
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

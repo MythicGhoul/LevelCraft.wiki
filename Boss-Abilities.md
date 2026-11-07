@@ -1,9 +1,5 @@
 # Boss Ability Library
 
-*[Bosses](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `BossData/*Ability.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Bosses have individually configurable attacks with radius, damage, duration, chance and cooldown fields, controlled by separate `BossAbility` implementations. These classes are present in the supplied Java source:
 
 | Ability | Java class |
@@ -40,4 +36,4 @@ Each [boss article](Bosses-Overview) shows the boss-specific configured ability 
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

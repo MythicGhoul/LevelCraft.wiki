@@ -1,75 +1,20 @@
-# S-Rank: Worldshaper Contract — Quest
+# S-Rank: Worldshaper Contract
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_delve_3`
+**Dig 4096** eligible targets or actions.
 
-## Objective
-
-- Excavate 4096 approved blocks.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Worldshaper Contract |
-| Icon | NETHERITE_SHOVEL |
-| Type | DIG_BLOCK |
-| Target | ANY |
-| Amount | 4096 |
-| Quest-Line | s_rank_delving |
-| Line-Order | 3 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [S Rank Delving questline](Questline-s-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 12000 |
-| Skill-XP | Enabled: True; EXCAVATION: 15000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 12,000
+- **Excavation XP:** 15,000
 
-[Return to questline](Questline-s-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_delve_3:
-  Display-Name: '&4&lS-Rank: Worldshaper Contract'
-  Description:
-  - '&7Excavate &e4096 approved blocks&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: NETHERITE_SHOVEL
-  Type: DIG_BLOCK
-  Target: ANY
-  Amount: 4096
-  Quest-Line: s_rank_delving
-  Line-Order: 3
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 12000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXCAVATION: 15000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

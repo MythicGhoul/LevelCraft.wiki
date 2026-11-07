@@ -1,54 +1,20 @@
-# S-Rank • Guild Merit — Questline
+# S-Rank • Guild Merit
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Votes, Vault contributions, magic mastery and a world-boss contract. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `s_rank_standing`
+## Quest walkthrough
 
-- Votes, Vault contributions, magic mastery and a world-boss contract.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [S-Rank: Voice of the Guild](Quest-s-standing-1) | Vote 100 eligible targets or actions. |
+| 2 | [S-Rank: Guild Contribution](Quest-s-standing-2) | pay money 400000 eligible targets or actions. |
+| 3 | [S-Rank: Absolute Frost Mastery](Quest-s-standing-3) | Cast 80 × Greater Ice. |
+| 4 | [S-Rank: Demon King Contract](Quest-s-standing-4) | kill boss 1 × Demon King. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank • Guild Merit |
-| Icon | EMERALD |
-| Slot | 32 |
-| Sequential | Yes |
-| Permission-Tier | S |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [S-Rank: Voice of the Guild](Quest-s-standing-1) | VOTE | ANY | 100 |
-| 2 | [S-Rank: Guild Contribution](Quest-s-standing-2) | PAY_MONEY | ANY | 400000 |
-| 3 | [S-Rank: Absolute Frost Mastery](Quest-s-standing-3) | CAST_SPELL | GREATER_ICE | 80 |
-| 4 | [S-Rank: Demon King Contract](Quest-s-standing-4) | KILL_BOSS | DEMON_KING | 1 |
-
-## Exact questline configuration
-
-```yaml
-s_rank_standing:
-  Display-Name: '&4&lS-Rank • Guild Merit'
-  Description:
-  - '&7Votes, Vault contributions, magic mastery and a world-boss contract.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: EMERALD
-  Slot: 32
-  Sequential: true
-  Permission-Tier: S
-  Quests:
-  - s_standing_1
-  - s_standing_2
-  - s_standing_3
-  - s_standing_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

@@ -7,7 +7,7 @@
 [C] [ ] [C]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -16,7 +16,5 @@
 ## Notes
 
 Crafted equipment eligible for rarity
-
-**Implementation:** `src/ItemHandlers/ChainmailRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

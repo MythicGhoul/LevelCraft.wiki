@@ -1,75 +1,20 @@
-# S Is For Send Help! — Quest
+# S Is For Send Help!
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_boss`
+kill boss **1 × S Rank Promo**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S Is For Send Help! |
-| Type | KILL_BOSS |
-| Target | S_RANK_PROMO |
-| Amount | 1 |
-| Quest-Line | srank |
-| Line-Order | 12 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **12** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 10000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: True; msg %player% Congratulations on finishing the final exam! You are now S-Rank, manuadd %player% s-rank, crate key givem %player% artifact 5, bcast Congratulations %player%, for reaching the legendary S-Rank!, manudelp %player% essentials.warps.Boss-S-Rank, manload |
+- **Combat XP:** 10,000
+- **Additional server-awarded rewards** may be granted on completion (varies by server integrations).
 
-**Note:** command rewards depend on installed external plugins or command syntax; this Wiki reproduces their configured form and does not guarantee the external command exists.
+## Completing the quest
 
-[Return to questline](Questline-srank)
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-## Full configuration record
-
-```yaml
-srank_boss:
-  Display-Name: '&6&lS Is For Send Help!'
-  Type: KILL_BOSS
-  Target: S_RANK_PROMO
-  Amount: 1
-  Quest-Line: srank
-  Line-Order: 12
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 10000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: true
-      Rewards:
-      - msg %player% Congratulations on finishing the final exam! You are now &6S-Rank
-      - manuadd %player% s-rank
-      - crate key givem %player% artifact 5
-      - bcast Congratulations %player%, for reaching the legendary S-Rank!
-      - manudelp %player% essentials.warps.Boss-S-Rank
-      - manload
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

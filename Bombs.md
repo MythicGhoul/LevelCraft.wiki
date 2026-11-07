@@ -1,10 +1,6 @@
 # All Six Throwable Bombs
 
-*[Items](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ItemHandlers/BombsManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-Bombs are explicitly **non-terrain-damaging** LevelCraft consumable explosives with PDC tiers. Drop the fire-charge item to throw and arm a three-second fuse.
+Bombs are explicitly **non-terrain-damaging** LevelCraft consumable explosives with item data tiers. Drop the fire-charge item to throw and arm a three-second fuse.
 
 | Bomb | Tier | Mob damage | Player damage | Radius | Knockback | Fire |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -21,4 +17,4 @@ Bombs are explicitly **non-terrain-damaging** LevelCraft consumable explosives w
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

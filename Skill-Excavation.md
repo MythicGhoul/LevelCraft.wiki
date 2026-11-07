@@ -1,18 +1,14 @@
 # Excavation Skill Guide
 
-*[Skills](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/PlayerSkills/Excavation.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 ## What earns Excavation XP
 
 Dig naturally generated sand, dirt, gravel and other configured materials in Survival with eligible tools.
 
 **Universal progression:** level starts at 1 and caps at 50. XP for the next level is `round(50 × current_level^1.5)`. Effective XP may also include socket, prestige, racial and global-event boosts. Block-resource skill XP is restricted near the world spawn as documented in [Progression](Progression-and-XP).
 
-## Milestone announcements
+## Milestone titles
 
-The source records milestones at **10, 25, 40 and 50** (these are distinct from perk-toggle unlocks):
+You receive named milestones at **10, 25, 40 and 50**. These are separate from some earlier ability unlocks:
 
 | Level | Milestone title |
 | --- | --- |
@@ -21,7 +17,7 @@ The source records milestones at **10, 25, 40 and 50** (these are distinct from 
 | 40 | Buried Secrets |
 | 50 | Ancient Excavator |
 
-## All unlockable abilities
+## Abilities you unlock
 
 | Level | Ability | Exact behavior / chance |
 | --- | --- | --- |
@@ -33,9 +29,9 @@ The source records milestones at **10, 25, 40 and 50** (these are distinct from 
 | 40 | Buried Finds | 15% chance for bonus gunpowder/clay/bones/coal. |
 | 50 | Ancient Relics | 5% chance to roll ancient loot, including nuggets. |
 
-**Toggling perks:** most abilities at 5/10/15/20/25/40/50 use per-player toggles (`SkillToggleManager`); missing saved toggle entries default to enabled. Several Crafting and Smithing early unlocks use direct level checks rather than the shared toggle manager, so not every perk obeys the same toggle behavior.
+**Perk controls:** Most level 5/10/15/20/25/40/50 abilities can be toggled by the player where supported. Some crafting and smithing perks activate automatically.
 
-## XP source defaults: `Excavation.Blocks`
+## XP from Excavation.Blocks
 
 | Source | Configured XP or setting |
 | --- | --- |
@@ -52,14 +48,6 @@ The source records milestones at **10, 25, 40 and 50** (these are distinct from 
 | SUSPICIOUS_SAND | 15,25 |
 | SUSPICIOUS_GRAVEL | 15,25 |
 
-**Levels checked by the current skill source:** 5, 10, 15, 20, 25, 40, 50. This code-level list helps spot named milestones that do not map 1:1 to abilities.
-
-## Implementation and related pages
-
-Implementation files: `src/PlayerSkills/Excavation.java`. The Java source is not included in this documentation repository. The cross-skill framework uses `src/ExpSystem/SkillXPManager.java`, `MilestoneManager.java`, `SkillToggleManager.java`.
-
-[Skills overview](Skills-Overview) · [Leveling and XP](Progression-and-XP)
-
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

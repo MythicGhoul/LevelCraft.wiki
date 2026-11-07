@@ -1,75 +1,20 @@
-# A Is For Absolutely Not! — Quest
+# A Is For Absolutely Not!
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `arank_boss`
+kill boss **1 × A Rank Promo**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A Is For Absolutely Not! |
-| Type | KILL_BOSS |
-| Target | A_RANK_PROMO |
-| Amount | 1 |
-| Quest-Line | arank |
-| Line-Order | 11 |
-| Permission-Tier | B |
-| Repeatable | No |
+This is step **11** of the [Arank questline](Questline-arank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 7500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: True; msg %player% Congratulations on finishing your exam! You are now A-Rank, manuadd %player% a-rank, crate key givem %player% artifact 4, bcast Congratulations %player%, for reaching A-Rank., manudelp %player% essentials.warps.Boss-A-Rank, manload |
+- **Combat XP:** 7,500
+- **Additional server-awarded rewards** may be granted on completion (varies by server integrations).
 
-**Note:** command rewards depend on installed external plugins or command syntax; this Wiki reproduces their configured form and does not guarantee the external command exists.
+## Completing the quest
 
-[Return to questline](Questline-arank)
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-## Full configuration record
-
-```yaml
-arank_boss:
-  Display-Name: '&d&lA Is For Absolutely Not!'
-  Type: KILL_BOSS
-  Target: A_RANK_PROMO
-  Amount: 1
-  Quest-Line: arank
-  Line-Order: 11
-  Permission-Tier: B
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 7500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: true
-      Rewards:
-      - msg %player% Congratulations on finishing your exam! You are now &dA-Rank
-      - manuadd %player% a-rank
-      - crate key givem %player% artifact 4
-      - bcast Congratulations %player%, for reaching A-Rank.
-      - manudelp %player% essentials.warps.Boss-A-Rank
-      - manload
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

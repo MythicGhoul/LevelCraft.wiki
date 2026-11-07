@@ -1,34 +1,25 @@
-# Paths and Passive Specialisations
+# 🧭 Choose Your Path
 
-*[Paths](Home) · [All articles](All-Pages)*
+A **path** is your character's specialisation. It provides extra passive benefits, boosts a primary and secondary skill focus, and awards new titles as your total level rises. You choose a path during onboarding.
 
-> **Source of truth:** `RankConfig.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Playable paths
 
-The uploaded `RankConfig.yml` defines **5 selectable paths**. Paths use their own passive sets, primary and secondary skills, and level-based titles.
+| Path | Focus | Key strengths |
+| --- | --- | --- |
+| [⚔️ Warrior](Path-Warrior) | Combat & Smithing | Melee damage, damage reduction and lifesteal |
+| [🔨 Artisan](Path-Artisan) | Smithing & Farming | Extra crafting and smelting rewards |
+| [🏹 Ranger](Path-Ranger) | Hunting & Woodcutting | Stronger projectiles and animal drops |
+| [📚 Scholar](Path-Scholar) | Sorcery & Exploration | Magic-related bonuses and discoveries |
+| [🧭 Nomad](Path-Nomad) | Exploration & Excavation | Travel and gathering advantages |
 
-| Path | Primary skill | Secondary skill | Passive set |
-| --- | --- | --- | --- |
-| [Warrior](Path-Warrior) | COMBAT | SMITHING | WARRIOR |
-| [Artisan](Path-Artisan) | SMITHING | FARMING | ARTISAN |
-| [Ranger](Path-Ranger) | HUNTING | WOODCUTTING | RANGER |
-| [Scholar](Path-Scholar) | SORCERY | EXPLORATION | SCHOLAR |
-| [Nomad](Path-Nomad) | EXPLORATION | EXCAVATION | NOMAD |
+## How path bonuses increase
 
-## Changing paths
+As total level grows, so does your [Path Power Tier](Path-Power-Tiers). Your perks are calculated from that tier rather than being one fixed bonus forever. Each path article lists its exact bonuses and every title milestone.
 
-| Configuration setting | Default |
-| --- | --- |
-| Enabled | Yes |
-| Allow-Change | No |
-| Change-Cost | 5000 |
-| Use-Total-Level | Yes |
+## Can I change my path?
 
-## Source discrepancy to know about
+The supplied build does **not** allow ordinary path changes by default. Choose carefully when you begin your journey.
 
-The Java listener contains references to **THIEF** passive behavior, but the supplied `RankConfig.yml` lists only **Warrior, Artisan, Ranger, Scholar and Nomad**. There is **no configured selectable Mage, Craftsman, Explorer or Shadow path** under those names in this snapshot. The Wiki documents what exists in the uploaded files instead of presenting earlier planned choices as live features.
+> **Version note:** This build lists **five playable paths**. Earlier LevelCraft designs discussed six paths, but they are not all selectable in the source archive used for this Wiki.
 
-[Choosing a race](Races-Overview) · [Power Tiers](Path-Power-Tiers)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Races](Races-Overview) · [Power tiers](Path-Power-Tiers) · [First join](First-Join-and-Starter-Kit)

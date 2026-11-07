@@ -8,7 +8,7 @@
 [C] [C] [C]
 ```
 
-## Ingredient legend
+## Ingredients
 
 | Symbol | Required ingredient |
 | --- | --- |
@@ -17,7 +17,5 @@
 ## Notes
 
 Nine charcoal craft a Coal Block
-
-**Implementation:** `src/ItemHandlers/ChainmailRecipes.java`.
 
 [All custom recipes](Custom-Recipes) · [Wiki home](Home)

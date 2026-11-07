@@ -1,75 +1,20 @@
-# A-Rank: Infernal Cultivation — Quest
+# A-Rank: Infernal Cultivation
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `a_supply_2`
+Harvest **768 × Nether Wart**.
 
-## Objective
-
-- Complete the Guild order for 768 Nether Wart.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | A-Rank: Infernal Cultivation |
-| Icon | NETHER_WART |
-| Type | HARVEST_CROP |
-| Target | NETHER_WART |
-| Amount | 768 |
-| Quest-Line | a_rank_supply |
-| Line-Order | 2 |
-| Permission-Tier | A |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [A Rank Supply questline](Questline-a-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 6250 |
-| Skill-XP | Enabled: True; FARMING: 7800 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 6,250
+- **Farming XP:** 7,800
 
-[Return to questline](Questline-a-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-a_supply_2:
-  Display-Name: '&cA-Rank: Infernal Cultivation'
-  Description:
-  - '&7Complete the Guild order for &e768 Nether Wart&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: NETHER_WART
-  Type: HARVEST_CROP
-  Target: NETHER_WART
-  Amount: 768
-  Quest-Line: a_rank_supply
-  Line-Order: 2
-  Permission-Tier: A
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 6250
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 7800
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

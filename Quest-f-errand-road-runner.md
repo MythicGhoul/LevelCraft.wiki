@@ -1,75 +1,20 @@
-# F-Rank: Road Runner — Quest
+# F-Rank: Road Runner
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_road_runner`
+Travel **1000 blocks** on foot.
 
-## Objective
-
-- Travel 1,000 blocks while exploring the realm.
-- Patrol the roads and report anything unusual.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Road Runner |
-| Icon | LEATHER_BOOTS |
-| Type | WALK_DISTANCE |
-| Target | ANY |
-| Amount | 1000 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 12 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **12** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 50 |
-| Skill-XP | Enabled: True; EXPLORATION: 80 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 50
+- **Exploration XP:** 80
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_road_runner:
-  Display-Name: '&7F-Rank: Road Runner'
-  Description:
-  - '&7Travel &b1,000 blocks &7while exploring the realm.'
-  - '&8Patrol the roads and report anything unusual.'
-  Icon: LEATHER_BOOTS
-  Type: WALK_DISTANCE
-  Target: ANY
-  Amount: 1000
-  Quest-Line: f_rank_errands
-  Line-Order: 12
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 50
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXPLORATION: 80
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

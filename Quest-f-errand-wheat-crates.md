@@ -1,75 +1,20 @@
-# F-Rank: Wheat Crates — Quest
+# F-Rank: Wheat Crates
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_wheat_crates`
+Harvest **40 × Wheat**.
 
-## Objective
-
-- Harvest 40 wheat for the village stores.
-- Small harvests make a dependable living.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Wheat Crates |
-| Icon | WHEAT |
-| Type | HARVEST_CROP |
-| Target | WHEAT |
-| Amount | 40 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 8 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **8** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 60 |
-| Skill-XP | Enabled: True; FARMING: 100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 60
+- **Farming XP:** 100
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_wheat_crates:
-  Display-Name: '&7F-Rank: Wheat Crates'
-  Description:
-  - '&7Harvest &e40 wheat &7for the village stores.'
-  - '&8Small harvests make a dependable living.'
-  Icon: WHEAT
-  Type: HARVEST_CROP
-  Target: WHEAT
-  Amount: 40
-  Quest-Line: f_rank_errands
-  Line-Order: 8
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 60
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

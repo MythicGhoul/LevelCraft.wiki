@@ -1,75 +1,20 @@
-# S-Rank: Legendary Harvest — Quest
+# S-Rank: Legendary Harvest
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `s_supply_2`
+Harvest **1200 × Nether Wart**.
 
-## Objective
-
-- Complete the Guild order for 1200 Nether Wart.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank: Legendary Harvest |
-| Icon | NETHER_WART |
-| Type | HARVEST_CROP |
-| Target | NETHER_WART |
-| Amount | 1200 |
-| Quest-Line | s_rank_supply |
-| Line-Order | 2 |
-| Permission-Tier | S |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **2** of the [S Rank Supply questline](Questline-s-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 10400 |
-| Skill-XP | Enabled: True; FARMING: 13000 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 10,400
+- **Farming XP:** 13,000
 
-[Return to questline](Questline-s-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-s_supply_2:
-  Display-Name: '&4&lS-Rank: Legendary Harvest'
-  Description:
-  - '&7Complete the Guild order for &e1200 Nether Wart&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: NETHER_WART
-  Type: HARVEST_CROP
-  Target: NETHER_WART
-  Amount: 1200
-  Quest-Line: s_rank_supply
-  Line-Order: 2
-  Permission-Tier: S
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 10400
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        FARMING: 13000
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

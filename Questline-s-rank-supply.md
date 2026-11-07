@@ -1,54 +1,20 @@
-# S-Rank • Guild Provisioning — Questline
+# S-Rank • Guild Provisioning
 
-*[Quests](Home) · [All articles](All-Pages)*
+**S-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Logging, farming and crafting orders for the Guild. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `s_rank_supply`
+## Quest walkthrough
 
-- Logging, farming and crafting orders for the Guild.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [S-Rank: Worldtree Timber](Quest-s-supply-1) | Chop 1500 eligible targets or actions. |
+| 2 | [S-Rank: Legendary Harvest](Quest-s-supply-2) | Harvest 1200 × Nether Wart. |
+| 3 | [S-Rank: Heroic Provisions](Quest-s-supply-3) | Craft 64 × Golden Apple. |
+| 4 | [S-Rank: Beacon Constellation](Quest-s-supply-4) | Craft 8 × Beacon. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | S-Rank • Guild Provisioning |
-| Icon | GOLDEN_HOE |
-| Slot | 30 |
-| Sequential | Yes |
-| Permission-Tier | S |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [S-Rank: Worldtree Timber](Quest-s-supply-1) | CHOP_LOG | ANY | 1500 |
-| 2 | [S-Rank: Legendary Harvest](Quest-s-supply-2) | HARVEST_CROP | NETHER_WART | 1200 |
-| 3 | [S-Rank: Heroic Provisions](Quest-s-supply-3) | CRAFT_ITEM | GOLDEN_APPLE | 64 |
-| 4 | [S-Rank: Beacon Constellation](Quest-s-supply-4) | CRAFT_ITEM | BEACON | 8 |
-
-## Exact questline configuration
-
-```yaml
-s_rank_supply:
-  Display-Name: '&4&lS-Rank • Guild Provisioning'
-  Description:
-  - '&7Logging, farming and crafting orders for the Guild.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: GOLDEN_HOE
-  Slot: 30
-  Sequential: true
-  Permission-Tier: S
-  Quests:
-  - s_supply_1
-  - s_supply_2
-  - s_supply_3
-  - s_supply_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

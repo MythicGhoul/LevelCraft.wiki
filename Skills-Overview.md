@@ -1,9 +1,5 @@
 # Skills and Milestones — All Eleven
 
-*[Skills](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ExpSystem/SkillType.java / MilestoneManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Every player has **11 independent skills**, each starting at level 1 and capped at level 50. **All 11 at level 1 = Total Level 1**; all 11 at level 50 = **Total Level 550**.
 
 | Skill | Core XP activity | Perk levels |
@@ -26,4 +22,4 @@ Every player has **11 independent skills**, each starting at level 1 and capped 
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

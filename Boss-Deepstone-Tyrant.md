@@ -1,139 +1,24 @@
-# Deepstone Tyrant — Boss Guide
+# 👑 Deepstone Tyrant
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 550** boss based on a **Zombie**, armed with a **Diamond Pickaxe**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `Deepstone_Tyrant`
+- **Equipment:** Diamond Helmet, Iron Chestplate, Diamond Leggings, Iron Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 26 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | ZOMBIE |
-| Name | Deepstone Tyrant |
-| Level | 550 |
-| Weapon | DIAMOND_PICKAXE |
+- **Ground Slam:** 7.5% trigger chance, 17s cooldown, 19.0 damage, 6 radius (blocks), 1.6 knockback.
+- **Shield Pulse:** 3.5% trigger chance, 32s cooldown.
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | DIAMOND_HELMET |
-| Chestplate | IRON_CHESTPLATE |
-| Leggings | DIAMOND_LEGGINGS |
-| Boots | IRON_BOOTS |
+This boss **can appear naturally** under specific conditions in the supplied build. Eligible world(s): world. Eligible biomes: Dripstone Caves, Lush Caves, Deep Dark. Appearance is still chance-based.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 26 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.001 |
-| Replace-Mob | ZOMBIE |
-| Worlds | List of 1 items: world |
-| Biomes | List of 3 items: DRIPSTONE_CAVES, LUSH_CAVES, DEEP_DARK |
-| Min-Y | -64 |
-| Max-Y | 25 |
-| Min-Light | 0 |
-| Max-Light | 5 |
-| Require-Night | No |
-| Player-Radius | 40 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Ground-Slam
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.075 |
-| Cooldown-Seconds | 17 |
-| Radius | 6 |
-| Damage | 19.0 |
-| Knockback | 1.6 |
-
-### Shield-Pulse
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.035 |
-| Cooldown-Seconds | 32 |
-| Duration-Ticks | 100 |
-| Resistance-Amplifier | 0 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: eco give %player% 1600, give %player% diamond 1 |
-
-## Full shipped boss definition
-
-```yaml
-Deepstone_Tyrant:
-  Type: ZOMBIE
-  Name: '&8&lDeepstone Tyrant'
-  Level: 550
-  Weapon: DIAMOND_PICKAXE
-  Armor:
-    Helmet: DIAMOND_HELMET
-    Chestplate: IRON_CHESTPLATE
-    Leggings: DIAMOND_LEGGINGS
-    Boots: IRON_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 26
-  Natural-Spawn:
-    Enabled: true
-    Chance: 0.001
-    Replace-Mob: ZOMBIE
-    Worlds:
-    - world
-    Biomes:
-    - DRIPSTONE_CAVES
-    - LUSH_CAVES
-    - DEEP_DARK
-    Min-Y: -64
-    Max-Y: 25
-    Min-Light: 0
-    Max-Light: 5
-    Require-Night: false
-    Player-Radius: 40
-    Min-Players-Nearby: 1
-  Abilities:
-    Ground-Slam:
-      Enabled: true
-      Chance: 0.075
-      Cooldown-Seconds: 17
-      Radius: 6
-      Damage: 19.0
-      Knockback: 1.6
-    Shield-Pulse:
-      Enabled: true
-      Chance: 0.035
-      Cooldown-Seconds: 32
-      Duration-Ticks: 100
-      Resistance-Amplifier: 0
-  Rewards:
-    Commands:
-    - eco give %player% 1600
-    - give %player% diamond 1
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

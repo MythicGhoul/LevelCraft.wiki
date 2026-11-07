@@ -1,75 +1,20 @@
-# B-Rank: Diamond War Chest — Quest
+# B-Rank: Diamond War Chest
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_delve_1`
+Mine **96 × Diamond Ore**.
 
-## Objective
-
-- Mine 96 Diamond Ore.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Diamond War Chest |
-| Icon | DIAMOND_BLOCK |
-| Type | MINE_BLOCK |
-| Target | DIAMOND_ORE |
-| Amount | 96 |
-| Quest-Line | b_rank_delving |
-| Line-Order | 1 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [B Rank Delving questline](Questline-b-rank-delving).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 3200 |
-| Skill-XP | Enabled: True; MINING: 4025 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 3,200
+- **Mining XP:** 4,025
 
-[Return to questline](Questline-b-rank-delving)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_delve_1:
-  Display-Name: '&9B-Rank: Diamond War Chest'
-  Description:
-  - '&7Mine &e96 Diamond Ore&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: DIAMOND_BLOCK
-  Type: MINE_BLOCK
-  Target: DIAMOND_ORE
-  Amount: 96
-  Quest-Line: b_rank_delving
-  Line-Order: 1
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 3200
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        MINING: 4025
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

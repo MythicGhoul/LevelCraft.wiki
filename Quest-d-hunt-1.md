@@ -1,75 +1,20 @@
-# D-Rank: Desert Purge — Quest
+# D-Rank: Desert Purge
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_hunt_1`
+Defeat **80 Husk** mobs.
 
-## Objective
-
-- Defeat 80 Husk.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Desert Purge |
-| Icon | SAND |
-| Type | KILL_MOB |
-| Target | HUSK |
-| Amount | 80 |
-| Quest-Line | d_rank_hunts |
-| Line-Order | 1 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [D Rank Hunts questline](Questline-d-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 950 |
-| Skill-XP | Enabled: True; COMBAT: 1100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 950
+- **Combat XP:** 1,100
 
-[Return to questline](Questline-d-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_hunt_1:
-  Display-Name: '&fD-Rank: Desert Purge'
-  Description:
-  - '&7Defeat &e80 Husk&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: SAND
-  Type: KILL_MOB
-  Target: HUSK
-  Amount: 80
-  Quest-Line: d_rank_hunts
-  Line-Order: 1
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 950
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 1100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

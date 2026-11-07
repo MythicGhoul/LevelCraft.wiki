@@ -1,75 +1,20 @@
-# B-Rank: Elite Provisions — Quest
+# B-Rank: Elite Provisions
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_supply_3`
+Craft **16 × Golden Apple**.
 
-## Objective
-
-- Complete the Guild order for 16 Golden Apple.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Elite Provisions |
-| Icon | GOLDEN_APPLE |
-| Type | CRAFT_ITEM |
-| Target | GOLDEN_APPLE |
-| Amount | 16 |
-| Quest-Line | b_rank_supply |
-| Line-Order | 3 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **3** of the [B Rank Supply questline](Questline-b-rank-supply).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 4350 |
-| Skill-XP | Enabled: True; CRAFTING: 5425 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 4,350
+- **Crafting XP:** 5,425
 
-[Return to questline](Questline-b-rank-supply)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_supply_3:
-  Display-Name: '&9B-Rank: Elite Provisions'
-  Description:
-  - '&7Complete the Guild order for &e16 Golden Apple&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: GOLDEN_APPLE
-  Type: CRAFT_ITEM
-  Target: GOLDEN_APPLE
-  Amount: 16
-  Quest-Line: b_rank_supply
-  Line-Order: 3
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 4350
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        CRAFTING: 5425
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

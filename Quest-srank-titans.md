@@ -1,67 +1,19 @@
-# This Boss Again?! — Quest
+# This Boss Again?!
 
-*[Quests](Home) · [All articles](All-Pages)*
+**A-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `srank_titans`
+kill boss **5 × Infernal Titan**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | This Boss Again?! |
-| Type | KILL_BOSS |
-| Target | INFERNAL_TITAN |
-| Amount | 5 |
-| Quest-Line | srank |
-| Line-Order | 3 |
-| Permission-Tier | A |
-| Repeatable | No |
+This is step **3** of the [Srank questline](Questline-srank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; COMBAT: 6500 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Combat XP:** 6,500
 
-[Return to questline](Questline-srank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-srank_titans:
-  Display-Name: '&6&lThis Boss Again?!'
-  Type: KILL_BOSS
-  Target: INFERNAL_TITAN
-  Amount: 5
-  Quest-Line: srank
-  Line-Order: 3
-  Permission-Tier: A
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 6500
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

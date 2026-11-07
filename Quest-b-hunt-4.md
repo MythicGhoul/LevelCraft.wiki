@@ -1,75 +1,20 @@
-# B-Rank: Night-Sky Purge — Quest
+# B-Rank: Night-Sky Purge
 
-*[Quests](Home) · [All articles](All-Pages)*
+**B-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `b_hunt_4`
+Defeat **100 Phantom** mobs.
 
-## Objective
-
-- Defeat 100 Phantom.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | B-Rank: Night-Sky Purge |
-| Icon | PHANTOM_MEMBRANE |
-| Type | KILL_MOB |
-| Target | PHANTOM |
-| Amount | 100 |
-| Quest-Line | b_rank_hunts |
-| Line-Order | 4 |
-| Permission-Tier | B |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **4** of the [B Rank Hunts questline](Questline-b-rank-hunts).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 5050 |
-| Skill-XP | Enabled: True; COMBAT: 5600 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 5,050
+- **Combat XP:** 5,600
 
-[Return to questline](Questline-b-rank-hunts)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-b_hunt_4:
-  Display-Name: '&9B-Rank: Night-Sky Purge'
-  Description:
-  - '&7Defeat &e100 Phantom&7.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: PHANTOM_MEMBRANE
-  Type: KILL_MOB
-  Target: PHANTOM
-  Amount: 100
-  Quest-Line: b_rank_hunts
-  Line-Order: 4
-  Permission-Tier: B
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 5050
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        COMBAT: 5600
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

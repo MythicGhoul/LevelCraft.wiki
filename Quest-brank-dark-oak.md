@@ -1,67 +1,19 @@
-# There's Not Mush-room Left Here — Quest
+# There's Not Mush-room Left Here
 
-*[Quests](Home) · [All articles](All-Pages)*
+**C-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `brank_dark_oak`
+Chop **2000 × Dark Oak Log**.
 
-## Objective
-
-No free-text description is defined in `quests.yml`.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | There's Not Mush-room Left Here |
-| Type | CHOP_LOG |
-| Target | DARK_OAK_LOG |
-| Amount | 2000 |
-| Quest-Line | brank |
-| Line-Order | 6 |
-| Permission-Tier | C |
-| Repeatable | No |
+This is step **6** of the [Brank questline](Questline-brank).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: False; 0 |
-| Skill-XP | Enabled: True; WOODCUTTING: 2750 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Woodcutting XP:** 2,750
 
-[Return to questline](Questline-brank)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-brank_dark_oak:
-  Display-Name: '&9&lThere''s Not Mush-room Left Here'
-  Type: CHOP_LOG
-  Target: DARK_OAK_LOG
-  Amount: 2000
-  Quest-Line: brank
-  Line-Order: 6
-  Permission-Tier: C
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: false
-      Amount: 0
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 2750
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

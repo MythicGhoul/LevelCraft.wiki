@@ -1,59 +1,30 @@
-# Ranger Path
+# Ranger — Path Guide
 
-*[Paths](Home) · [All articles](All-Pages)*
+A hunter of wild lands and hidden trails. Rangers thrive beyond the safety of towns.
 
-> **Source of truth:** `RankConfig.yml / RankPassiveBonusListener.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+**Primary skill:** Hunting · **Secondary skill:** Woodcutting
 
-**Internal ID:** `Ranger` · **Shown name:** Ranger · **GUI slot:** 14 · **Icon:** `BOW`
+## Bonuses and passive abilities
 
-## Class design
+- **+6% projectile damage** per Power Tier.
+- **8% chance of extra animal drops** per Power Tier, with up to 2 bonus drops.
 
-- A hunter of wild lands and hidden trails.
-- Rangers thrive beyond the safety of towns.
-- 
-- Primary Skill: Hunting
-- Secondary Skill: Woodcutting
-- 
-- Bonuses:
-- • Increased projectile damage
-- • Better animal drops
-- • Future tracking perks
+Passive bonuses scale with your [Path Power Tier](Path-Power-Tiers). These are the **per-tier bonuses**, not guaranteed maximum values at the start of the game.
 
-## Primary and secondary skills
+## Titles you can earn
 
-| Attribute | Value |
+| Total level | Path title |
 | --- | --- |
-| Primary | HUNTING |
-| Secondary | WOODCUTTING |
-| Passive set | RANGER |
-| Enabled | Yes |
+| 0 | **Tracker** |
+| 50 | **Pathfinder** |
+| 100 | **Hunter** |
+| 200 | **Beast Slayer** |
+| 300 | **Wildstalker** |
+| 400 | **Apex Predator** |
+| 500 | **Nature's Wrath** |
 
-## All title milestones (by Total Level)
+## Is this path right for you?
 
-| Required Total Level | Title |
-| --- | --- |
-| 0 | Tracker |
-| 50 | Pathfinder |
-| 100 | Hunter |
-| 200 | Beast Slayer |
-| 300 | Wildstalker |
-| 400 | Apex Predator |
-| 500 | Nature's Wrath |
+Choose Ranger if you rely on ranged weapons and make a living through hunting.
 
-## Exact configured passives
-
-| Passive key | Default value |
-| --- | --- |
-| Projectile-Damage-Per-Tier | 0.06 |
-| Animal-Drop-Chance-Per-Tier | 8.0 |
-| Max-Bonus-Drop-Amount | 2 |
-
-## How passives scale
-
-Passive strengths are multiplied by the player's **Power Tier**, which is derived from Total Level. See [Power Tiers](Path-Power-Tiers). Some chance rolls are percentages; others are probabilities per movement/travel event as implemented in `RankPassiveBonusListener`.
-
-[All paths](Paths-Overview) · [Power tier table](Path-Power-Tiers)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Compare all paths](Paths-Overview) · [Path power tiers](Path-Power-Tiers) · [Races](Races-Overview)

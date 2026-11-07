@@ -1,169 +1,26 @@
-# Gorath, The Iron Breaker — Boss Guide
+# 👑 Gorath, The Iron Breaker
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 425** boss based on a **Husk**, armed with a **Diamond Axe**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `D_Rank_Promo`
+- **Equipment:** Diamond Helmet, Netherite Chestplate, Diamond Leggings, Diamond Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 28 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | HUSK |
-| Name | Gorath, The Iron Breaker |
-| Level | 425 |
-| Weapon | DIAMOND_AXE |
+- **Knockback:** 12% trigger chance, 9s cooldown, 1.5 knockback strength.
+- **Ground Slam:** 9% trigger chance, 15s cooldown, 17.0 damage, 6 radius (blocks), 1.7 knockback.
+- **Flame Wave:** 6% trigger chance, 17s cooldown, 14.0 damage, 5 radius (blocks).
+- **Summon Minions:** 4% trigger chance, 26s cooldown, 5 radius (blocks), 2 minions, 22 duration (s), summons Husk.
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | DIAMOND_HELMET |
-| Chestplate | NETHERITE_CHESTPLATE |
-| Leggings | DIAMOND_LEGGINGS |
-| Boots | DIAMOND_BOOTS |
+**Natural spawning is disabled** for this boss in the supplied build. You may encounter it through a boss spawner, event or promotion content if the server has set that up.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 28 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | No |
-| Chance | 0.001 |
-| Replace-Mob | HUSK |
-| Worlds | List of 0 items: None |
-| Biomes | List of 0 items: None |
-| Min-Y | -64 |
-| Max-Y | 320 |
-| Min-Light | 0 |
-| Max-Light | 15 |
-| Require-Night | No |
-| Player-Radius | 32 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Knockback
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.12 |
-| Cooldown-Seconds | 9 |
-| Strength | 1.5 |
-
-### Ground-Slam
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.09 |
-| Cooldown-Seconds | 15 |
-| Radius | 6 |
-| Damage | 17.0 |
-| Knockback | 1.7 |
-
-### Flame-Wave
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.06 |
-| Cooldown-Seconds | 17 |
-| Radius | 5 |
-| Damage | 14.0 |
-
-### Summon-Minions
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.04 |
-| Cooldown-Seconds | 26 |
-| Mob-Type | HUSK |
-| Amount | 2 |
-| Radius | 5 |
-| Duration-Seconds | 22 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: crate key give %player% bosskey 1, eco give %player% 5000 |
-
-## Full shipped boss definition
-
-```yaml
-D_Rank_Promo:
-  Type: HUSK
-  Name: '&6&lGorath, The Iron Breaker'
-  Level: 425
-  Weapon: DIAMOND_AXE
-  Armor:
-    Helmet: DIAMOND_HELMET
-    Chestplate: NETHERITE_CHESTPLATE
-    Leggings: DIAMOND_LEGGINGS
-    Boots: DIAMOND_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 28
-  Natural-Spawn:
-    Enabled: false
-    Chance: 0.001
-    Replace-Mob: HUSK
-    Worlds: []
-    Biomes: []
-    Min-Y: -64
-    Max-Y: 320
-    Min-Light: 0
-    Max-Light: 15
-    Require-Night: false
-    Player-Radius: 32
-    Min-Players-Nearby: 1
-  Abilities:
-    Knockback:
-      Enabled: true
-      Chance: 0.12
-      Cooldown-Seconds: 9
-      Strength: 1.5
-    Ground-Slam:
-      Enabled: true
-      Chance: 0.09
-      Cooldown-Seconds: 15
-      Radius: 6
-      Damage: 17.0
-      Knockback: 1.7
-    Flame-Wave:
-      Enabled: true
-      Chance: 0.06
-      Cooldown-Seconds: 17
-      Radius: 5
-      Damage: 14.0
-    Summon-Minions:
-      Enabled: true
-      Chance: 0.04
-      Cooldown-Seconds: 26
-      Mob-Type: HUSK
-      Amount: 2
-      Radius: 5
-      Duration-Seconds: 22
-  Rewards:
-    Commands:
-    - crate key give %player% bosskey 1
-    - eco give %player% 5000
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

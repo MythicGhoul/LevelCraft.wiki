@@ -1,54 +1,20 @@
-# E-Rank • Guild Provisioning — Questline
+# E-Rank • Guild Provisioning
 
-*[Quests](Home) · [All articles](All-Pages)*
+**E-Rank questline** · **4 quests** · Complete steps in order
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+Logging, farming and crafting orders for the Guild. Objectives rise from introductory to elite within this rank.
 
-**Questline ID:** `e_rank_supply`
+## Quest walkthrough
 
-- Logging, farming and crafting orders for the Guild.
-- Objectives rise from introductory to elite within this rank.
+| Step | Quest | What to do |
+| --- | --- | --- |
+| 1 | [E-Rank: Timber for Shelter](Quest-e-supply-1) | Chop 128 eligible targets or actions. |
+| 2 | [E-Rank: Breadbasket Duty](Quest-e-supply-2) | Harvest 192 × Wheat. |
+| 3 | [E-Rank: Guild Rations](Quest-e-supply-3) | Craft 32 × Bread. |
+| 4 | [E-Rank: Militia Shields](Quest-e-supply-4) | Craft 2 × Shield. |
 
-## Questline settings
+## How progression works
 
-| Setting | Value |
-| --- | --- |
-| Display-Name | E-Rank • Guild Provisioning |
-| Icon | GOLDEN_HOE |
-| Slot | 21 |
-| Sequential | Yes |
-| Permission-Tier | E |
+Complete and claim each quest before the next becomes available. Your guild rank may restrict access to higher-tier questlines.
 
-## Ordered quest steps
-
-| Step | Quest | Objective type | Target | Amount |
-| --- | --- | --- | --- | --- |
-| 1 | [E-Rank: Timber for Shelter](Quest-e-supply-1) | CHOP_LOG | ANY | 128 |
-| 2 | [E-Rank: Breadbasket Duty](Quest-e-supply-2) | HARVEST_CROP | WHEAT | 192 |
-| 3 | [E-Rank: Guild Rations](Quest-e-supply-3) | CRAFT_ITEM | BREAD | 32 |
-| 4 | [E-Rank: Militia Shields](Quest-e-supply-4) | CRAFT_ITEM | SHIELD | 2 |
-
-## Exact questline configuration
-
-```yaml
-e_rank_supply:
-  Display-Name: '&bE-Rank • Guild Provisioning'
-  Description:
-  - '&7Logging, farming and crafting orders for the Guild.'
-  - '&7Objectives rise from introductory to elite within this rank.'
-  Icon: GOLDEN_HOE
-  Slot: 21
-  Sequential: true
-  Permission-Tier: E
-  Quests:
-  - e_supply_1
-  - e_supply_2
-  - e_supply_3
-  - e_supply_4
-```
-
-[All questlines](Quest-Lines) · [Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All questlines](Quest-Lines) · [Quest catalogue](Quests-Overview)

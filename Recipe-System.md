@@ -1,10 +1,6 @@
 # Custom Recipes and Craftable Items
 
-*[Items](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `src/ItemHandlers/* / src/Furnaces/*` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
-Several LevelCraft items use custom Bukkit shaped recipes, plus post-crafting metadata handlers for items that need rarity or PDC assignment.
+Several LevelCraft items use custom Bukkit shaped recipes, plus post-crafting metadata handlers for items that need rarity or item data assignment.
 
 ## Recipe handlers
 
@@ -23,4 +19,4 @@ Several LevelCraft items use custom Bukkit shaped recipes, plus post-crafting me
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

@@ -1,9 +1,5 @@
 # Parties and Shared Skill Experience
 
-*[Social](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `Party/PartyManager.java` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 The party system has member roles, invites, persistent state and shared XP logic. It uses `/party` with alias `/p`.
 
 ## Player controls
@@ -23,10 +19,8 @@ The party system has member roles, invites, persistent state and shared XP logic
 
 Party members can share a percentage of the experience earned by nearby members, subject to distance limits and the implementation’s anti-duplication checks. The leader is not automatically forced to lose all skill experience when their party receives shared rewards.
 
-**Source:** `Party/PartyManager.java`, `Party/PartyCommand.java`, `Party/PartyListener.java`, `Party/PartyFileManager.java`.
-
 [Skills](Skills-Overview) · [Commands](Player-Commands)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

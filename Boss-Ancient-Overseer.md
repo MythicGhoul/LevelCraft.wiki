@@ -1,187 +1,27 @@
-# Ancient Overseer — Boss Guide
+# 👑 Ancient Overseer
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 350** boss based on a **Enderman**, armed with a **Netherite Sword**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `Ancient_Overseer`
+- **Equipment:** Netherite Helmet, Netherite Chestplate, Netherite Leggings, Netherite Boots.
+- **Temperament:** hostile on sight.
+- **Aggro range:** 36 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | ENDERMAN |
-| Name | Ancient Overseer |
-| Level | 350 |
-| Weapon | NETHERITE_SWORD |
+- **Teleport:** 18% trigger chance, 7s cooldown, 10 radius (blocks).
+- **Void Step:** 9% trigger chance, 13s cooldown.
+- **Shadow Bolt:** 12% trigger chance, 8s cooldown, 18.0 damage.
+- **Gravity Well:** 6% trigger chance, 20s cooldown, 12.0 damage, 7 radius (blocks).
+- **Arcane Barrage:** 6% trigger chance, 18s cooldown, 14.0 damage, 5 projectiles.
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | NETHERITE_HELMET |
-| Chestplate | NETHERITE_CHESTPLATE |
-| Leggings | NETHERITE_LEGGINGS |
-| Boots | NETHERITE_BOOTS |
+**Natural spawning is disabled** for this boss in the supplied build. You may encounter it through a boss spawner, event or promotion content if the server has set that up.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 36 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | No |
-| Chance | 0.0002 |
-| Replace-Mob | ENDERMAN |
-| Worlds | List of 1 items: world_the_end |
-| Biomes | List of 2 items: THE_END, END_HIGHLANDS |
-| Min-Y | 0 |
-| Max-Y | 255 |
-| Min-Light | 0 |
-| Max-Light | 15 |
-| Require-Night | No |
-| Player-Radius | 64 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Teleport
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.18 |
-| Cooldown-Seconds | 7 |
-| Radius | 10 |
-
-### Void-Step
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.09 |
-| Cooldown-Seconds | 13 |
-| Blindness-Duration | 70 |
-
-### Shadow-Bolt
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.12 |
-| Cooldown-Seconds | 8 |
-| Damage | 18.0 |
-
-### Gravity-Well
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.06 |
-| Cooldown-Seconds | 20 |
-| Radius | 7 |
-| Damage | 12.0 |
-| Pull-Strength | 1.25 |
-| Duration-Ticks | 60 |
-
-### Arcane-Barrage
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.06 |
-| Cooldown-Seconds | 18 |
-| Bolts | 5 |
-| Damage | 14.0 |
-| Spread-Radius | 7.0 |
-| Impact-Radius | 2.0 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 3 items: give %player% diamond 2, give %player% emerald 4, eco give %player% 250 |
-
-## Full shipped boss definition
-
-```yaml
-Ancient_Overseer:
-  Type: ENDERMAN
-  Name: '&5&lAncient Overseer'
-  Level: 350
-  Weapon: NETHERITE_SWORD
-  Armor:
-    Helmet: NETHERITE_HELMET
-    Chestplate: NETHERITE_CHESTPLATE
-    Leggings: NETHERITE_LEGGINGS
-    Boots: NETHERITE_BOOTS
-  Aggro:
-    Always-Aggressive: true
-    Range: 36
-  Natural-Spawn:
-    Enabled: false
-    Chance: 0.0002
-    Replace-Mob: ENDERMAN
-    Worlds:
-    - world_the_end
-    Biomes:
-    - THE_END
-    - END_HIGHLANDS
-    Min-Y: 0
-    Max-Y: 255
-    Min-Light: 0
-    Max-Light: 15
-    Require-Night: false
-    Player-Radius: 64
-    Min-Players-Nearby: 1
-  Abilities:
-    Teleport:
-      Enabled: true
-      Chance: 0.18
-      Cooldown-Seconds: 7
-      Radius: 10
-    Void-Step:
-      Enabled: true
-      Chance: 0.09
-      Cooldown-Seconds: 13
-      Blindness-Duration: 70
-    Shadow-Bolt:
-      Enabled: true
-      Chance: 0.12
-      Cooldown-Seconds: 8
-      Damage: 18.0
-    Gravity-Well:
-      Enabled: true
-      Chance: 0.06
-      Cooldown-Seconds: 20
-      Radius: 7
-      Damage: 12.0
-      Pull-Strength: 1.25
-      Duration-Ticks: 60
-    Arcane-Barrage:
-      Enabled: true
-      Chance: 0.06
-      Cooldown-Seconds: 18
-      Bolts: 5
-      Damage: 14.0
-      Spread-Radius: 7.0
-      Impact-Radius: 2.0
-  Rewards:
-    Commands:
-    - give %player% diamond 2
-    - give %player% emerald 4
-    - eco give %player% 250
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

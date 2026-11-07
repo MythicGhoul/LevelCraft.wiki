@@ -1,136 +1,23 @@
-# Mire Hexer — Boss Guide
+# 👑 Mire Hexer
 
-*[Bosses](Home) · [All articles](All-Pages)*
+A **Level 340** boss based on a **Witch**, armed with a **Air**. Bosses have their own abilities and combat behaviour separate from ordinary mobs.
 
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Prepare for battle
 
-**Internal Boss ID:** `Mire_Hexer`
+- **Temperament:** hostile on sight.
+- **Aggro range:** 28 blocks.
 
-## Base attributes
+## Abilities and attack patterns
 
-| Setting | Value |
-| --- | --- |
-| Type | WITCH |
-| Name | Mire Hexer |
-| Level | 340 |
-| Weapon | AIR |
+- **Shadow Bolt:** 10% trigger chance, 10s cooldown, 15.0 damage.
+- **Life Drain:** 4.5% trigger chance, 24s cooldown, 11.0 damage, 5 radius (blocks).
 
-## Armor
+## Encountering this boss
 
-| Setting | Configured value |
-| --- | --- |
-| Helmet | AIR |
-| Chestplate | AIR |
-| Leggings | AIR |
-| Boots | AIR |
+This boss **can appear naturally** under specific conditions in the supplied build. Eligible world(s): world. Eligible biomes: Swamp, Mangrove Swamp. It requires nighttime. Appearance is still chance-based.
 
-## Aggro
+## Rewards
 
-| Setting | Configured value |
-| --- | --- |
-| Always-Aggressive | Yes |
-| Range | 28 |
+Completion can trigger **server-awarded rewards** through connected systems (for example, crate keys). The exact reward depends on which server integrations are active.
 
-## Natural Spawn
-
-| Setting | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.0015 |
-| Replace-Mob | ZOMBIE |
-| Worlds | List of 1 items: world |
-| Biomes | List of 2 items: SWAMP, MANGROVE_SWAMP |
-| Min-Y | 45 |
-| Max-Y | 110 |
-| Min-Light | 0 |
-| Max-Light | 8 |
-| Require-Night | Yes |
-| Player-Radius | 36 |
-| Min-Players-Nearby | 1 |
-
-## Combat abilities
-
-### Shadow-Bolt
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.1 |
-| Cooldown-Seconds | 10 |
-| Damage | 15.0 |
-
-### Life-Drain
-
-| Parameter | Configured value |
-| --- | --- |
-| Enabled | Yes |
-| Chance | 0.045 |
-| Cooldown-Seconds | 24 |
-| Radius | 5 |
-| Damage | 11.0 |
-| Heal-Percent | 0.35 |
-
-
-## Death rewards and external commands
-
-| Reward key | Configured value |
-| --- | --- |
-| Commands | List of 2 items: eco give %player% 900, give %player% redstone 8 |
-
-## Full shipped boss definition
-
-```yaml
-Mire_Hexer:
-  Type: WITCH
-  Name: '&2&lMire Hexer'
-  Level: 340
-  Weapon: AIR
-  Armor:
-    Helmet: AIR
-    Chestplate: AIR
-    Leggings: AIR
-    Boots: AIR
-  Aggro:
-    Always-Aggressive: true
-    Range: 28
-  Natural-Spawn:
-    Enabled: true
-    Chance: 0.0015
-    Replace-Mob: ZOMBIE
-    Worlds:
-    - world
-    Biomes:
-    - SWAMP
-    - MANGROVE_SWAMP
-    Min-Y: 45
-    Max-Y: 110
-    Min-Light: 0
-    Max-Light: 8
-    Require-Night: true
-    Player-Radius: 36
-    Min-Players-Nearby: 1
-  Abilities:
-    Shadow-Bolt:
-      Enabled: true
-      Chance: 0.1
-      Cooldown-Seconds: 10
-      Damage: 15.0
-    Life-Drain:
-      Enabled: true
-      Chance: 0.045
-      Cooldown-Seconds: 24
-      Radius: 5
-      Damage: 11.0
-      Heal-Percent: 0.35
-  Rewards:
-    Commands:
-    - eco give %player% 900
-    - give %player% redstone 8
-    Items: {}
-```
-
-[All bosses](Bosses-Overview) · [Boss spawners](Boss-Spawners)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[All bosses](Bosses-Overview) · [Boss attack library](Boss-Abilities) · [Promotion exams](Promotion-Exams)

@@ -1,75 +1,20 @@
-# F-Rank: Timber Bundle — Quest
+# F-Rank: Timber Bundle
 
-*[Quests](Home) · [All articles](All-Pages)*
+**F-Rank quest** · **Repeatable**
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `f_errand_timber_bundle`
+**Chop 32** eligible targets or actions.
 
-## Objective
-
-- Chop 32 logs for Guild construction.
-- Any common log will satisfy the order.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | F-Rank: Timber Bundle |
-| Icon | OAK_LOG |
-| Type | CHOP_LOG |
-| Target | ANY |
-| Amount | 32 |
-| Quest-Line | f_rank_errands |
-| Line-Order | 7 |
-| Permission-Tier | F |
-| Repeatable | Yes |
-| Required-Quests | None |
+This is step **7** of the [F Rank Errands questline](Questline-f-rank-errands).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 75 |
-| Skill-XP | Enabled: True; WOODCUTTING: 110 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 75
+- **Woodcutting XP:** 110
 
-[Return to questline](Questline-f-rank-errands)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-f_errand_timber_bundle:
-  Display-Name: '&7F-Rank: Timber Bundle'
-  Description:
-  - '&7Chop &632 logs &7for Guild construction.'
-  - '&8Any common log will satisfy the order.'
-  Icon: OAK_LOG
-  Type: CHOP_LOG
-  Target: ANY
-  Amount: 32
-  Quest-Line: f_rank_errands
-  Line-Order: 7
-  Permission-Tier: F
-  Required-Quests: []
-  Repeatable: true
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 75
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        WOODCUTTING: 110
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)

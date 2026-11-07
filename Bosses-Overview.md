@@ -1,9 +1,5 @@
 # Boss Catalogue — All 20
 
-*[Bosses](Home) · [All articles](All-Pages)*
-
-> **Source of truth:** `BossData.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
-
 Bosses are separately configured, and ordinary mob progression curves should **not** be assumed to describe boss health or skills. Boss abilities have their own chances, cooldowns, radii and effects.
 
 | Boss | ID | Entity type | Level | Abilities | Natural spawn |
@@ -31,8 +27,8 @@ Bosses are separately configured, and ordinary mob progression curves should **n
 
 Individual pages include **every ability parameter** and the source-defined command/item rewards. The command rewards can depend on external plugins.
 
-[Boss spawner commands](Boss-Spawners) · [Promotion bosses](Promotion-Exams)
+Boss spawner commands · [Promotion bosses](Promotion-Exams)
 
 ---
 
-[← Wiki home](Home) · [All pages](All-Pages)
+[← Wiki home](Home) · [Browse all features](All-Pages)

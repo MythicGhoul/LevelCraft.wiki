@@ -1,75 +1,20 @@
-# D-Rank: Voice of the Guild — Quest
+# D-Rank: Voice of the Guild
 
-*[Quests](Home) · [All articles](All-Pages)*
+**D-Rank quest** · One-time quest
 
-> **Source of truth:** `quests.yml` from the uploaded 7 November 2026 source archive. These are code/config defaults; server operators may override them.
+## Your objective
 
-**Internal Quest ID:** `d_standing_1`
+**Vote 15** eligible targets or actions.
 
-## Objective
-
-- Reach 15 lifetime votes through MythicVote.
-- Complete this contract to advance the questline.
-
-| Setting | Value |
-| --- | --- |
-| Display-Name | D-Rank: Voice of the Guild |
-| Icon | PAPER |
-| Type | VOTE |
-| Target | ANY |
-| Amount | 15 |
-| Quest-Line | d_rank_standing |
-| Line-Order | 1 |
-| Permission-Tier | D |
-| Repeatable | No |
-| Required-Quests | None |
+This is step **1** of the [D Rank Standing questline](Questline-d-rank-standing).
 
 ## Rewards
 
-| Reward category | Configured reward |
-| --- | --- |
-| Economy | Enabled: True; 1000 |
-| Skill-XP | Enabled: True; EXPLORATION: 1100 |
-| Items | Enabled: False; None |
-| Commands | Enabled: False; None |
+- **Coins:** 1,000
+- **Exploration XP:** 1,100
 
-[Return to questline](Questline-d-rank-standing)
+## Completing the quest
 
-## Full configuration record
+Accept it through the LevelCraft quest interface or a supported quest wall, complete the objective, and claim it when the quest becomes ready. Sequential questlines unlock further steps in order.
 
-```yaml
-d_standing_1:
-  Display-Name: '&fD-Rank: Voice of the Guild'
-  Description:
-  - '&7Reach &e15 lifetime votes&7 through MythicVote.'
-  - '&8Complete this contract to advance the questline.'
-  Icon: PAPER
-  Type: VOTE
-  Target: ANY
-  Amount: 15
-  Quest-Line: d_rank_standing
-  Line-Order: 1
-  Permission-Tier: D
-  Required-Quests: []
-  Repeatable: false
-  Rewards:
-    Economy:
-      Enabled: true
-      Amount: 1000
-    Skill-XP:
-      Enabled: true
-      Rewards:
-        EXPLORATION: 1100
-    Items:
-      Enabled: false
-      Rewards: []
-    Commands:
-      Enabled: false
-      Rewards: []
-```
-
-[Quest index](Quests-Overview)
-
----
-
-[← Wiki home](Home) · [All pages](All-Pages)
+[Quest catalogue](Quests-Overview) · [Questlines](Quest-Lines) · [Rank exams](Promotion-Exams)
